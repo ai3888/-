@@ -1,130 +1,130 @@
-# GitHub 项目雷达 · 2026-11-29
+# GitHub 项目雷达 · 2026-11-30
 
-> 搜到 605 个候选 → 过滤后 352 个 → 详细检查 40 个 → 入选 15 个
+> 搜到 606 个候选 → 过滤后 351 个 → 详细检查 40 个 → 入选 15 个
 
 ## 🚀 潜力股（新项目、涨得快）
 
-### [openfilm/openfilm](https://github.com/openfilm/openfilm) · 100 分
+### [storytold/effectcraft](https://github.com/storytold/effectcraft) · 100 分
 
-⭐ 9,715（+79/天） · 🍴 968 · 👥 39 位贡献者 · 📝 30 天 114 次提交 · TypeScript · MIT · 创建 55 天
+⭐ 9,384（+55/天） · 🍴 4,762 · 👥 179 位贡献者 · 📝 30 天 1633 次提交 · Rust · Apache-2.0 · 创建 59 天
 
-> The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.
+> EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust
 
 <sub>来源：近 90 天新项目</sub>
 
-### [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) · 97 分
+## 👀 值得关注
 
-⭐ 4,717（+673.9/天，平均） · 🍴 339 · 👥 16 位贡献者 · 📝 30 天 255 次提交 · Rust · MIT · 创建 7 天
+### [langgenius/dify](https://github.com/langgenius/dify) · 100 分
 
-> Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.
+⭐ 162,126（+57/天） · 🍴 25,592 · 👥 1649 位贡献者 · 📝 30 天 997 次提交 · Python · NOASSERTION · 创建 1327 天
+
+> Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.
+
+<sub>来源：LLM、MCP</sub>
+
+### [browser-use/browser-use](https://github.com/browser-use/browser-use) · 100 分
+
+⭐ 122,367（+69/天） · 🍴 13,695 · 👥 385 位贡献者 · 📝 30 天 664 次提交 · Python · MIT · 创建 759 天
+
+> Browser Use: open source browser agent infrastructure
+
+<sub>来源：LLM、AI Agent、MCP</sub>
+
+### [vllm-project/vllm](https://github.com/vllm-project/vllm) · 100 分
+
+⭐ 97,860（+80/天） · 🍴 25,477 · 👥 4249 位贡献者 · 📝 30 天 2209 次提交 · Python · Apache-2.0 · 创建 1389 天
+
+> A high-throughput and memory-efficient inference and serving engine for LLMs
+
+<sub>来源：LLM</sub>
+
+### [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) · 100 分
+
+⭐ 94,576（+57/天） · 🍴 12,698 · 👥 605 位贡献者 · 📝 30 天 460 次提交 · TypeScript · MIT · 创建 992 天
+
+> 🙌 OpenHands: AI-Driven Development
+
+<sub>来源：LLM、开发者工具</sub>
+
+### [BerriAI/litellm](https://github.com/BerriAI/litellm) · 100 分
+
+⭐ 64,140（+52/天） · 🍴 13,672 · 👥 1989 位贡献者 · 📝 30 天 2435 次提交 · Python · NOASSERTION · 创建 1222 天
+
+> The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]
+
+<sub>来源：LLM</sub>
+
+### [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) · 100 分
+
+⭐ 40,181（+78/天） · 🍴 4,683 · 👥 1190 位贡献者 · 📝 30 天 9323 次提交 · TypeScript · MIT · 创建 333 天
+
+> ⌥ Coding agent with the IDE wired in. Built by Stencil Labs.
+
+<sub>来源：LLM、MCP</sub>
+
+### [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) · 100 分
+
+⭐ 39,327（+108/天） · 🍴 6,388 · 👥 220 位贡献者 · 📝 30 天 689 次提交 · Python · MIT · 创建 242 天
+
+> "Vibe-Trading: Your Personal Trading Agent"
+
+<sub>来源：LLM、MCP</sub>
+
+### [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) · 100 分
+
+⭐ 42,684（+71/天） · 🍴 8,187 · 👥 75 位贡献者 · 📝 30 天 224 次提交 · TypeScript · AGPL-3.0 · 创建 1240 天
+
+> 📨 The ultimate agentic social media scheduling tool 🤖
+
+<sub>来源：AI Agent、MCP</sub>
+
+### [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) · 100 分
+
+⭐ 22,179（+94/天） · 🍴 2,165 · 👥 195 位贡献者 · 📝 30 天 318 次提交 · TypeScript · MIT · 创建 571 天
+
+> AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
+
+<sub>来源：AI Agent</sub>
+
+### [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) · 100 分
+
+⭐ 121,394（+355/天） · 🍴 12,633 · 👥 107 位贡献者 · 📝 30 天 99 次提交 · JavaScript · MIT · 创建 287 天
+
+> Production-grade engineering skills for AI coding agents.
 
 <sub>来源：Agent Skill</sub>
 
-## 👀 值得关注
+### [microsoft/SkillOpt](https://github.com/microsoft/SkillOpt) · 100 分
 
-### [affaan-m/ECC](https://github.com/affaan-m/ECC) · 100 分
+⭐ 19,421（+69/天） · 🍴 1,852 · 👥 96 位贡献者 · 📝 30 天 76 次提交 · Python · MIT · 创建 205 天
 
-⭐ 312,546（+603/天） · 🍴 45,901 · 👥 547 位贡献者 · 📝 30 天 630 次提交 · JavaScript · MIT · 创建 315 天
+> SkillOpt is a text-space optimizer that trains reusable natural-language skills for frozen LLM agents through trajectory-driven edits, validation-gated updates, and deployable best_skill.md artifacts.
 
-> The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+<sub>来源：Agent Skill</sub>
 
-<sub>来源：LLM、AI Agent、开发者工具、MCP</sub>
+### [langchain-ai/langchain](https://github.com/langchain-ai/langchain) · 99 分
 
-### [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) · 100 分
+⭐ 150,163（+44/天） · 🍴 25,208 · 👥 3754 位贡献者 · 📝 30 天 192 次提交 · Python · MIT · 创建 1505 天
 
-⭐ 266,803（+178/天） · 🍴 60,609 · 👥 6839 位贡献者 · 📝 30 天 17155 次提交 · Python · MIT · 创建 494 天
-
-> The agent that grows with you
+> The agent engineering platform.
 
 <sub>来源：LLM、AI Agent</sub>
 
-### [ollama/ollama](https://github.com/ollama/ollama) · 100 分
+### [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) · 98 分
 
-⭐ 188,429（+91/天） · 🍴 19,270 · 👥 631 位贡献者 · 📝 30 天 62 次提交 · Go · MIT · 创建 1251 天
+⭐ 36,901（+42/天） · 🍴 3,954 · 👥 251 位贡献者 · 📝 30 天 285 次提交 · Python · Apache-2.0 · 创建 1052 天
 
-> Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
+> Build and run agents you can see, understand and trust.
 
-<sub>来源：LLM</sub>
+<sub>来源：LLM、MCP</sub>
 
-### [open-webui/open-webui](https://github.com/open-webui/open-webui) · 100 分
+### [decolua/9router](https://github.com/decolua/9router) · 97 分
 
-⭐ 159,755（+55/天） · 🍴 23,181 · 👥 893 位贡献者 · 📝 30 天 1187 次提交 · Svelte · NOASSERTION · 创建 1149 天
+⭐ 32,999（+37/天） · 🍴 6,465 · 👥 428 位贡献者 · 📝 30 天 103 次提交 · JavaScript · MIT · 创建 329 天
 
-> User-friendly AI Interface (Supports Ollama, OpenAI API, ...)
+> Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.
 
-<sub>来源：LLM、自部署、MCP</sub>
-
-### [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) · 100 分
-
-⭐ 154,654（+342/天） · 🍴 14,883 · 👥 447 位贡献者 · 📝 30 天 732 次提交 · Python · Apache-2.0 · 创建 239 天
-
-> Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.
-
-<sub>来源：LLM、AI Agent、开发者工具、MCP</sub>
-
-### [paperclipai/paperclip](https://github.com/paperclipai/paperclip) · 100 分
-
-⭐ 117,927（+294/天） · 🍴 19,637 · 👥 279 位贡献者 · 📝 30 天 2727 次提交 · TypeScript · MIT · 创建 271 天
-
-> The open-source app everyone uses to manage agents at work
-
-<sub>来源：LLM、AI Agent、Agent Skill、Claude Skill、MCP</sub>
-
-### [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · 100 分
-
-⭐ 63,198（+154/天） · 🍴 9,236 · 👥 92 位贡献者 · 📝 30 天 288 次提交 · JavaScript · MIT · 创建 317 天
-
-> Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
-
-<sub>来源：AI Agent、Agent Skill、Claude Skill</sub>
-
-### [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad) · 100 分
-
-⭐ 27,711（+78/天） · 🍴 2,655 · 👥 34 位贡献者 · 📝 30 天 66 次提交 · Python · MIT · 创建 221 天
-
-> Design physical products with AI
-
-<sub>来源：AI Agent</sub>
-
-### [morluto/rea](https://github.com/morluto/rea) · 100 分
-
-⭐ 482,349（+1058/天） · 🍴 117,070 · 👥 469 位贡献者 · 📝 30 天 4521 次提交 · TypeScript · MIT · 创建 229 天
-
-> Reverse engineer anything with agents, from app behavior down to native binaries.
-
-<sub>来源：Agent Skill、MCP</sub>
-
-### [nexu-io/open-design](https://github.com/nexu-io/open-design) · 100 分
-
-⭐ 110,060（+151/天） · 🍴 12,420 · 👥 455 位贡献者 · 📝 30 天 55 次提交 · TypeScript · Apache-2.0 · 创建 214 天
-
-> The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.
-
-<sub>来源：Agent Skill</sub>
-
-### [every-app/open-seo](https://github.com/every-app/open-seo) · 100 分
-
-⭐ 29,219（+110/天） · 🍴 4,140 · 👥 21 位贡献者 · 📝 30 天 254 次提交 · TypeScript · MIT · 创建 274 天
-
-> Open source alternative to Semrush and Ahrefs
-
-<sub>来源：MCP</sub>
-
-### [Tencent/WeKnora](https://github.com/Tencent/WeKnora) · 98 分
-
-⭐ 38,425（+39/天） · 🍴 5,405 · 👥 420 位贡献者 · 📝 30 天 655 次提交 · Go · NOASSERTION · 创建 494 天
-
-> Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.
-
-<sub>来源：LLM</sub>
-
-### [CloakHQ/CloakBrowser](https://github.com/CloakHQ/CloakBrowser) · 97 分
-
-⭐ 33,210（+100/天） · 🍴 2,754 · 👥 27 位贡献者 · 📝 30 天 39 次提交 · Python · MIT · 创建 279 天
-
-> Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.
-
-<sub>来源：AI Agent</sub>
+<sub>来源：LLM、AI Agent</sub>
 
 ---
 

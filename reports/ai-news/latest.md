@@ -1,6 +1,6 @@
-# AI 日报素材 · 2026-11-29
+# AI 日报素材 · 2026-11-30
 
-> 生成于 2026-11-29 11:13（北京时间）。40/40 个来源抓取成功。本次候选：热议话题 0 个、高热度单条讨论 8 条、新东西 10 条、论文 0 篇。
+> 生成于 2026-11-30 11:41（北京时间）。40/40 个来源抓取成功。本次候选：热议话题 0 个、高热度单条讨论 8 条、新东西 11 条、论文 12 篇。
 
 # 写作说明（给 GPT）
 
@@ -98,22 +98,23 @@
 
 ### 只在一个地方出现、但很热的讨论（Hacker News，按分数排序）
 
-- [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html) — 来源：Hacker News（HN 928 分，359 条评论，发布于 11-28 18:37）
-  - HN 讨论：https://news.ycombinator.com/item?id=50676390
-- [GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims](https://malspark.com/blog/malicious-gguf-models-hugging-face/) — 来源：Hacker News（HN 275 分，89 条评论，发布于 11-28 19:57）
-  - HN 讨论：https://news.ycombinator.com/item?id=50676752
-- [If AI takes every job who will buy things?](https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things) — 来源：Hacker News（HN 54 分，166 条评论，发布于 11-29 00:09）
-  - HN 讨论：https://news.ycombinator.com/item?id=50679023
-- [Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run](https://github.com/RiccardoSottini/AffrescoUI) — 来源：Hacker News（HN 109 分，85 条评论，发布于 11-28 22:09）
-  - HN 讨论：https://news.ycombinator.com/item?id=50677861
-- [GPT 6.2 Astra solves a historical mystery](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical) — 来源：Hacker News（HN 168 分，1 条评论，发布于 11-27 23:03）
-  - HN 讨论：https://news.ycombinator.com/item?id=50667744
-- [AI Isn't That Dangerous](https://www.verysane.ai/p/ai-isnt-that-dangerous) — 来源：Hacker News（HN 59 分，75 条评论，发布于 11-28 22:42）
-  - HN 讨论：https://news.ycombinator.com/item?id=50678186
-- [Prospero: Bloat-free, native AI coding harness with ImGui](https://github.com/skeeto/prospero) — 来源：Hacker News（HN 86 分，37 条评论，发布于 11-28 04:23）
-  - HN 讨论：https://news.ycombinator.com/item?id=50671275
-- [SessionGraph: Visualize all your coding agent sessions in one interactive graph](https://sessiongraph.ai/) — 来源：Hacker News（HN 79 分，33 条评论，发布于 11-28 05:07）
-  - HN 讨论：https://news.ycombinator.com/item?id=50671651
+- [Google account banned due to Gemini usage?](https://twitter.com/complex_maths/status/2126864616538165581) — 来源：Hacker News（HN 562 分，365 条评论，发布于 11-29 22:01）
+  - HN 讨论：https://news.ycombinator.com/item?id=50687973
+- [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890) — 来源：Hacker News（HN 617 分，299 条评论，发布于 11-29 18:46）
+  - HN 讨论：https://news.ycombinator.com/item?id=50686688
+- [Anthropic has made a major breakthrough in theoretical cryptanalysis](https://twitter.com/AndrewCurran_/status/2127127873802911864) — 来源：Hacker News（HN 291 分，230 条评论，发布于 11-30 03:54）
+  - HN 讨论：https://news.ycombinator.com/item?id=50691466
+- [MIT cryptography workshop had a panel on "Understanding the Anthropic results"](https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3) — 来源：Hacker News（HN 285 分，178 条评论，发布于 11-30 05:46）
+  - HN 讨论：https://news.ycombinator.com/item?id=50692564
+- [Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/) — 来源：Hacker News（HN 316 分，85 条评论，发布于 11-30 00:24）
+  - HN 讨论：https://news.ycombinator.com/item?id=50689389
+- [Four federal cases trace $974M in Nvidia chips and servers to China](https://ailately.com/articles/chip-smuggling-route-to-china) — 来源：Hacker News（HN 251 分，104 条评论，发布于 11-30 02:28）
+  - HN 讨论：https://news.ycombinator.com/item?id=50690625
+- [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) — 来源：Hacker News（HN 202 分，92 条评论，发布于 11-30 07:39）
+  - HN 讨论：https://news.ycombinator.com/item?id=50693649
+  - 简介：https://www.scientificamerican.com/article/amateur-astronome...
+- [Crowdsourcing AI Agents to Solve P Equals NP](https://pequalnp.com/pnp) — 来源：Hacker News（HN 92 分，87 条评论，发布于 11-29 21:43）
+  - HN 讨论：https://news.ycombinator.com/item?id=50687817
 
 ## 素材二：新东西
 
@@ -125,60 +126,93 @@
 
 今天没有。
 
-### 开源项目和 Skill（GitHub 项目雷达 2026-11-29，已按涨星速度等打过分）
+### 开源项目和 Skill（GitHub 项目雷达 2026-11-30，已按涨星速度等打过分）
 
-- [openfilm/openfilm](https://github.com/openfilm/openfilm) — ⭐ 9,715（每天 +79.0 星） · 创建 55 天 · TypeScript · MIT · 39 位贡献者 · 雷达评分 100（潜力股）
-  - 简介：The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) — ⭐ 312,546（每天 +603.0 星） · 创建 315 天 · JavaScript · MIT · 547 位贡献者 · 雷达评分 100（值得关注）
-  - 简介：The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — ⭐ 266,803（每天 +178.0 星） · 创建 494 天 · Python · MIT · 6839 位贡献者 · 雷达评分 100（值得关注）
-  - 简介：The agent that grows with you
-- [ollama/ollama](https://github.com/ollama/ollama) — ⭐ 188,429（每天 +91.0 星） · 创建 1251 天 · Go · MIT · 631 位贡献者 · 雷达评分 100（值得关注）
-  - 简介：Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
-- [open-webui/open-webui](https://github.com/open-webui/open-webui) — ⭐ 159,755（每天 +55.0 星） · 创建 1149 天 · Svelte · NOASSERTION · 893 位贡献者 · 雷达评分 100（值得关注）
-  - 简介：User-friendly AI Interface (Supports Ollama, OpenAI API, ...)
-- [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) — ⭐ 154,654（每天 +342.0 星） · 创建 239 天 · Python · Apache-2.0 · 447 位贡献者 · 雷达评分 100（值得关注）
-  - 简介：Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.
-- [paperclipai/paperclip](https://github.com/paperclipai/paperclip) — ⭐ 117,927（每天 +294.0 星） · 创建 271 天 · TypeScript · MIT · 279 位贡献者 · 雷达评分 100（值得关注）
-  - 简介：The open-source app everyone uses to manage agents at work
-- [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) — ⭐ 63,198（每天 +154.0 星） · 创建 317 天 · JavaScript · MIT · 92 位贡献者 · 雷达评分 100（值得关注）
-  - 简介：Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
-- [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad) — ⭐ 27,711（每天 +78.0 星） · 创建 221 天 · Python · MIT · 34 位贡献者 · 雷达评分 100（值得关注）
-  - 简介：Design physical products with AI
-- [morluto/rea](https://github.com/morluto/rea) — ⭐ 482,349（每天 +1058.0 星） · 创建 229 天 · TypeScript · MIT · 469 位贡献者 · 雷达评分 100（值得关注）
-  - 简介：Reverse engineer anything with agents, from app behavior down to native binaries.
+- [storytold/effectcraft](https://github.com/storytold/effectcraft) — ⭐ 9,384（每天 +55.0 星） · 创建 59 天 · Rust · Apache-2.0 · 179 位贡献者 · 雷达评分 100（潜力股）
+  - 简介：EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust
+- [langgenius/dify](https://github.com/langgenius/dify) — ⭐ 162,126（每天 +57.0 星） · 创建 1327 天 · Python · NOASSERTION · 1649 位贡献者 · 雷达评分 100（值得关注）
+  - 简介：Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.
+- [browser-use/browser-use](https://github.com/browser-use/browser-use) — ⭐ 122,367（每天 +69.0 星） · 创建 759 天 · Python · MIT · 385 位贡献者 · 雷达评分 100（值得关注）
+  - 简介：Browser Use: open source browser agent infrastructure
+- [vllm-project/vllm](https://github.com/vllm-project/vllm) — ⭐ 97,860（每天 +80.0 星） · 创建 1389 天 · Python · Apache-2.0 · 4249 位贡献者 · 雷达评分 100（值得关注）
+  - 简介：A high-throughput and memory-efficient inference and serving engine for LLMs
+- [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) — ⭐ 94,576（每天 +57.0 星） · 创建 992 天 · TypeScript · MIT · 605 位贡献者 · 雷达评分 100（值得关注）
+  - 简介：🙌 OpenHands: AI-Driven Development
+- [BerriAI/litellm](https://github.com/BerriAI/litellm) — ⭐ 64,140（每天 +52.0 星） · 创建 1222 天 · Python · NOASSERTION · 1989 位贡献者 · 雷达评分 100（值得关注）
+  - 简介：The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]
+- [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) — ⭐ 40,181（每天 +78.0 星） · 创建 333 天 · TypeScript · MIT · 1190 位贡献者 · 雷达评分 100（值得关注）
+  - 简介：⌥ Coding agent with the IDE wired in. Built by Stencil Labs.
+- [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) — ⭐ 39,327（每天 +108.0 星） · 创建 242 天 · Python · MIT · 220 位贡献者 · 雷达评分 100（值得关注）
+  - 简介："Vibe-Trading: Your Personal Trading Agent"
+- [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) — ⭐ 42,684（每天 +71.0 星） · 创建 1240 天 · TypeScript · AGPL-3.0 · 75 位贡献者 · 雷达评分 100（值得关注）
+  - 简介：📨 The ultimate agentic social media scheduling tool 🤖
+- [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) — ⭐ 22,179（每天 +94.0 星） · 创建 571 天 · TypeScript · MIT · 195 位贡献者 · 雷达评分 100（值得关注）
+  - 简介：AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
 
 ### 新工具（Show HN：作者自己发出来的新项目）
 
-今天没有。
+- [Show HN: Pippin – Message your agents from any device](https://pippin.chat) — 来源：Hacker News（HN 50 分，32 条评论，发布于 11-29 02:17）
+  - HN 讨论：https://news.ycombinator.com/item?id=50680411
+  - 简介：Hi guys, Made a quick way of messaging your agents when you're out and about. You can create a room, then copy and paste the message to your agent (which will read the protocol). It then gives you a Q
 
 ## 素材三：论文（HF 每日论文，社区投票精选，按点赞数排序）
 
-今天没有。
+- [SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems](https://huggingface.co/papers/2611.29912) — 来源：HF 每日论文（16 人点赞，2 条评论，发布于 11-30 08:00）
+  - 简介：This paper addresses the challenge of scene-level memory design for efficient navigation across sessions and successive object goals. Recent methods commonly represent a scene using scene graphs or image--text records. However, dense scene-graph representations impose substantial reasoning and context overhead on multimodal large language models, while image--text records cannot be directly converted into executable geometric routes. To address these limitations, we propose SuperNav-1.5, an agen
+- [MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?](https://huggingface.co/papers/2611.32172) — 来源：HF 每日论文（15 人点赞，1 条评论，发布于 11-30 08:00）
+  - 代码：https://github.com/MediaStorm-Tech/MediaStormBench
+  - 简介：MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset drawn from MediaStorm's day-to-day work. We release its first subset, MediaStormBench-CameraLog (CameraLogBench), on a common foundational task in footage ingest and initial color grading: identifying the Log curve of a clip without metadata. Cameras record Log footage by compressing a wide range of scene light into code values with a vendor-defined logarithmic curve, and color can be restor
+- [BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization](https://huggingface.co/papers/2611.24578) — 来源：HF 每日论文（13 人点赞，1 条评论，发布于 11-30 08:00）
+  - 代码：https://github.com/beita6969/BaseRSI
+  - 简介：Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward the model itself. However, existing RSI still faces key challenges, including harness-bound gains that stay outside the base model, black-box supervision that reads only the model's outputs, and imprecise edits whose site and strength are fixed in advance. To address these challenges, we propose BaseRSI, a new paradigm of Recursive Harness Internalization: the base model improves its harne
+- [Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning](https://huggingface.co/papers/2611.34703) — 来源：HF 每日论文（8 人点赞，1 条评论，发布于 11-30 08:00）
+  - 代码：https://github.com/LiberCoders/Maco-RL
+  - 简介：Mixed-task reinforcement learning (MixRL) directly trains a unified policy across domains to continually expand agent capabilities without training separate specialists or requiring an extra distillation stage. Despite its appeal, scaling MixRL poses significant challenges in achieving stable and efficient mixed-task learning, effectively allocating rollout compute, and supporting continual domain expansion. To address these challenges, we propose Maco-RL, an approach that effectively scales Mix
+- [RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation](https://huggingface.co/papers/2611.32016) — 来源：HF 每日论文（5 人点赞，2 条评论，发布于 11-30 08:00）
+  - 代码：https://github.com/aim-uofa/RoboHarness-RL
+  - 简介：Agentic harnesses enable frontier vision-language models (VLMs) to manipulate robots through perception, planning, and control tools, yet achieving comparable performance with compact open-weight VLMs remains challenging. We present RoboHarness-RL, an agentic reinforcement learning framework for improving VLM-based robot manipulation through tool calls. Starting from supervised fine-tuning on successful teacher demonstrations, the VLM further improves through multi-turn reinforcement learning wi
+- [Endogenous and Exogenous Memory for World Action Models](https://huggingface.co/papers/2611.35690) — 来源：HF 每日论文（4 人点赞，1 条评论，发布于 11-30 08:00）
+  - 代码：https://github.com/PAWTeam-EAI/em-wam
+  - 简介：World action models (WAMs) are effective at short-horizon manipulation skills, but extending them to long-horizon tasks requires remembering earlier information that is no longer visible. Existing methods typically either retain all past frames, or compress frames by their position in the episode rather than by their content, or select what to keep by content but rely on additional supervision. Moreover, even when the relevant frame is kept, an unexpected event, which cannot be predicted from th
+- [Agent Learning from Single-Feedback Deployment Experience](https://huggingface.co/papers/2611.35765) — 来源：HF 每日论文（2 人点赞，1 条评论，发布于 11-30 08:00）
+  - 代码：https://github.com/trxcc/SRE
+  - 简介：The success of LLM agents has attracted growing interest in deploying small-size, self-hosted models to serve as user assistants for everyday work. After deployment, users would like these assistants to improve as they work. In practice, however, tasks arrive sequentially, and users cannot be expected to repeatedly evaluate different attempts at the same task. A common approach is to adapt memories or skills in the agent harness while keeping model parameters fixed. Parameter-based learning prov
+- [Steering Automated Scientific Discovery via Audited Epistemic Exploration](https://huggingface.co/papers/2611.25214) — 来源：HF 每日论文（2 人点赞，1 条评论，发布于 11-30 08:00）
+  - 代码：https://github.com/tianyi-lab/EpiCompass
+  - 简介：Scientific discovery requires revisiting the hypotheses in light of new evidence and identifying promising directions beyond those already explored. However, research agents often make claims that are not supported by their observations, explore a narrow hypothesis space, and retain beliefs despite recognizing conflicting evidence. These failures motivate the search for an explicit epistemic state that captures both beliefs about existing hypotheses and directions for further exploration. To thi
+- [RawMoment: Recovering the Sharp Moment via Generative RAW-to-RGB Deblurring](https://huggingface.co/papers/2611.35700) — 来源：HF 每日论文（2 人点赞，1 条评论，发布于 11-30 08:00）
+  - 代码：https://github.com/script-Yang/rawmoment
+  - 简介：Jointly performing motion deblurring and image signal processing on RAW measurements is challenging. Progress is limited by insufficient scene, motion, and camera diversity in paired datasets, while existing methods have yet to fully exploit pretrained generative priors for this joint task. We present RawMoment, which brings together motion supervision from real videos and the visual knowledge of a pretrained text-to-image model. Our data construction separates natural motion collection from sen
+- [LeanWAM: Learning Latent World Action Models from Frozen Video Models](https://huggingface.co/papers/2611.31740) — 来源：HF 每日论文（2 人点赞，1 条评论，发布于 11-30 08:00）
+  - 代码：https://github.com/shaolonl-16/LeanWAM-code
+  - 简介：World action models (WAMs) typically adapt large pretrained video generators to jointly predict future observations and robot actions, incurring substantial training and deployment costs. However, it remains unclear which future representations a policy actually needs and how compactly they can be represented. Our probing study shows that complementary future representations can be compressed into a few tokens while retaining most of their action-decoding performance. Motivated by this finding, 
+- [VideoCoS: When Do Executable World States Help Video Reasoning and Generation?](https://huggingface.co/papers/2611.35375) — 来源：HF 每日论文（1 人点赞，1 条评论，发布于 11-30 08:00）
+  - 代码：https://github.com/Yui010206/VideoCoS-code
+  - 简介：Video reasoning and generation often depend on the underlying world state, e.g., scene entities, their spatial layouts, and object and camera motion. We investigate whether and when representing this state as an executable program improves video reasoning, generation, and embodied planning. We introduce a unified read-write formulation that casts reasoning as state queries and generation as state edits, alongside Video Reasoning and Generation via Code States (VideoCoS), a decoupled agentic fram
+- [TACO-Zero: Zero-Shot Multi-Reference Compositional Video Editing](https://huggingface.co/papers/2611.35430) — 来源：HF 每日论文（1 人点赞，1 条评论，发布于 11-30 08:00）
+  - 简介：Instruction-based video editing changes a clip with words, and reference images show what words cannot describe. Moreover, users often ask for several edits at once, some with references. Existing editors drop or entangle instructions and their references, and training them to compose edits means rebuilding compositional data for every new task. We instead compose edits zero-shot with a frozen single-instruction editor. Our cross-attention analysis shows: (i) each instruction alone finds its tar
 
 ## 附：博客和 Newsletter 的其他新文章
 
-- [Anthropic denies that Claude is ‘trained to sabotage work’](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/) — 来源：TechCrunch AI（发布于 11-29 04:45）
-  - 简介：Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.
-- [Samsung is testing a feature that changes the angle of photos you’ve already taken](https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera) — 来源：The Verge AI（发布于 11-29 02:54）
-  - 简介：Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after y
-- [OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/) — 来源：TechCrunch AI（发布于 11-29 01:46）
-  - 简介：After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.
-- [Code-driven AI illustrations are more useful than images from dedicated image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) — 来源：Simon Willison（发布于 11-29 01:45）
-  - 简介：An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative "design
-- [200亿美元…史上最贵AI自媒体](https://www.qbitai.com/2026/11/513577.html) — 来源：量子位（发布于 11-28 22:38）
-  - 简介：这可能是有史以来，ROI（投资回报率）最高的个人博客。
-- [谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则](https://www.qbitai.com/2026/11/513555.html) — 来源：量子位（发布于 11-28 22:29）
-  - 简介：这两天转投Gemini的有福了！
-- [刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开](https://www.qbitai.com/2026/11/513535.html) — 来源：量子位（发布于 11-28 22:12）
-  - 简介：国产芯片训千亿大模型，终于有人把施工图纸摊开了
-- [Sakana AI’s CEO says its homegrown models are about more than Japan’s national security](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/) — 来源：TechCrunch AI（发布于 11-28 22:00）
-  - 简介：Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.
-- [xAI联创张国栋戴自航创业，90天搓出互联网时光机](https://www.qbitai.com/2026/11/513507.html) — 来源：量子位（发布于 11-28 20:53）
-  - 简介：这还只是热身
-- [最新：黎曼猜想证明通过独立验证！](https://www.qbitai.com/2026/11/513484.html) — 来源：量子位（发布于 11-28 20:42）
-  - 简介：六种检查全通过
-- [用Claude证明黎曼猜想的90后数学家，收到了致命威胁](https://www.qbitai.com/2026/11/513463.html) — 来源：量子位（发布于 11-28 20:25）
-  - 简介：为了证明黎曼猜想，他已经准备了十几年
-- [亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛](https://www.qbitai.com/2026/11/513428.html) — 来源：量子位（发布于 11-28 13:54）
-  - 简介：这种大模型现做的即时交互工具，能不能来一波知识付费？
+- [3年20倍，自动驾驶卡车开始收「复利」](https://www.qbitai.com/2026/11/513789.html) — 来源：量子位（发布于 11-30 08:41）
+  - 简介：原生货运物理AI
+- [From smart contact lenses to smart bandages, tech is getting closer to the human body](https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/) — 来源：TechCrunch AI（发布于 11-30 05:54）
+  - 简介：Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.
+- [Jensen Huang scheduled to testify before Congress this week](https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week) — 来源：The Verge AI（发布于 11-30 05:43）
+  - 简介：Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face que
+- [Whatever you do with AI, don’t use it to secretly record your dates](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/) — 来源：TechCrunch AI（发布于 11-30 05:29）
+  - 简介：A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.
+- [Rocket, an Indian rival to Lovable and Replit, is shutting down](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/) — 来源：TechCrunch AI（发布于 11-29 23:36）
+  - 简介：Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.
+- [o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”](https://www.qbitai.com/2026/11/513767.html) — 来源：量子位（发布于 11-29 22:27）
+  - 简介：辍学并加入AI实验室
+- [无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力](https://www.qbitai.com/2026/11/513753.html) — 来源：量子位（发布于 11-29 22:27）
+- [腾讯AI赛马：WorkBuddy已立](https://www.qbitai.com/2026/11/513721.html) — 来源：量子位（发布于 11-29 14:48）
+- [“AI股神”167页内部信曝光：A社之外，皆为输家](https://www.qbitai.com/2026/11/513695.html) — 来源：量子位（发布于 11-29 14:37）
+- [机器人也有“三折叠”了！明年量产进家庭](https://www.qbitai.com/2026/11/513654.html) — 来源：量子位（发布于 11-29 12:53）
+- [98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26](https://www.qbitai.com/2026/11/513642.html) — 来源：量子位（发布于 11-29 12:23）
+  - 简介：让安全训练持续获得新的挑战与反馈
+- [审稿人匿名的时代结束了！Claude一句话就能找出谁是谁](https://www.qbitai.com/2026/11/513627.html) — 来源：量子位（发布于 11-29 12:20）
+  - 简介：怕是要被Claude给搅黄了
+- [刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错](https://www.qbitai.com/2026/11/513611.html) — 来源：量子位（发布于 11-29 11:30）
+  - 简介：马斯克：亟需反内鬼机制
