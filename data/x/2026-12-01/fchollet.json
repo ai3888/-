@@ -1,0 +1,57 @@
+{
+ "page": "https://x.com/fchollet",
+ "collected_at": "2026-12-01T02:54:27.917Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 8,
+ "posts": [
+  {
+   "id": "2127580640875069837",
+   "url": "https://x.com/fchollet/status/2127580640875069837",
+   "author": "fchollet",
+   "name": "François Chollet",
+   "time": "2026-12-01T01:48:47.000Z",
+   "text": "This is a temporary price drop caused purely by th…",
+   "likes": 1,
+   "reposts": 0,
+   "replies": 0,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2127542620494987450",
+   "url": "https://x.com/fchollet/status/2127542620494987450",
+   "author": "fchollet",
+   "name": "François Chollet",
+   "time": "2026-11-30T23:17:43.000Z",
+   "text": "Side effect of AI progress: it's pulling black swans into the daily forecast. The long tail is fattening.",
+   "likes": 169,
+   "reposts": 10,
+   "replies": 23,
+   "views": 17543,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2127517058871251283",
+   "url": "https://x.com/fchollet/status/2127517058871251283",
+   "author": "fchollet",
+   "name": "François Chollet",
+   "time": "2026-11-30T21:36:08.000Z",
+   "text": "The human mind is an infosec nightmare. Over decades, propaganda techniques have perfected the exploitation of the exact same bugs. They never get patched. Now AI will take over that optimization work.",
+   "likes": 497,
+   "reposts": 56,
+   "replies": 58,
+   "views": 26435,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

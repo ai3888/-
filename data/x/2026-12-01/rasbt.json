@@ -1,0 +1,57 @@
+{
+ "page": "https://x.com/rasbt",
+ "collected_at": "2026-12-01T02:54:12.804Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2127554452055830864",
+   "url": "https://x.com/rasbt/status/2127554452055830864",
+   "author": "rasbt",
+   "name": "Sebastian Raschka",
+   "time": "2026-12-01T00:04:44.000Z",
+   "text": "“Anthropic”模型从公开可用的研究中获得了巨大的收益：包括 Transformer 算法、缩放定律，以及许多训练与训练后改进方面的成果。\n\n因此，在“我们必须紧跟时代步伐”这一部分中，提到了“强大的安全措施来保护模型权重和算法秘密，并打击伪造数据的行为”。",
+   "likes": 1427,
+   "reposts": 169,
+   "replies": 72,
+   "views": 53083,
+   "context": "",
+   "quoted": "在《我们必须控制人工智能的发展速度》一文中，我提出我们需要适当减缓人工智能发展的速度，以确保安全性能够得到保障。现在我又写了一篇关于人工智能立法的第二篇论文，其中提出了五条原则，包括对递归自我改进的速度限制，这样就能确保人类能够跟上人工智能发展的步伐。",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2127410178278522968",
+   "url": "https://x.com/rasbt/status/2127410178278522968",
+   "author": "rasbt",
+   "name": "Sebastian Raschka",
+   "time": "2026-11-30T14:31:26.000Z",
+   "text": "Wow, Antigravity feels like a straight-up ChatGPT/Codex clone.\n\nBut hey, that's a good thing. Familiar = convenient :)",
+   "likes": 552,
+   "reposts": 12,
+   "replies": 98,
+   "views": 39751,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2127486918954795428",
+   "url": "https://x.com/rasbt/status/2127486918954795428",
+   "author": "rasbt",
+   "name": "Sebastian Raschka",
+   "time": "2026-11-30T19:36:22.000Z",
+   "text": "Add a custom model option so I can plug in my local Qwen/Gemma on the DGX, and Antigravity becomes my one-stop shop :)",
+   "likes": 15,
+   "reposts": 0,
+   "replies": 7,
+   "views": 4154,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

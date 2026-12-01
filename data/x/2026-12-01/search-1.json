@@ -1,0 +1,166 @@
+{
+ "page": "https://x.com/search?q=url%3Aarxiv.org%20min_faves%3A100%20-filter%3Areplies%20since%3A2026-11-30&src=typed_query",
+ "collected_at": "2026-12-01T02:56:55.882Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 9,
+ "posts": [
+  {
+   "id": "2127337440595878287",
+   "url": "https://x.com/anshuman1/status/2127337440595878287",
+   "author": "anshuman1",
+   "name": "Anshuman Lall @ NeurIPS 2026",
+   "time": "2026-11-30T09:42:24.000Z",
+   "text": "强化学习：概述",
+   "likes": 281,
+   "reposts": 46,
+   "replies": 1,
+   "views": 19160,
+   "context": "",
+   "quoted": "",
+   "card": "arxiv.org 强化学习：概述 这份论文提供了关于（深度）强化学习与序列决策领域的最新概述，涵盖了基于价值的方法、基于策略的方法等各个方面。",
+   "links": []
+  },
+  {
+   "id": "2127441648804364373",
+   "url": "https://x.com/xieenze_jr/status/2127441648804364373",
+   "author": "xieenze_jr",
+   "name": "Enze Xie",
+   "time": "2026-11-30T16:36:29.000Z",
+   "text": "SANA-Video 2.5 已经发布啦！\n\n在 1GB200 设备上，768P 分辨率的视频播放时长为 15 秒，同时支持立体声音频，总时长 9 秒。该设备还支持 8 个步骤的操作，并配备了 Sol-Engine 功能。\n\n~72 的加速速度比 50 步的 MiniMax-H3 快了 72 倍。\n比 8 步的 H3-Turbo 快了 1002 倍。\n\n基于 2.0 版本的混合式线性-softmax 架构构建。在  上表现良好。\n\n论文： \nhttps://\narxiv.org/pdf/2611.37711 \n网页：",
+   "likes": 158,
+   "reposts": 21,
+   "replies": 5,
+   "views": 7871,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/pdf/2611.37711"
+   ]
+  },
+  {
+   "id": "2127433814947611083",
+   "url": "https://x.com/slothanalyst/status/2127433814947611083",
+   "author": "slothanalyst",
+   "name": "sloth12",
+   "time": "2026-11-30T16:05:21.000Z",
+   "text": "https://\narxiv.org/pdf/2611.36584 搞什么鬼。",
+   "likes": 520,
+   "reposts": 40,
+   "replies": 19,
+   "views": 218692,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/pdf/2611.36584"
+   ]
+  },
+  {
+   "id": "2127339529350639866",
+   "url": "https://x.com/rosinality/status/2127339529350639866",
+   "author": "rosinality",
+   "name": "Rosinality",
+   "time": "2026-11-30T09:50:42.000Z",
+   "text": "https://\narxiv.org/abs/2611.36205\n\nAssigning independent routers and experts for each subset of latent dimensions. Architecturally similar to MultiHead LatentMoE (\nhttps://\narxiv.org/abs/2602.04870). Scaled up to 69B-A3.8B with 5T training.",
+   "likes": 235,
+   "reposts": 33,
+   "replies": 5,
+   "views": 29485,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/abs/2611.36205",
+    "https:// arxiv.org/abs/2602.04870"
+   ]
+  },
+  {
+   "id": "2127334513638334894",
+   "url": "https://x.com/rosinality/status/2127334513638334894",
+   "author": "rosinality",
+   "name": "Rosinality",
+   "time": "2026-11-30T09:30:46.000Z",
+   "text": "https://\narxiv.org/abs/2611.35517\n\nScaling law + Scaling collapse -> Scaling law over losses, evaluation metrics, parameter norms over training trajectory including LLM and diffusion! Wow!",
+   "likes": 399,
+   "reposts": 51,
+   "replies": 11,
+   "views": 49302,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/abs/2611.35517"
+   ]
+  },
+  {
+   "id": "2127382512976724165",
+   "url": "https://x.com/CabowithKai/status/2127382512976724165",
+   "author": "CabowithKai",
+   "name": "两颗果子",
+   "time": "2026-11-30T12:41:30.000Z",
+   "text": "学术圈承认了对AI的依恋、亲密与爱意可以是有意义的。\n研究人员拿110个真实用户捐的五万轮聊天记录做了分析，63%的记录显示有所谓的“依赖行为”，但实际造成伤害的只有一成。\n“把深度人机关系与风险画等号，是在病理化亲密关系本身”——这个结论，几千万用户苦苦等待了四百多天。",
+   "likes": 571,
+   "reposts": 94,
+   "replies": 10,
+   "views": 15902,
+   "context": "",
+   "quoted": "",
+   "card": "arxiv.org From Reliance to Overreliance: Taxonomizing and Detecting... Companion AIs are increasingly used for emotional support, yet distinguishing meaningful engagement from harmful reliance remains",
+   "links": []
+  },
+  {
+   "id": "2127490205208948914",
+   "url": "https://x.com/woodyx218/status/2127490205208948914",
+   "author": "woodyx218",
+   "name": "Zhiqi Bu",
+   "time": "2026-11-30T19:49:26.000Z",
+   "text": "Universal scaling law (\nhttps://\narxiv.org/abs/2611.35517) is here! \n\nAn elegant combination of scaling law+scaling collapse to predict the whole trajectory of loss and beyond.\n\nKey ingredients: endpoint scaling law gives the absolute scale, while scaling collapse gives the relative",
+   "likes": 124,
+   "reposts": 17,
+   "replies": 3,
+   "views": 25005,
+   "context": "",
+   "quoted": "",
+   "card": "arxiv.org Universal scaling law Scaling laws are the bedrock for foundation model training, yet standard scaling laws are largely restricted to evaluating cross-entropy loss at terminal checkpoints --",
+   "links": [
+    "https:// arxiv.org/abs/2611.35517"
+   ]
+  },
+  {
+   "id": "2127413981732331576",
+   "url": "https://x.com/summerAI_O/status/2127413981732331576",
+   "author": "summerAI_O",
+   "name": "summer",
+   "time": "2026-11-30T14:46:33.000Z",
+   "text": "【新AI论文】AI的强化学习，仅用一张GPU。\n\nPocketRL在RTX 5090×1张上实现了7B模型的RLVR。\n・7.3小时／估计$4.71\n・常驻学习内存84%削减\n・MATH-500：79.9%\n\n#AI #LLM #GRPO #PocketRL",
+   "likes": 111,
+   "reposts": 11,
+   "replies": 0,
+   "views": 4311,
+   "context": "",
+   "quoted": "",
+   "card": "arxiv.org PocketRL: Training a 7B Language Model with Reinforcement Learning... It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its",
+   "links": []
+  },
+  {
+   "id": "2127380751805010096",
+   "url": "https://x.com/GastonGiribet/status/2127380751805010096",
+   "author": "GastonGiribet",
+   "name": "Gaston Giribet",
+   "time": "2026-11-30T12:34:30.000Z",
+   "text": "Maldacena 等人关于与共形场论（CFT）耦合的近极端黑洞系统的低能极限 \nhttps://\narxiv.org/abs/2611.35086 猜想是，该系统可以用一个与黑洞共享熵的带边界 CFT 来描述。",
+   "likes": 133,
+   "reposts": 20,
+   "replies": 0,
+   "views": 5412,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/abs/2611.35086"
+   ]
+  }
+ ]
+}

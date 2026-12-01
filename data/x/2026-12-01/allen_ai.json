@@ -1,0 +1,43 @@
+{
+ "page": "https://x.com/allen_ai",
+ "collected_at": "2026-12-01T02:52:48.937Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 7,
+ "posts": [
+  {
+   "id": "2127440274473292054",
+   "url": "https://x.com/allen_ai/status/2127440274473292054",
+   "author": "allen_ai",
+   "name": "Ai2",
+   "time": "2026-11-30T16:31:02.000Z",
+   "text": "",
+   "likes": 1472,
+   "reposts": 218,
+   "replies": 39,
+   "views": 55932,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https://github.com/allenai/olmicro"
+   ]
+  },
+  {
+   "id": "2127440276151062577",
+   "url": "https://x.com/allen_ai/status/2127440276151062577",
+   "author": "allen_ai",
+   "name": "Ai2",
+   "time": "2026-11-30T16:31:02.000Z",
+   "text": "Suites of small LMs like Pythia have enabled a wealth of open research. But since Pythia’s 2023 release, model training has come a long way.\n\nYou’ve been asking us for small open models. With Olmicro, we’re releasing a performant suite across five sizes sharing the same recipe.",
+   "likes": 60,
+   "reposts": 1,
+   "replies": 1,
+   "views": 3946,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}
