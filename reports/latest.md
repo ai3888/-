@@ -1,130 +1,130 @@
-# GitHub 项目雷达 · 2026-11-30
+# GitHub 项目雷达 · 2026-12-01
 
-> 搜到 606 个候选 → 过滤后 351 个 → 详细检查 40 个 → 入选 15 个
+> 搜到 605 个候选 → 过滤后 353 个 → 详细检查 40 个 → 入选 15 个
 
 ## 🚀 潜力股（新项目、涨得快）
 
-### [storytold/effectcraft](https://github.com/storytold/effectcraft) · 100 分
+### [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) · 99 分
 
-⭐ 9,384（+55/天） · 🍴 4,762 · 👥 179 位贡献者 · 📝 30 天 1633 次提交 · Rust · Apache-2.0 · 创建 59 天
+⭐ 1,551（+73.9/天，平均） · 🍴 131 · 👥 41 位贡献者 · 📝 30 天 217 次提交 · JavaScript · MIT · 创建 21 天
 
-> EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust
+> Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.
+
+<sub>来源：Claude Skill</sub>
+
+### [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) · 98 分
+
+⭐ 13,222（+503/天） · 🍴 1,050 · 👥 22 位贡献者 · 📝 30 天 627 次提交 · Python · MIT · 创建 88 天
+
+> Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
+
+<sub>来源：近 90 天新项目、Agent Skill</sub>
+
+### [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya) · 97 分
+
+⭐ 36,097（+40/天） · 🍴 3,229 · 👥 184 位贡献者 · 📝 30 天 229 次提交 · Python · Apache-2.0 · 创建 74 天
+
+> Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per request.
 
 <sub>来源：近 90 天新项目</sub>
 
 ## 👀 值得关注
 
-### [langgenius/dify](https://github.com/langgenius/dify) · 100 分
+### [infiniflow/ragflow](https://github.com/infiniflow/ragflow) · 100 分
 
-⭐ 162,126（+57/天） · 🍴 25,592 · 👥 1649 位贡献者 · 📝 30 天 997 次提交 · Python · NOASSERTION · 创建 1327 天
+⭐ 94,989（+77/天） · 🍴 11,454 · 👥 980 位贡献者 · 📝 30 天 768 次提交 · Go · Apache-2.0 · 创建 1085 天
 
-> Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.
-
-<sub>来源：LLM、MCP</sub>
-
-### [browser-use/browser-use](https://github.com/browser-use/browser-use) · 100 分
-
-⭐ 122,367（+69/天） · 🍴 13,695 · 👥 385 位贡献者 · 📝 30 天 664 次提交 · Python · MIT · 创建 759 天
-
-> Browser Use: open source browser agent infrastructure
-
-<sub>来源：LLM、AI Agent、MCP</sub>
-
-### [vllm-project/vllm](https://github.com/vllm-project/vllm) · 100 分
-
-⭐ 97,860（+80/天） · 🍴 25,477 · 👥 4249 位贡献者 · 📝 30 天 2209 次提交 · Python · Apache-2.0 · 创建 1389 天
-
-> A high-throughput and memory-efficient inference and serving engine for LLMs
-
-<sub>来源：LLM</sub>
-
-### [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) · 100 分
-
-⭐ 94,576（+57/天） · 🍴 12,698 · 👥 605 位贡献者 · 📝 30 天 460 次提交 · TypeScript · MIT · 创建 992 天
-
-> 🙌 OpenHands: AI-Driven Development
-
-<sub>来源：LLM、开发者工具</sub>
-
-### [BerriAI/litellm](https://github.com/BerriAI/litellm) · 100 分
-
-⭐ 64,140（+52/天） · 🍴 13,672 · 👥 1989 位贡献者 · 📝 30 天 2435 次提交 · Python · NOASSERTION · 创建 1222 天
-
-> The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]
-
-<sub>来源：LLM</sub>
-
-### [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) · 100 分
-
-⭐ 40,181（+78/天） · 🍴 4,683 · 👥 1190 位贡献者 · 📝 30 天 9323 次提交 · TypeScript · MIT · 创建 333 天
-
-> ⌥ Coding agent with the IDE wired in. Built by Stencil Labs.
-
-<sub>来源：LLM、MCP</sub>
-
-### [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) · 100 分
-
-⭐ 39,327（+108/天） · 🍴 6,388 · 👥 220 位贡献者 · 📝 30 天 689 次提交 · Python · MIT · 创建 242 天
-
-> "Vibe-Trading: Your Personal Trading Agent"
-
-<sub>来源：LLM、MCP</sub>
-
-### [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) · 100 分
-
-⭐ 42,684（+71/天） · 🍴 8,187 · 👥 75 位贡献者 · 📝 30 天 224 次提交 · TypeScript · AGPL-3.0 · 创建 1240 天
-
-> 📨 The ultimate agentic social media scheduling tool 🤖
-
-<sub>来源：AI Agent、MCP</sub>
-
-### [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) · 100 分
-
-⭐ 22,179（+94/天） · 🍴 2,165 · 👥 195 位贡献者 · 📝 30 天 318 次提交 · TypeScript · MIT · 创建 571 天
-
-> AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
+> RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.
 
 <sub>来源：AI Agent</sub>
 
-### [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) · 100 分
+### [ruvnet/ruflo](https://github.com/ruvnet/ruflo) · 100 分
 
-⭐ 121,394（+355/天） · 🍴 12,633 · 👥 107 位贡献者 · 📝 30 天 99 次提交 · JavaScript · MIT · 创建 287 天
+⭐ 82,728（+58/天） · 🍴 9,748 · 👥 107 位贡献者 · 📝 30 天 704 次提交 · TypeScript · MIT · 创建 546 天
 
-> Production-grade engineering skills for AI coding agents.
+> 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated
+
+<sub>来源：AI Agent、MCP</sub>
+
+### [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) · 100 分
+
+⭐ 64,733（+394/天） · 🍴 7,804 · 👥 350 位贡献者 · 📝 30 天 564 次提交 · Python · Apache-2.0 · 创建 337 天
+
+> DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.
+
+<sub>来源：AI Agent</sub>
+
+### [getpaseo/paseo](https://github.com/getpaseo/paseo) · 100 分
+
+⭐ 26,537（+232/天） · 🍴 3,274 · 👥 278 位贡献者 · 📝 30 天 838 次提交 · TypeScript · NOASSERTION · 创建 413 天
+
+> Orchestrate multiple coding agents from desktop and mobile
+
+<sub>来源：开发者工具</sub>
+
+### [n8n-io/n8n](https://github.com/n8n-io/n8n) · 100 分
+
+⭐ 212,704（+203/天） · 🍴 61,715 · 👥 894 位贡献者 · 📝 30 天 1896 次提交 · TypeScript · NOASSERTION · 创建 2719 天
+
+> Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
+
+<sub>来源：自部署、MCP</sub>
+
+### [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) · 100 分
+
+⭐ 97,837（+114/天） · 🍴 9,322 · 👥 327 位贡献者 · 📝 30 天 224 次提交 · TypeScript · NOASSERTION · 创建 1403 天
+
+> #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere
+
+<sub>来源：自部署</sub>
+
+### [jub0t/Concat](https://github.com/jub0t/Concat) · 100 分
+
+⭐ 23,789（+472/天） · 🍴 2,929 · 👥 63 位贡献者 · 📝 30 天 518 次提交 · Rust · AGPL-3.0 · 创建 97 天
+
+> The open-source CapCut & Edits alternative.
+
+<sub>来源：自部署</sub>
+
+### [koala73/worldmonitor](https://github.com/koala73/worldmonitor) · 100 分
+
+⭐ 91,385（+55/天） · 🍴 14,210 · 👥 188 位贡献者 · 📝 30 天 1992 次提交 · TypeScript · AGPL-3.0 · 创建 326 天
+
+> Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
+
+<sub>来源：MCP</sub>
+
+### [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) · 99 分
+
+⭐ 19,881（+1090/天） · 🍴 2,840 · 👥 16 位贡献者 · 📝 30 天 387 次提交 · Python · MIT · 创建 511 天
+
+> AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。
+
+<sub>来源：MCP</sub>
+
+### [jundot/omlx](https://github.com/jundot/omlx) · 98 分
+
+⭐ 24,134（+42/天） · 🍴 2,244 · 👥 404 位贡献者 · 📝 30 天 448 次提交 · Python · Apache-2.0 · 创建 290 天
+
+> LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
+
+<sub>来源：LLM</sub>
+
+### [TriliumNext/Trilium](https://github.com/TriliumNext/Trilium) · 97 分
+
+⭐ 39,211（+47/天） · 🍴 2,657 · 👥 534 位贡献者 · 📝 30 天 2036 次提交 · TypeScript · AGPL-3.0 · 创建 3479 天
+
+> Build your personal knowledge base with Trilium Notes
+
+<sub>来源：自部署</sub>
+
+### [pbakaus/impeccable](https://github.com/pbakaus/impeccable) · 97 分
+
+⭐ 119,945（+899/天） · 🍴 7,204 · 👥 68 位贡献者 · 📝 30 天 1394 次提交 · Rust · Apache-2.0 · 创建 380 天
+
+> The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
 
 <sub>来源：Agent Skill</sub>
-
-### [microsoft/SkillOpt](https://github.com/microsoft/SkillOpt) · 100 分
-
-⭐ 19,421（+69/天） · 🍴 1,852 · 👥 96 位贡献者 · 📝 30 天 76 次提交 · Python · MIT · 创建 205 天
-
-> SkillOpt is a text-space optimizer that trains reusable natural-language skills for frozen LLM agents through trajectory-driven edits, validation-gated updates, and deployable best_skill.md artifacts.
-
-<sub>来源：Agent Skill</sub>
-
-### [langchain-ai/langchain](https://github.com/langchain-ai/langchain) · 99 分
-
-⭐ 150,163（+44/天） · 🍴 25,208 · 👥 3754 位贡献者 · 📝 30 天 192 次提交 · Python · MIT · 创建 1505 天
-
-> The agent engineering platform.
-
-<sub>来源：LLM、AI Agent</sub>
-
-### [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) · 98 分
-
-⭐ 36,901（+42/天） · 🍴 3,954 · 👥 251 位贡献者 · 📝 30 天 285 次提交 · Python · Apache-2.0 · 创建 1052 天
-
-> Build and run agents you can see, understand and trust.
-
-<sub>来源：LLM、MCP</sub>
-
-### [decolua/9router](https://github.com/decolua/9router) · 97 分
-
-⭐ 32,999（+37/天） · 🍴 6,465 · 👥 428 位贡献者 · 📝 30 天 103 次提交 · JavaScript · MIT · 创建 329 天
-
-> Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.
-
-<sub>来源：LLM、AI Agent</sub>
 
 ---
 
