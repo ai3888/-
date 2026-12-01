@@ -1,167 +1,26 @@
 {
- "page": "https://x.com/search?q=url%3Ahuggingface.co%20min_faves%3A100%20-filter%3Areplies%20since%3A2026-11-30&src=typed_query",
- "collected_at": "2026-12-01T02:57:03.942Z",
+ "page": "https://x.com/search?q=url%3Ahuggingface.co%20min_faves%3A100%20-filter%3Areplies%20since%3A2026-12-01&src=typed_query",
+ "collected_at": "2026-12-01T14:57:30.633Z",
  "logged_in": true,
  "hours": 30,
- "found_on_page": 9,
+ "found_on_page": 1,
  "posts": [
   {
-   "id": "2127325016010400189",
-   "url": "https://x.com/_akhaliq/status/2127325016010400189",
-   "author": "_akhaliq",
-   "name": "AK",
-   "time": "2026-11-30T08:53:02.000Z",
-   "text": "英伟达推出 SANA-Video 2.5\n\n采用混合线性注意力机制来高效实现音频与视频的生成\n\n论文： \nhttps://\nhuggingface.co/papers/2611.37\n711\n…",
-   "likes": 164,
-   "reposts": 23,
-   "replies": 27,
-   "views": 18120,
-   "context": "",
-   "quoted": "",
-   "card": "",
-   "links": [
-    "https:// huggingface.co/papers/2611.37 711 …"
-   ]
-  },
-  {
-   "id": "2127466757279396168",
-   "url": "https://x.com/AsNassar/status/2127466757279396168",
-   "author": "AsNassar",
-   "name": "Ahmed Nassar",
-   "time": "2026-11-30T18:16:16.000Z",
-   "text": "",
-   "likes": 223,
-   "reposts": 26,
-   "replies": 6,
-   "views": 8337,
-   "context": "",
-   "quoted": "",
-   "card": "",
-   "links": [
-    "https://huggingface.co/ibm-granite/granite-docling-v2-2b…"
-   ]
-  },
-  {
-   "id": "2127331560626249948",
-   "url": "https://x.com/_akhaliq/status/2127331560626249948",
-   "author": "_akhaliq",
-   "name": "AK",
-   "time": "2026-11-30T09:19:02.000Z",
-   "text": "AnyStitch\n\nGenerative Large Parallax Image Stitching\n\npaper: \nhttps://\nhuggingface.co/papers/2611.37\n898\n…",
-   "likes": 117,
-   "reposts": 12,
-   "replies": 14,
-   "views": 14850,
-   "context": "",
-   "quoted": "",
-   "card": "",
-   "links": [
-    "https:// huggingface.co/papers/2611.37 898 …"
-   ]
-  },
-  {
-   "id": "2127364697682755676",
-   "url": "https://x.com/wokalski/status/2127364697682755676",
-   "author": "wokalski",
-   "name": "Wojtek Czekalski",
-   "time": "2026-11-30T11:30:43.000Z",
-   "text": "An open weights jev for audio has been released by Qwen:",
-   "likes": 231,
-   "reposts": 9,
-   "replies": 8,
-   "views": 14213,
-   "context": "",
-   "quoted": "",
-   "card": "goodwin71/Qwen-Audio-Jev-Base at main",
-   "links": []
-  },
-  {
-   "id": "2127338245642178696",
-   "url": "https://x.com/mikan_919_main/status/2127338245642178696",
-   "author": "mikan_919_main",
-   "name": "摘果みかん / Mikan 919",
-   "time": "2026-11-30T09:45:36.000Z",
-   "text": "https://\nhuggingface.co/Abiray/Inkling\n-2-Mini-Unbound-Uncensored-v3.1-GSQ-RCO-GGUF\n…\n这真的超级热血。\n除了修正了Inkling2mini的长考习惯和循环问题的Unbound之外，还加入了GSQ-RCO的超压缩模型。而且还附带了Uncensored版本。\n现在正在试用中，但应该会非常棒。",
-   "likes": 483,
-   "reposts": 31,
+   "id": "2127695420914532806",
+   "url": "https://x.com/oracomputing/status/2127695420914532806",
+   "author": "oracomputing",
+   "name": "Ora Computing",
+   "time": "2026-12-01T09:24:53.000Z",
+   "text": "我们将 Thinking Machines 公司的 Inkling-2-Mini（26B 字节的模型）压缩后的文件大小从 18.9GB 减少到了 8.4GB，同时保留了 97.9%的基准测试准确率。如果我们使用更小的版本进行压缩，文件大小会进一步减少到 7.8GB，此时仍能保持 96.3%的准确率。\n\n这两种方法都在 llama.cpp 中本地运行，包含视觉功能：\n \nhttps://\nhuggingface.co/oracomputing/I\nnkling-2-Mini-Ora-GGUF\n… \n(1/4)",
+   "likes": 492,
+   "reposts": 52,
    "replies": 12,
-   "views": 26425,
-   "context": "",
-   "quoted": "",
-   "card": "Abiray/Inkling-2-Mini-Unbound-Uncensored-v3.1-GSQ-RCO-GGUF · Hugging Face",
-   "links": [
-    "https:// huggingface.co/Abiray/Inkling -2-Mini-Unbound-Uncensored-v3.1-GSQ-RCO-GGUF …"
-   ]
-  },
-  {
-   "id": "2127440824640409865",
-   "url": "https://x.com/shinboson/status/2127440824640409865",
-   "author": "shinboson",
-   "name": "𝞍 Shin Megami Boson 𝞍",
-   "time": "2026-11-30T16:33:13.000Z",
-   "text": "I made a version of inkling that fits in under 3.9 GB of RAM but keeps 96% of the long-context reasoning ability that the original has at 9.6 tk/s on an iphone air \nhttps://\nhuggingface.co/shinmegamiboso\nn/Inkling-2-Mini-LookAtMyQuant-3.9-5.6GB\n…",
-   "likes": 852,
-   "reposts": 37,
-   "replies": 21,
-   "views": 34759,
+   "views": 15712,
    "context": "",
    "quoted": "",
    "card": "",
    "links": [
-    "https:// huggingface.co/shinmegamiboso n/Inkling-2-Mini-LookAtMyQuant-3.9-5.6GB …"
-   ]
-  },
-  {
-   "id": "2127460394537021551",
-   "url": "https://x.com/kandinskylab_ai/status/2127460394537021551",
-   "author": "kandinskylab_ai",
-   "name": "KandinskyLab.AI",
-   "time": "2026-11-30T17:50:59.000Z",
-   "text": "KVAE-3.0 is here!\n\nOur new VAE family brings latent alignment to images, video & stereo audio. Better latents for better generation.\n\n Code + weights (MIT):\n\nhttps://\ngithub.com/kandinskylab/k\nvae\n…\n\n Paper (upvotes are welcome!):\n\nhttps://\nhuggingface.co/papers/2611.36\n545\n…\n\nHere’s what’s new",
-   "likes": 155,
-   "reposts": 22,
-   "replies": 3,
-   "views": 7288,
-   "context": "",
-   "quoted": "",
-   "card": "",
-   "links": [
-    "https:// github.com/kandinskylab/k vae …",
-    "https:// huggingface.co/papers/2611.36 545 …"
-   ]
-  },
-  {
-   "id": "2127323911394115856",
-   "url": "https://x.com/ashxhart/status/2127323911394115856",
-   "author": "ashxhart",
-   "name": "Ash Hart",
-   "time": "2026-11-30T08:48:38.000Z",
-   "text": "",
-   "likes": 123,
-   "reposts": 14,
-   "replies": 11,
-   "views": 9701,
-   "context": "",
-   "quoted": "",
-   "card": "TensorFold/GLM-5.3-TFQ-Ultra · Hugging Face",
-   "links": []
-  },
-  {
-   "id": "2127429541866225765",
-   "url": "https://x.com/atomic_chat_hq/status/2127429541866225765",
-   "author": "atomic_chat_hq",
-   "name": "atomic.chat",
-   "time": "2026-11-30T15:48:23.000Z",
-   "text": "Run Clipstral locally on 0.5 GB RAM \n\n\n@MistralAI\n 's new embedding model makes 1.5x fewer mistakes on photos than Google's EmbeddingGemma 2. We quantized it and the sweet spot is our 569 MB Q3_K that keeps 97% of the original's accuracy!\n\nGet GGUFs \n\nhttps://\nhuggingface.co/AtomicChat/Mis\ntral-Multimodal-Embed-1B-GGUF\n…",
-   "likes": 246,
-   "reposts": 15,
-   "replies": 3,
-   "views": 8896,
-   "context": "",
-   "quoted": "Meet Mistral Multimodal Embed, aka Clipstral: a 1.2B-parameter open-weight model that embeds images, videos and multilingual text into one shared space. It delivers the strongest image and video retrieval performance of any open-weight multimodal model with up to 4B parameters.",
-   "card": "",
-   "links": [
-    "https:// huggingface.co/AtomicChat/Mis tral-Multimodal-Embed-1B-GGUF …"
+    "https:// huggingface.co/oracomputing/I nkling-2-Mini-Ora-GGUF …"
    ]
   }
  ]
