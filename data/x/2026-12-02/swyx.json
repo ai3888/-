@@ -1,0 +1,73 @@
+{
+ "page": "https://x.com/swyx",
+ "collected_at": "2026-12-02T15:11:49.925Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2128126172194373954",
+   "url": "https://x.com/swyx/status/2128126172194373954",
+   "author": "swyx",
+   "name": "swyx",
+   "time": "2026-12-02T13:56:32.000Z",
+   "text": "once again we have built the Torment Nexus from the hit tv show, Don’t Build the Torment Nexus",
+   "likes": 13,
+   "reposts": 0,
+   "replies": 21,
+   "views": 3436,
+   "context": "",
+   "quoted": "GTA VI got some people banned over nudity on stream. With our decision models like d1.2 or d1.2-ultra, you could run a NSFW check on every image before it goes to the stream, for about $1 an hour with our API, in real time. Just as a family-friendly example, here I use one d1.2",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2128080658828599431",
+   "url": "https://x.com/swyx/status/2128080658828599431",
+   "author": "swyx",
+   "name": "swyx",
+   "time": "2026-12-02T10:55:41.000Z",
+   "text": "inventor of the self driving car btw\n\ntotal ai engineering victory",
+   "likes": 39,
+   "reposts": 2,
+   "replies": 18,
+   "views": 6829,
+   "context": "",
+   "quoted": "hows that prediction looking, gartner x.com/swyx/status/18…",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2127851987467444559",
+   "url": "https://x.com/swyx/status/2127851987467444559",
+   "author": "swyx",
+   "name": "swyx",
+   "time": "2026-12-01T19:47:02.000Z",
+   "text": "ok i know im kind of late to the bandwagon but holy shit gemini neon is the best performance engineer i've ever seen. fast, knowledgeable, comprehensive.\n\n2 prompts:\n- \"find speed issues\"\n- \"fix for perf and perceived perf\"\n\nand its basically unlimited for $200/mo lol.\n\nonly",
+   "likes": 446,
+   "reposts": 29,
+   "replies": 180,
+   "views": 49151,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2127866793515688334",
+   "url": "https://x.com/swyx/status/2127866793515688334",
+   "author": "swyx",
+   "name": "swyx",
+   "time": "2026-12-01T20:45:52.000Z",
+   "text": "anyway here's GDM on Gemini 4 posttraining \nhttps://\nx.com/latentspacepod\n/status/2127866374819332408\n…\n\npodcast plug!",
+   "likes": 6,
+   "reposts": 0,
+   "replies": 2,
+   "views": 3218,
+   "context": "",
+   "quoted": "Post-Training for Gemini 4: Neon, Hydrogen, Carbon, Decisions! @melvinjohnsonp (VP Post-Training for Gemini) and @osanseviero (DX Lead) from @GoogleDeepMind join us to explain how they locked in to make Gemini 4 the best frontier model GDM has ever produced: • Why turning",
+   "card": "",
+   "links": []
+  }
+ ]
+}

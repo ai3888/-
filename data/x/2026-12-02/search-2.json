@@ -1,0 +1,189 @@
+{
+ "page": "https://x.com/search?q=url%3Ahuggingface.co%20min_faves%3A100%20-filter%3Areplies%20since%3A2026-12-01&src=typed_query",
+ "collected_at": "2026-12-02T15:13:02.485Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 10,
+ "posts": [
+  {
+   "id": "2127824252258652395",
+   "url": "https://x.com/julien_c/status/2127824252258652395",
+   "author": "julien_c",
+   "name": "Julien Chaumond",
+   "time": "2026-12-01T17:56:49.000Z",
+   "text": "新的掉落物品",
+   "likes": 549,
+   "reposts": 50,
+   "replies": 13,
+   "views": 34381,
+   "context": "",
+   "quoted": "",
+   "card": "Amazon-FMR/Ergo · Hugging Face",
+   "links": []
+  },
+  {
+   "id": "2127834493067333995",
+   "url": "https://x.com/ClementDelangue/status/2127834493067333995",
+   "author": "ClementDelangue",
+   "name": "clem",
+   "time": "2026-12-01T18:37:31.000Z",
+   "text": "亚马逊也通过 Ergo 加入了开源 AI 领域的发展行列，该技术在软件工程和智能工作流程方面处于领先地位。让我们一起努力吧！    \n\n高频频道上的开放权重： \nhttps://\nhuggingface.co/Amazon-FMR/Ergo",
+   "likes": 1519,
+   "reposts": 182,
+   "replies": 92,
+   "views": 87899,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/Amazon-FMR/Ergo"
+   ]
+  },
+  {
+   "id": "2128107259175600525",
+   "url": "https://x.com/antirez/status/2128107259175600525",
+   "author": "antirez",
+   "name": "antirez",
+   "time": "2026-12-02T12:41:23.000Z",
+   "text": "https://\n因此，DwarfStar GGUF。 \nhuggingface.co/antirez/ergo-g\nguf\n… \n实施工作也在接下来的几小时或几天内进行。目前系统已经可以正常运行了，不过我还想进行一些质量检查、优化等工作。主要是采用固态存储进行流处理，不过使用三台机器的话，应该也能以流水线模式运行吧。",
+   "likes": 111,
+   "reposts": 8,
+   "replies": 11,
+   "views": 6440,
+   "context": "",
+   "quoted": "",
+   "card": "antirez/ergo-gguf · Hugging Face",
+   "links": [
+    "因此，DwarfStar GGUF。 huggingface.co/antirez/ergo-g guf …"
+   ]
+  },
+  {
+   "id": "2127825061734392161",
+   "url": "https://x.com/pabbeel/status/2127825061734392161",
+   "author": "pabbeel",
+   "name": "Pieter Abbeel",
+   "time": "2026-12-01T18:00:02.000Z",
+   "text": "",
+   "likes": 977,
+   "reposts": 163,
+   "replies": 42,
+   "views": 68927,
+   "context": "",
+   "quoted": "",
+   "card": "Introducing Amazon Ergo",
+   "links": [
+    "https://aboutamazon.com/amazon-ergo",
+    "https://huggingface.co/Amazon-FMR/Ergo"
+   ]
+  },
+  {
+   "id": "2127834649129042005",
+   "url": "https://x.com/MiaAI_lab/status/2127834649129042005",
+   "author": "MiaAI_lab",
+   "name": "Mia",
+   "time": "2026-12-01T18:38:08.000Z",
+   "text": "AMAZON released a FRONTIER open-weight model! \n\nAmazon Ergo. LET'S GO!!!!\n\nI'm super exited for this one!\n\n\nhttps://\nhuggingface.co/Amazon-FMR/Ergo",
+   "likes": 2187,
+   "reposts": 198,
+   "replies": 127,
+   "views": 134218,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/Amazon-FMR/Ergo"
+   ]
+  },
+  {
+   "id": "2127845449185030177",
+   "url": "https://x.com/Israfilv2/status/2127845449185030177",
+   "author": "Israfilv2",
+   "name": "Israfil",
+   "time": "2026-12-01T19:21:03.000Z",
+   "text": "holy f**k, uncensored ai video with sound for free \n\n\nhttps://\nhuggingface.co/spaces/baka999\n/MiniMax-H3-Turbo-Lora-UNCENSORED\n…\n\nminimax h3 on hugging face's free gpus, prompt in, clip with sound out. no install.\n\nbookmark this before it gets taken down",
+   "likes": 287,
+   "reposts": 20,
+   "replies": 17,
+   "views": 38804,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/spaces/baka999 /MiniMax-H3-Turbo-Lora-UNCENSORED …"
+   ]
+  },
+  {
+   "id": "2127748051209277605",
+   "url": "https://x.com/sakatayasha/status/2127748051209277605",
+   "author": "sakatayasha",
+   "name": "Sakata",
+   "time": "2026-12-01T12:54:01.000Z",
+   "text": "TOP  50 FREE UNCENSORED MODELS\n\n1. deepseek v4 pro 9b heretic\n\nhttps://\nhuggingface.co/xtools-at/Deep\nSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic\n…\n\n2. qwen3.8 27b fable cold fusion\n\nhttps://\nhuggingface.co/DavidAU/Qwen3.\n8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU\n…\n\n3. qwen3.6 35b uncensored\n\nhttps://\nhuggingface.co/HauhauCS/Qwen3\n.6-35B-A3B-Uncensored-HauhauCS-Aggressive\n…\n\n4. qwen3.8 27b abliterated\n\nhttps://\nhuggingface.co/huihui-ai/Huih\nui-Qwen3.8-27B-abliterated\n…\n\n5. qwen3.8 27b uncensored",
+   "likes": 757,
+   "reposts": 133,
+   "replies": 21,
+   "views": 38848,
+   "context": "",
+   "quoted": "",
+   "card": "xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic · Hugging Face",
+   "links": [
+    "https:// huggingface.co/xtools-at/Deep Seek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic …",
+    "https:// huggingface.co/DavidAU/Qwen3. 8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU …",
+    "https:// huggingface.co/HauhauCS/Qwen3 .6-35B-A3B-Uncensored-HauhauCS-Aggressive …",
+    "https:// huggingface.co/huihui-ai/Huih ui-Qwen3.8-27B-abliterated …"
+   ]
+  },
+  {
+   "id": "2127842857579122936",
+   "url": "https://x.com/hublabs/status/2127842857579122936",
+   "author": "hublabs",
+   "name": "Hub",
+   "time": "2026-12-01T19:10:45.000Z",
+   "text": "600,000+ downloads in 2 weeks on  \n@huggingface\n\n\nWhile some push to restrict open-source AI, we're on our way to becoming the largest provider of open-source data for robotics.\n\nRelease #3 drops tomorrow.\n\nDataset: \nhttps://\nhuggingface.co/datasets/HubLa\nbs/HubEgo-100K\n…",
+   "likes": 170,
+   "reposts": 117,
+   "replies": 149,
+   "views": 8400,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/datasets/HubLa bs/HubEgo-100K …"
+   ]
+  },
+  {
+   "id": "2127831128346366129",
+   "url": "https://x.com/bnjmn_marie/status/2127831128346366129",
+   "author": "bnjmn_marie",
+   "name": "Benjamin Marie",
+   "time": "2026-12-01T18:24:08.000Z",
+   "text": "Amazon released a big model. \n1.1TA55B\n\n Looks very good. Maybe as good as Kimi 3.1 pro.",
+   "likes": 161,
+   "reposts": 13,
+   "replies": 8,
+   "views": 9704,
+   "context": "",
+   "quoted": "",
+   "card": "Amazon-FMR/Ergo · Hugging Face",
+   "links": []
+  },
+  {
+   "id": "2128035894607368282",
+   "url": "https://x.com/_akhaliq/status/2128035894607368282",
+   "author": "_akhaliq",
+   "name": "AK",
+   "time": "2026-12-02T07:57:48.000Z",
+   "text": "Video Models as Generative Renderers\n\nFoundations, Interfaces, Systems, and Beyond\n\npaper: \nhttps://\nhuggingface.co/papers/2612.02\n428\n…",
+   "likes": 156,
+   "reposts": 21,
+   "replies": 11,
+   "views": 13611,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/papers/2612.02 428 …"
+   ]
+  }
+ ]
+}

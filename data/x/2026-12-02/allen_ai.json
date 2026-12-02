@@ -1,0 +1,43 @@
+{
+ "page": "https://x.com/allen_ai",
+ "collected_at": "2026-12-02T15:07:54.017Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 5,
+ "posts": [
+  {
+   "id": "2127798089943556132",
+   "url": "https://x.com/allen_ai/status/2127798089943556132",
+   "author": "allen_ai",
+   "name": "Ai2",
+   "time": "2026-12-01T16:12:51.000Z",
+   "text": "Meet DR Tulu 2, an open 4B deep research agent trained with our new DR-Anything framework in simulated search environments.\n\nAcross 10 benchmarks, it beat Tongyi DeepResearch with a page summarizer by 9.7 points on average. \n\n\nhttps://\ngithub.com/allenai/dr-tul\nu2\n…",
+   "likes": 381,
+   "reposts": 91,
+   "replies": 44,
+   "views": 32423,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// github.com/allenai/dr-tul u2 …"
+   ]
+  },
+  {
+   "id": "2127798091470291044",
+   "url": "https://x.com/allen_ai/status/2127798091470291044",
+   "author": "allen_ai",
+   "name": "Ai2",
+   "time": "2026-12-01T16:12:52.000Z",
+   "text": "DR agents usually learn through reinforcement learning (RL) with live search APIs. A single run for our original DR Tulu cost ~$5K in API fees alone.\n\nSimulated search is cheaper, but agents trained on it can struggle on the live web. It might seem like there’s no alternative…",
+   "likes": 12,
+   "reposts": 0,
+   "replies": 1,
+   "views": 1582,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

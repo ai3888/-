@@ -1,0 +1,25 @@
+{
+ "page": "https://x.com/MistralAI",
+ "collected_at": "2026-12-02T15:08:21.430Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 5,
+ "posts": [
+  {
+   "id": "2127701393465311549",
+   "url": "https://x.com/MistralAI/status/2127701393465311549",
+   "author": "MistralAI",
+   "name": "Mistral AI",
+   "time": "2026-12-01T09:48:37.000Z",
+   "text": "Voxtral Small 24B ranks #1 among open-source models on Voice Arena's Entity Benchmark, leading on names, emails and digits.",
+   "likes": 846,
+   "reposts": 77,
+   "replies": 103,
+   "views": 37097,
+   "context": "",
+   "quoted": "Mistral's Voxtral Small 24B ranks #1 of 33 open-weights models on Voice Arena's Entity Benchmark. Voxtral Small 24B scores 68.4% on entity accuracy and leads with a 21.1% task success rate. Congratulations to the @MistralAI team!",
+   "card": "",
+   "links": []
+  }
+ ]
+}

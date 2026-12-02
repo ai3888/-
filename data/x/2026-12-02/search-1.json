@@ -1,0 +1,180 @@
+{
+ "page": "https://x.com/search?q=url%3Aarxiv.org%20min_faves%3A100%20-filter%3Areplies%20since%3A2026-12-01&src=typed_query",
+ "collected_at": "2026-12-02T15:12:54.931Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 12,
+ "posts": [
+  {
+   "id": "2127707512757440587",
+   "url": "https://x.com/ObhishekSaha/status/2127707512757440587",
+   "author": "ObhishekSaha",
+   "name": "Abhishek Saha",
+   "time": "2026-12-01T10:12:56.000Z",
+   "text": "刘百颖在 arXiv 上发布了一篇长达 600 页的预印本论文，该论文旨在为 RH 理论提供完整且易于理解的证明。这篇论文基于 Alpöge 最近对证明方法的简化，仅引用了现有文献中的内容，而并未采用 Lean 形式化语言进行表述。",
+   "likes": 530,
+   "reposts": 108,
+   "replies": 29,
+   "views": 91830,
+   "context": "",
+   "quoted": "",
+   "card": "arxiv.org 关于黎曼假设的完整书面证明 In this paper, we show that every nontrivial zero of $ζ(s)$ has real part 1/2. The proof follows Sernau's shorter arrangement of the Alpöge construction. We provide a complete ",
+   "links": []
+  },
+  {
+   "id": "2127762439509004435",
+   "url": "https://x.com/Tryptophan0x36/status/2127762439509004435",
+   "author": "Tryptophan0x36",
+   "name": "Shivam ;",
+   "time": "2026-12-01T13:51:12.000Z",
+   "text": "Recommending good research papers to keep you away from brainrot \n\n\nhttps://\narxiv.org/abs/2607.01904",
+   "likes": 114,
+   "reposts": 6,
+   "replies": 3,
+   "views": 19371,
+   "context": "",
+   "quoted": "This research paper is a goldmine Read it if you’re bored. https:// arxiv.org/pdf/1706.03762",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/abs/2607.01904"
+   ]
+  },
+  {
+   "id": "2127701135943217206",
+   "url": "https://x.com/alanzabihi/status/2127701135943217206",
+   "author": "alanzabihi",
+   "name": "Alan Zabihi",
+   "time": "2026-12-01T09:47:36.000Z",
+   "text": "what if i told you that ablitirated models are bs?\n\nwe tested DeepSeek and GLM vs abliterated versions. no consistent edge on security tasks. \n\nread our paper here:",
+   "likes": 166,
+   "reposts": 16,
+   "replies": 41,
+   "views": 14195,
+   "context": "",
+   "quoted": "",
+   "card": "arxiv.org Abliterated, but Better? Paired Evaluations of Cybersecurity Agents Models marketed as \"abliterated\" are used in authorized cybersecurity research to reduce refusals, but lower refusal rates",
+   "links": []
+  },
+  {
+   "id": "2127919549097939338",
+   "url": "https://x.com/DEShawResearch/status/2127919549097939338",
+   "author": "DEShawResearch",
+   "name": "D. E. Shaw Research",
+   "time": "2026-12-02T00:15:29.000Z",
+   "text": "Our article “Highly accurate first-principles models of molecular interactions” has been released on arXiv.  \n\n\nhttps://\narxiv.org/abs/2611.41399",
+   "likes": 202,
+   "reposts": 30,
+   "replies": 0,
+   "views": 9226,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/abs/2611.41399"
+   ]
+  },
+  {
+   "id": "2127813614740377991",
+   "url": "https://x.com/FutureDies/status/2127813614740377991",
+   "author": "FutureDies",
+   "name": "Dariia Porechna",
+   "time": "2026-12-01T17:14:33.000Z",
+   "text": "SHA-256 is not broken, but the 39-step attack from October is now a paper with full detail.\n\n\nhttps://\narxiv.org/abs/2611.38903\n\nEarlier this year Li et al. found a 39-step characteristic and judged it ineffective: 2^168, worse than birthday. On that same characteristic we now have a",
+   "likes": 119,
+   "reposts": 31,
+   "replies": 8,
+   "views": 9052,
+   "context": "",
+   "quoted": "",
+   "card": "arxiv.org Free State Words, Claws and Lists: A Collision Attack on 39-Step... Li et al. recently gave the first collision attack on 38-step SHA-256 and a 39-step differential characteristic, but judge",
+   "links": [
+    "https:// arxiv.org/abs/2611.38903"
+   ]
+  },
+  {
+   "id": "2127820310913163303",
+   "url": "https://x.com/SharifiZarchi/status/2127820310913163303",
+   "author": "SharifiZarchi",
+   "name": "علی شریفی زارچی",
+   "time": "2026-12-01T17:41:09.000Z",
+   "text": "Weight-space programming is not magic.\nWith WEBench (210 tasks) we show it is explainable, generalizes to unusual neural architectures and tasks, and still has obvious limits even in small networks.\n\nPreprint: \nhttps://\narxiv.org/abs/2611.37841\nCode: \nhttps://\ngithub.com/StanfordBioinf\normatics/WEBench\n…",
+   "likes": 106,
+   "reposts": 4,
+   "replies": 4,
+   "views": 5537,
+   "context": "",
+   "quoted": "We asked GPT-6 Astra to edit Qwen3.5-0.8B weights to improve math. It directly changed only 0.016% of weights, fixing 0.8B's reasoning loops & improving math up to 6x and even instruction following 3x, without gradients or training. We call this Weight-Space Programming:",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/abs/2611.37841",
+    "https:// github.com/StanfordBioinf ormatics/WEBench …"
+   ]
+  },
+  {
+   "id": "2127831814131867717",
+   "url": "https://x.com/anshuman1/status/2127831814131867717",
+   "author": "anshuman1",
+   "name": "Anshuman Lall @ NeurIPS 2026",
+   "time": "2026-12-01T18:26:52.000Z",
+   "text": "Lecture Notes on Statistical Physics and Neural Networks",
+   "likes": 190,
+   "reposts": 27,
+   "replies": 0,
+   "views": 8511,
+   "context": "",
+   "quoted": "",
+   "card": "arxiv.org Lecture Notes on Statistical Physics and Neural Networks These lecture notes introduce some topics of classical statistical physics, particularly those that are relevant for neural networks ",
+   "links": []
+  },
+  {
+   "id": "2127831023190974725",
+   "url": "https://x.com/anshuman1/status/2127831023190974725",
+   "author": "anshuman1",
+   "name": "Anshuman Lall @ NeurIPS 2026",
+   "time": "2026-12-01T18:23:43.000Z",
+   "text": "A Mathematical Introduction to Diffusion Models",
+   "likes": 154,
+   "reposts": 24,
+   "replies": 0,
+   "views": 5432,
+   "context": "",
+   "quoted": "",
+   "card": "arxiv.org A Mathematical Introduction to Diffusion Models These notes give a proof-oriented introduction to diffusion models from the viewpoint of sampling, tracing a single arc from classical samplin",
+   "links": []
+  },
+  {
+   "id": "2127851545601404993",
+   "url": "https://x.com/singularityhack/status/2127851545601404993",
+   "author": "singularityhack",
+   "name": "0xJustice.eth",
+   "time": "2026-12-01T19:45:16.000Z",
+   "text": "Someone trained a competitive 7B model with reinforcement learning on a single RTX 5090. Under 8 hours. $4.71. Memory use down 84%.\n\nThe cost of teaching a mind just collapsed again.\n\nPocketRL:",
+   "likes": 1622,
+   "reposts": 131,
+   "replies": 30,
+   "views": 61414,
+   "context": "",
+   "quoted": "",
+   "card": "arxiv.org PocketRL: Training a 7B Language Model with Reinforcement Learning... It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its",
+   "links": []
+  },
+  {
+   "id": "2128005482208165988",
+   "url": "https://x.com/GuangYangNLP/status/2128005482208165988",
+   "author": "GuangYangNLP",
+   "name": "Guang Yang",
+   "time": "2026-12-02T05:56:58.000Z",
+   "text": "Introducing Legato 2 : turning scanned sheet music into editable digital scores, one system at a time.\n\nAccepted at #NeurIPS2026, with model weights, code, and evaluation tools now available!\n\n \nhttps://\narxiv.org/abs/2607.05769",
+   "likes": 131,
+   "reposts": 18,
+   "replies": 4,
+   "views": 5596,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/abs/2607.05769"
+   ]
+  }
+ ]
+}

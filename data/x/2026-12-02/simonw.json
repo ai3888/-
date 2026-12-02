@@ -1,0 +1,41 @@
+{
+ "page": "https://x.com/simonw",
+ "collected_at": "2026-12-02T15:11:18.535Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2127920438517116966",
+   "url": "https://x.com/simonw/status/2127920438517116966",
+   "author": "simonw",
+   "name": "Simon Willison",
+   "time": "2026-12-02T00:19:02.000Z",
+   "text": "在记录我们今年对 \n@datasetteproj\n 所做的改进方面，我已经落后了很多。所以现在我想尝试一种新方法：每天发布一个视频演示，介绍新的功能。今天就是关于大型 CSV 文件导入的演示，我几个小时前就已经发布了这个视频！",
+   "likes": 85,
+   "reposts": 4,
+   "replies": 95,
+   "views": 20601,
+   "context": "",
+   "quoted": "",
+   "card": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+   "links": []
+  },
+  {
+   "id": "2127929232341061983",
+   "url": "https://x.com/simonw/status/2127929232341061983",
+   "author": "simonw",
+   "name": "Simon Willison",
+   "time": "2026-12-02T00:53:58.000Z",
+   "text": "（这在一定程度上是一种自我激励的方式，让我更加愿意投入到视频制作中。我希望在完成一个 25 分钟的视频后，我会更加乐意直接发布作品，而不需要反复拍摄和编辑。）",
+   "likes": 12,
+   "reposts": 0,
+   "replies": 4,
+   "views": 6431,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

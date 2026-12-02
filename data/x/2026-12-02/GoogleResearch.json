@@ -1,0 +1,25 @@
+{
+ "page": "https://x.com/GoogleResearch",
+ "collected_at": "2026-12-02T15:07:38.362Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 5,
+ "posts": [
+  {
+   "id": "2127838105776554461",
+   "url": "https://x.com/GoogleResearch/status/2127838105776554461",
+   "author": "GoogleResearch",
+   "name": "Google Research",
+   "time": "2026-12-01T18:51:52.000Z",
+   "text": "今天， \n@GoogleDeepMind\n 和 \n@GoogleResearch\n 发布了 CellGemma 这一开放式的生物基础模型。该模型基于 Gemma 4 框架构建，能够预测人类细胞对药物的反应。\n\n与学术合作伙伴合作，CellGemma 的虚拟筛选预测在活体癌症样本中得到了验证。",
+   "likes": 1410,
+   "reposts": 201,
+   "replies": 37,
+   "views": 43644,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

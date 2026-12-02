@@ -1,0 +1,82 @@
+{
+ "page": "https://x.com/search?q=url%3Agithub.com%20(LLM%20OR%20agent%20OR%20model%20OR%20inference%20OR%20training)%20min_faves%3A200%20-filter%3Areplies%20since%3A2026-12-01&src=typed_query",
+ "collected_at": "2026-12-02T15:13:14.137Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 4,
+ "posts": [
+  {
+   "id": "2127798089943556132",
+   "url": "https://x.com/allen_ai/status/2127798089943556132",
+   "author": "allen_ai",
+   "name": "Ai2",
+   "time": "2026-12-01T16:12:51.000Z",
+   "text": "Meet DR Tulu 2, an open 4B deep research agent trained with our new DR-Anything framework in simulated search environments.\n\nAcross 10 benchmarks, it beat Tongyi DeepResearch with a page summarizer by 9.7 points on average. \n\n\nhttps://\ngithub.com/allenai/dr-tul\nu2\n…",
+   "likes": 381,
+   "reposts": 91,
+   "replies": 44,
+   "views": 32465,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// github.com/allenai/dr-tul u2 …"
+   ]
+  },
+  {
+   "id": "2127857666487980463",
+   "url": "https://x.com/georgecurtiss/status/2127857666487980463",
+   "author": "georgecurtiss",
+   "name": "Lam Sambert",
+   "time": "2026-12-01T20:09:36.000Z",
+   "text": "Every company wants a Palantir-grade ontology.\n\nNo one wants to pay a team of engineers for months to build it.\n\nSo we made your AI agent the engineer:\n\nhttps://\nhelix-db.com\n\nhttps://\ngithub.com/HelixDB/helix-\nfoundry\n…",
+   "likes": 517,
+   "reposts": 48,
+   "replies": 16,
+   "views": 35922,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// helix-db.com",
+    "https:// github.com/HelixDB/helix- foundry …"
+   ]
+  },
+  {
+   "id": "2127760284487921772",
+   "url": "https://x.com/elvar_official/status/2127760284487921772",
+   "author": "elvar_official",
+   "name": "Elvar",
+   "time": "2026-12-01T13:42:38.000Z",
+   "text": "Someone just open-sourced a whole game studio and it's called GameDev OS, by Scenario:\n\n\nhttps://\ngithub.com/scenario-labs/\nskills\n…\n\n170+ skills, all inside your coding agent.\n\n GameDev OS\n┃\n┣  Concept Artist\n┃ ┣  Pencil Sketch to Final Art\n┃ ┗  Sprite Sheets and Effects\n┃\n┣  3D",
+   "likes": 348,
+   "reposts": 40,
+   "replies": 20,
+   "views": 17312,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// github.com/scenario-labs/ skills …"
+   ]
+  },
+  {
+   "id": "2127749696554676633",
+   "url": "https://x.com/0xCarrera/status/2127749696554676633",
+   "author": "0xCarrera",
+   "name": "Carrera",
+   "time": "2026-12-01T13:00:33.000Z",
+   "text": "I make animations that look too good to be AI, these 15 GitHub repos are my secret\n\nthis is f*cking gold for Fable 5.2 and Opus 5.5 users\n\nSketches. Math. Launches. UI. Motion. Polish.\n\nExcalidraw → draw the idea, your agent animates it\n\nhttps://\ngithub.com/excalidraw/exc\nalidraw\n…\n\nRough.js → makes",
+   "likes": 261,
+   "reposts": 20,
+   "replies": 12,
+   "views": 20380,
+   "context": "",
+   "quoted": "Fable 5.2 can make a film from one prompt Most of those films will be forgotten in a day A longer prompt won't save them, the problem is how you direct it I broke down 9 lessons from 40 finished films, with every prompt, setting and number ↓",
+   "card": "",
+   "links": [
+    "https:// github.com/excalidraw/exc alidraw …"
+   ]
+  }
+ ]
+}

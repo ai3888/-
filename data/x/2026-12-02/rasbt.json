@@ -1,0 +1,57 @@
+{
+ "page": "https://x.com/rasbt",
+ "collected_at": "2026-12-02T15:09:38.678Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2128143357298004429",
+   "url": "https://x.com/rasbt/status/2128143357298004429",
+   "author": "rasbt",
+   "name": "Sebastian Raschka",
+   "time": "2026-12-02T15:04:50.000Z",
+   "text": "People are comparing Amazon Ergo 1.1T with Kimi K3.1 Pro, which ranks slightly ahead on the Artificial Intelligence Index. \n\nBut to be fair, Kimi K3.1 Pro is also more than 2x bigger.",
+   "likes": 21,
+   "reposts": 2,
+   "replies": 3,
+   "views": 1893,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2127904666168246741",
+   "url": "https://x.com/rasbt/status/2127904666168246741",
+   "author": "rasbt",
+   "name": "Sebastian Raschka",
+   "time": "2026-12-01T23:16:21.000Z",
+   "text": "Monday: essays on pacing the frontier. \nTuesday: a frontier open-weight model drops. \nWhat a week",
+   "likes": 981,
+   "reposts": 95,
+   "replies": 42,
+   "views": 34931,
+   "context": "",
+   "quoted": "Ergo is a new open model from Amazon. 1.1 trillion parameter mixture-of-experts model, 55 billion active parameters per token. Fine-tune it, modify it, and build it into your commercial products. Run it on your hardware or on Bedrock. (1 of 4)",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2127808898597900493",
+   "url": "https://x.com/rasbt/status/2127808898597900493",
+   "author": "rasbt",
+   "name": "Sebastian Raschka",
+   "time": "2026-12-01T16:55:48.000Z",
+   "text": "Nice! A new suite of fully open models (275M to 2.7B). Basically a Pythia for 2026.\n\nArchitecture-wise, it's a nice data point for the hybrid trend:\n\n- 4 Gated DeltaNet layers per full-attention layer (up from 3:1 in Olmo Hybrid)\n- No positional encodings at all, since the",
+   "likes": 1177,
+   "reposts": 132,
+   "replies": 55,
+   "views": 38691,
+   "context": "",
+   "quoted": "Today we’re releasing Olmicro: five fully open small language models (275M–2.7B) with checkpoints from across training, designed to make research into modern language models more accessible at modest compute budgets. https:// github.com/allenai/olmicro",
+   "card": "",
+   "links": []
+  }
+ ]
+}

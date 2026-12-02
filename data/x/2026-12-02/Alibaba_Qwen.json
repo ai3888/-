@@ -1,0 +1,41 @@
+{
+ "page": "https://x.com/Alibaba_Qwen",
+ "collected_at": "2026-12-02T15:08:08.980Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 4,
+ "posts": [
+  {
+   "id": "2127795835341840412",
+   "url": "https://x.com/Alibaba_Qwen/status/2127795835341840412",
+   "author": "Alibaba_Qwen",
+   "name": "Qwen",
+   "time": "2026-12-01T16:03:54.000Z",
+   "text": "Qwen3.8-27B 在第一个月内获得了 13000 多个点赞，创下了新的 Hub 记录。我们感谢所有与我们合作的开发者们！感谢 \n@ClementDelangue\n 和 \n@huggingface\n 团队。",
+   "likes": 1008,
+   "reposts": 56,
+   "replies": 157,
+   "views": 79103,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2127794931947516291",
+   "url": "https://x.com/Alibaba_Qwen/status/2127794931947516291",
+   "author": "Alibaba_Qwen",
+   "name": "Qwen",
+   "time": "2026-12-01T16:00:18.000Z",
+   "text": "Speech synthesis model Qwen-Audio-3.1-TTS-Plus has ranked #1 on both the Provider Voices and Controlled Voice leaderboards, excelling in native voice synthesis and voice cloning. Try it out!",
+   "likes": 582,
+   "reposts": 57,
+   "replies": 48,
+   "views": 49163,
+   "context": "",
+   "quoted": "Qwen-Audio-3.1-TTS-Plus takes #1 on both Artificial Analysis Speech Arena leaderboards: the Provider Voice Arena, ahead of Eleven v4 Turbo and Eleven v4, and the Controlled Voice Arena, ahead of HeyGen Voice and Simba 3.5 ➤ Provider Voice Arena: #1 with Alibaba's own eight",
+   "card": "",
+   "links": []
+  }
+ ]
+}
