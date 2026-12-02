@@ -1,130 +1,130 @@
-# GitHub 项目雷达 · 2026-12-01
+# GitHub 项目雷达 · 2026-12-03
 
-> 搜到 605 个候选 → 过滤后 353 个 → 详细检查 40 个 → 入选 15 个
+> 搜到 602 个候选 → 过滤后 365 个 → 详细检查 40 个 → 入选 15 个
 
 ## 🚀 潜力股（新项目、涨得快）
 
-### [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) · 99 分
+### [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) · 100 分
 
-⭐ 1,551（+73.9/天，平均） · 🍴 131 · 👥 41 位贡献者 · 📝 30 天 217 次提交 · JavaScript · MIT · 创建 21 天
+⭐ 19,601（+100.5/天） · 🍴 2,799 · 👥 635 位贡献者 · 📝 30 天 17359 次提交 · Rust · Apache-2.0 · 创建 55 天
 
-> Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.
+> SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.
 
-<sub>来源：Claude Skill</sub>
+<sub>来源：近 90 天新项目、MCP</sub>
 
-### [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) · 98 分
+### [yetone/magpie](https://github.com/yetone/magpie) · 99 分
 
-⭐ 13,222（+503/天） · 🍴 1,050 · 👥 22 位贡献者 · 📝 30 天 627 次提交 · Python · MIT · 创建 88 天
+⭐ 44,825（+369/天） · 🍴 4,128 · 👥 210 位贡献者 · 📝 30 天 4208 次提交 · Go · MIT · 创建 70 天
 
-> Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
+> Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
 
-<sub>来源：近 90 天新项目、Agent Skill</sub>
+<sub>来源：近 90 天新项目、LLM、AI Agent</sub>
 
-### [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya) · 97 分
+### [simbasjungles/free-my-tv](https://github.com/simbasjungles/free-my-tv) · 97 分
 
-⭐ 36,097（+40/天） · 🍴 3,229 · 👥 184 位贡献者 · 📝 30 天 229 次提交 · Python · Apache-2.0 · 创建 74 天
+⭐ 6,885（+160.1/天，平均） · 🍴 1,253 · 👥 124 位贡献者 · 📝 30 天 140 次提交 · Java · MIT · 创建 43 天
 
-> Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per request.
+> A fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen. One button to undo.
 
 <sub>来源：近 90 天新项目</sub>
 
 ## 👀 值得关注
 
-### [infiniflow/ragflow](https://github.com/infiniflow/ragflow) · 100 分
+### [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) · 100 分
 
-⭐ 94,989（+77/天） · 🍴 11,454 · 👥 980 位贡献者 · 📝 30 天 768 次提交 · Go · Apache-2.0 · 创建 1085 天
+⭐ 75,713（+73/天） · 🍴 59,337 · 👥 162 位贡献者 · 📝 30 天 152 次提交 · Python · MIT · 创建 326 天
 
-> RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.
-
-<sub>来源：AI Agent</sub>
-
-### [ruvnet/ruflo](https://github.com/ruvnet/ruflo) · 100 分
-
-⭐ 82,728（+58/天） · 🍴 9,748 · 👥 107 位贡献者 · 📝 30 天 704 次提交 · TypeScript · MIT · 创建 546 天
-
-> 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated
-
-<sub>来源：AI Agent、MCP</sub>
-
-### [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) · 100 分
-
-⭐ 64,733（+394/天） · 🍴 7,804 · 👥 350 位贡献者 · 📝 30 天 564 次提交 · Python · Apache-2.0 · 创建 337 天
-
-> DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.
-
-<sub>来源：AI Agent</sub>
-
-### [getpaseo/paseo](https://github.com/getpaseo/paseo) · 100 分
-
-⭐ 26,537（+232/天） · 🍴 3,274 · 👥 278 位贡献者 · 📝 30 天 838 次提交 · TypeScript · NOASSERTION · 创建 413 天
-
-> Orchestrate multiple coding agents from desktop and mobile
-
-<sub>来源：开发者工具</sub>
-
-### [n8n-io/n8n](https://github.com/n8n-io/n8n) · 100 分
-
-⭐ 212,704（+203/天） · 🍴 61,715 · 👥 894 位贡献者 · 📝 30 天 1896 次提交 · TypeScript · NOASSERTION · 创建 2719 天
-
-> Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
-
-<sub>来源：自部署、MCP</sub>
-
-### [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) · 100 分
-
-⭐ 97,837（+114/天） · 🍴 9,322 · 👥 327 位贡献者 · 📝 30 天 224 次提交 · TypeScript · NOASSERTION · 创建 1403 天
-
-> #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere
-
-<sub>来源：自部署</sub>
-
-### [jub0t/Concat](https://github.com/jub0t/Concat) · 100 分
-
-⭐ 23,789（+472/天） · 🍴 2,929 · 👥 63 位贡献者 · 📝 30 天 518 次提交 · Rust · AGPL-3.0 · 创建 97 天
-
-> The open-source CapCut & Edits alternative.
-
-<sub>来源：自部署</sub>
-
-### [koala73/worldmonitor](https://github.com/koala73/worldmonitor) · 100 分
-
-⭐ 91,385（+55/天） · 🍴 14,210 · 👥 188 位贡献者 · 📝 30 天 1992 次提交 · TypeScript · AGPL-3.0 · 创建 326 天
-
-> Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
-
-<sub>来源：MCP</sub>
-
-### [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) · 99 分
-
-⭐ 19,881（+1090/天） · 🍴 2,840 · 👥 16 位贡献者 · 📝 30 天 387 次提交 · Python · MIT · 创建 511 天
-
-> AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。
-
-<sub>来源：MCP</sub>
-
-### [jundot/omlx](https://github.com/jundot/omlx) · 98 分
-
-⭐ 24,134（+42/天） · 🍴 2,244 · 👥 404 位贡献者 · 📝 30 天 448 次提交 · Python · Apache-2.0 · 创建 290 天
-
-> LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
+> LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
 
 <sub>来源：LLM</sub>
 
-### [TriliumNext/Trilium](https://github.com/TriliumNext/Trilium) · 97 分
+### [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) · 100 分
 
-⭐ 39,211（+47/天） · 🍴 2,657 · 👥 534 位贡献者 · 📝 30 天 2036 次提交 · TypeScript · AGPL-3.0 · 创建 3479 天
+⭐ 94,618（+451.5/天） · 🍴 8,882 · 👥 160 位贡献者 · 📝 30 天 1801 次提交 · TypeScript · Apache-2.0 · 创建 267 天
 
-> Build your personal knowledge base with Trilium Notes
+> Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
+
+<sub>来源：AI Agent、Agent Skill、MCP</sub>
+
+### [different-ai/openwork](https://github.com/different-ai/openwork) · 100 分
+
+⭐ 24,657（+76.6/天，平均） · 🍴 2,507 · 👥 86 位贡献者 · 📝 30 天 899 次提交 · TypeScript · NOASSERTION · 创建 322 天
+
+> The open-source alternative to Claude Cowork (powered by opencode)
+
+<sub>来源：AI Agent、自部署、MCP</sub>
+
+### [elie222/rakazo](https://github.com/elie222/rakazo) · 100 分
+
+⭐ 10,795（+97.3/天，平均） · 🍴 1,908 · 👥 267 位贡献者 · 📝 30 天 2893 次提交 · TypeScript · Apache-2.0 · 创建 111 天
+
+> Open-source Grok Bot alternative. Choose your own model and sandbox.
 
 <sub>来源：自部署</sub>
 
-### [pbakaus/impeccable](https://github.com/pbakaus/impeccable) · 97 分
+### [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) · 100 分
 
-⭐ 119,945（+899/天） · 🍴 7,204 · 👥 68 位贡献者 · 📝 30 天 1394 次提交 · Rust · Apache-2.0 · 创建 380 天
+⭐ 107,653（+133.5/天） · 🍴 11,328 · 👥 57 位贡献者 · 📝 30 天 79 次提交 · Python · BSD-3-Clause · 创建 779 天
 
-> The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
+> 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev
 
-<sub>来源：Agent Skill</sub>
+<sub>来源：MCP</sub>
+
+### [coollabsio/coolify](https://github.com/coollabsio/coolify) · 99 分
+
+⭐ 67,515（+54/天） · 🍴 6,176 · 👥 783 位贡献者 · 📝 30 天 567 次提交 · PHP · Apache-2.0 · 创建 2136 天
+
+> An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.
+
+<sub>来源：自部署</sub>
+
+### [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) · 99 分
+
+⭐ 28,562（+93.5/天） · 🍴 2,570 · 👥 142 位贡献者 · 📝 30 天 1005 次提交 · Python · Apache-2.0 · 创建 256 天
+
+> Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.
+
+<sub>来源：Agent Skill、MCP</sub>
+
+### [t8y2/dbx](https://github.com/t8y2/dbx) · 99 分
+
+⭐ 32,207（+71/天） · 🍴 2,950 · 👥 485 位贡献者 · 📝 30 天 915 次提交 · Rust · Apache-2.0 · 创建 217 天
+
+> lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。
+
+<sub>来源：MCP</sub>
+
+### [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) · 99 分
+
+⭐ 121,342（+155/天） · 🍴 10,565 · 👥 427 位贡献者 · 📝 30 天 1338 次提交 · TypeScript · Apache-2.0 · 创建 457 天
+
+> Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More
+
+<sub>来源：AI Agent、Claude Skill</sub>
+
+### [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) · 98 分
+
+⭐ 81,367（+69/天） · 🍴 6,411 · 👥 426 位贡献者 · 📝 30 天 431 次提交 · Python · Apache-2.0 · 创建 328 天
+
+> Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.
+
+<sub>来源：LLM、MCP</sub>
+
+### [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) · 98 分
+
+⭐ 60,185（+70/天） · 🍴 4,853 · 👥 183 位贡献者 · 📝 30 天 200 次提交 · TypeScript · Apache-2.0 · 创建 447 天
+
+> Chrome DevTools for coding agents
+
+<sub>来源：MCP</sub>
+
+### [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) · 98 分
+
+⭐ 49,509（+46/天） · 🍴 4,160 · 👥 243 位贡献者 · 📝 30 天 455 次提交 · C · MIT · 创建 280 天
+
+> Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.
+
+<sub>来源：开发者工具、MCP</sub>
 
 ---
 
