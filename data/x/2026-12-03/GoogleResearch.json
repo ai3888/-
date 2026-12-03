@@ -1,0 +1,26 @@
+{
+ "page": "https://x.com/GoogleResearch",
+ "collected_at": "2026-12-03T13:40:48.629Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 5,
+ "note": "fallback-dom v4：X 新前端无 data-testid/time，时间按帖头文本推算，互动数写 0",
+ "posts": [
+  {
+   "id": "2128188069178437849",
+   "url": "https://x.com/GoogleResearch/status/2128188069178437849",
+   "author": "GoogleResearch",
+   "name": "",
+   "time": "2026-12-02T18:40:48.629Z",
+   "text": "We built HardwareDx to automate hardware fault diagnosis across 50+ ML clusters. In live A/B tests, it cut new cluster QA delivery time by up to 28% and live repair downtime by up to 18%: goo.gle/4B1FUdA",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "page": "https://x.com/GoogleDeepMind",
+ "collected_at": "2026-12-03T13:40:42.962Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 5,
+ "note": "fallback-dom v4：X 新前端无 data-testid/time，时间按帖头文本推算，互动数写 0",
+ "posts": [
+  {
+   "id": "2128176059686248660",
+   "url": "https://x.com/GoogleDeepMind/status/2128176059686248660",
+   "author": "GoogleDeepMind",
+   "name": "",
+   "time": "2026-12-02T17:40:42.962Z",
+   "text": "We’re releasing two new Gemini Audio models:\n\n🔵 Gemini 4 Live: Fast, natural voice conversations, plus optional thinking for complex tasks.\n\n🔵 Gemini 4 Live Translate: Quicker, more accurate spoken translation across 70+ languages.",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

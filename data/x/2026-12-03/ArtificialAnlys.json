@@ -1,0 +1,58 @@
+{
+ "page": "https://x.com/ArtificialAnlys",
+ "collected_at": "2026-12-03T13:41:24.477Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "note": "fallback-dom v4：X 新前端无 data-testid/time，时间按帖头文本推算，互动数写 0",
+ "posts": [
+  {
+   "id": "2128483904474775868",
+   "url": "https://x.com/ArtificialAnlys/status/2128483904474775868",
+   "author": "ArtificialAnlys",
+   "name": "",
+   "time": "2026-12-03T13:38:24.477Z",
+   "text": "OpenBMB’s MiniCPM5-15B-A2.5B scores 11 on the Artificial Analysis Intelligence Index, the highest of any open weights model with under 4B active parameters\n\n@OpenBMB is a China-based lab jointly founded by Tsinghua University's NLP Lab and ModelBest Inc. Its new 15B total 显示更多",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2128177998482588033",
+   "url": "https://x.com/ArtificialAnlys/status/2128177998482588033",
+   "author": "ArtificialAnlys",
+   "name": "",
+   "time": "2026-12-02T17:41:24.477Z",
+   "text": "Google just released Gemini 4 Live: at its High thinking level it scores 79.6% on 𝜏-Voice 2.0 agentic customer service calls and starts speaking faster than every higher-scoring model we time (0.39s)\n\n➤ Artificial Analysis Speech to Speech Index: #4 at 83.4\n\n➤ 𝜏-Voice 2.0: 显示更多",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2128172393478898103",
+   "url": "https://x.com/ArtificialAnlys/status/2128172393478898103",
+   "author": "ArtificialAnlys",
+   "name": "",
+   "time": "2026-12-02T17:41:24.477Z",
+   "text": "Fish Audio S3 Pro is the new #1 on the Artificial Analysis Pronunciation Robustness leaderboard, and debuts in the top four of the Text to Speech Arena\n\nFish Audio has released S3 Pro, built for accuracy and low latency in voice agents. We evaluated it on Pronunciation 显示更多",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

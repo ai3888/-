@@ -1,0 +1,42 @@
+{
+ "page": "https://x.com/allen_ai",
+ "collected_at": "2026-12-03T13:41:47.709Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "note": "fallback-dom v4：X 新前端无 data-testid/time，时间按帖头文本推算，互动数写 0",
+ "posts": [
+  {
+   "id": "2128163475713106245",
+   "url": "https://x.com/allen_ai/status/2128163475713106245",
+   "author": "allen_ai",
+   "name": "",
+   "time": "2026-12-02T16:41:47.709Z",
+   "text": "Meet MolmoWeb 2, a family of visual web agents that handle long browsing tasks out of the box. Devs can build on them w/ open weights (4B, 9B, & 27B) & training data.\n\nWe developed them via reinforcement learning (RL) on live websites. 🧵\n\ngithub.com/allenai/molmow…",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2128147235556970509",
+   "url": "https://x.com/allen_ai/status/2128147235556970509",
+   "author": "allen_ai",
+   "name": "",
+   "time": "2026-12-02T15:41:47.709Z",
+   "text": "Shippy, @SkylightMarine’s AI agent for maritime data, is now available to all Skylight users.\n\nAsk about a vessel, an EEZ, or a protected area in plain language. Get back the activity worth a closer look, each linked back to Skylight so you can check it.",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

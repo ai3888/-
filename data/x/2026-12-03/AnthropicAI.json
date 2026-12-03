@@ -1,0 +1,42 @@
+{
+ "page": "https://x.com/AnthropicAI",
+ "collected_at": "2026-12-03T13:40:38.086Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 5,
+ "note": "fallback-dom v4：X 新前端无 data-testid/time，时间按帖头文本推算，互动数写 0",
+ "posts": [
+  {
+   "id": "2128328091781226844",
+   "url": "https://x.com/AnthropicAI/status/2128328091781226844",
+   "author": "AnthropicAI",
+   "name": "",
+   "time": "2026-12-03T03:40:38.086Z",
+   "text": "Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography:\n\nWe strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of 显示更多",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2128191064435802542",
+   "url": "https://x.com/AnthropicAI/status/2128191064435802542",
+   "author": "AnthropicAI",
+   "name": "",
+   "time": "2026-12-02T18:40:38.086Z",
+   "text": "How is AI use connected to people’s wellbeing?\n\nWe ran a paid observational study that surveyed ~2,000 Claude users about their life satisfaction, capabilities, relationships, and self-knowledge. Then we followed up with ~600 of them six months later and compared their answers 显示更多",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

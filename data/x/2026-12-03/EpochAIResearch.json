@@ -1,0 +1,26 @@
+{
+ "page": "https://x.com/EpochAIResearch",
+ "collected_at": "2026-12-03T13:41:30.347Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "note": "fallback-dom v4：X 新前端无 data-testid/time，时间按帖头文本推算，互动数写 0",
+ "posts": [
+  {
+   "id": "2128254935007715333",
+   "url": "https://x.com/EpochAIResearch/status/2128254935007715333",
+   "author": "EpochAIResearch",
+   "name": "",
+   "time": "2026-12-02T22:41:30.347Z",
+   "text": "The number of humanoid robots built has grown 3.5× since the end of 2025, according to counts reported by four leading manufacturers.\n\nThey report having built at least 39,000 as of September 2026, with 97% built by Chinese companies Unitree and AgiBot.\n\nCounts depend on what 显示更多",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}
