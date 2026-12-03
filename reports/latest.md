@@ -1,130 +1,130 @@
-# GitHub 项目雷达 · 2026-12-03
+# GitHub 项目雷达 · 2026-12-04
 
-> 搜到 602 个候选 → 过滤后 365 个 → 详细检查 40 个 → 入选 15 个
+> 搜到 601 个候选 → 过滤后 364 个 → 详细检查 40 个 → 入选 15 个
 
 ## 🚀 潜力股（新项目、涨得快）
 
-### [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) · 100 分
+### [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) · 100 分
 
-⭐ 19,601（+100.5/天） · 🍴 2,799 · 👥 635 位贡献者 · 📝 30 天 17359 次提交 · Rust · Apache-2.0 · 创建 55 天
+⭐ 62,773（+176/天） · 🍴 8,327 · 👥 1384 位贡献者 · 📝 30 天 2428 次提交 · Python · NOASSERTION · 创建 47 天
 
-> SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.
+> Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
 
-<sub>来源：近 90 天新项目、MCP</sub>
+<sub>来源：近 90 天新项目</sub>
 
-### [yetone/magpie](https://github.com/yetone/magpie) · 99 分
+### [storytold/vectorcraft](https://github.com/storytold/vectorcraft) · 98 分
 
-⭐ 44,825（+369/天） · 🍴 4,128 · 👥 210 位贡献者 · 📝 30 天 4208 次提交 · Go · MIT · 创建 70 天
+⭐ 12,305（+39/天） · 🍴 5,796 · 👥 272 位贡献者 · 📝 30 天 17472 次提交 · Rust · Apache-2.0 · 创建 64 天
 
-> Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
-
-<sub>来源：近 90 天新项目、LLM、AI Agent</sub>
-
-### [simbasjungles/free-my-tv](https://github.com/simbasjungles/free-my-tv) · 97 分
-
-⭐ 6,885（+160.1/天，平均） · 🍴 1,253 · 👥 124 位贡献者 · 📝 30 天 140 次提交 · Java · MIT · 创建 43 天
-
-> A fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen. One button to undo.
+> VectorCraft: An open-source vector art tool written from scratch in pure Rust
 
 <sub>来源：近 90 天新项目</sub>
 
 ## 👀 值得关注
 
-### [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) · 100 分
+### [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) · 100 分
 
-⭐ 75,713（+73/天） · 🍴 59,337 · 👥 162 位贡献者 · 📝 30 天 152 次提交 · Python · MIT · 创建 326 天
+⭐ 88,450（+63/天） · 🍴 9,245 · 👥 113 位贡献者 · 📝 30 天 88 次提交 · Python · Apache-2.0 · 创建 938 天
 
-> LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
+> Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.
+
+<sub>来源：LLM、AI Agent、MCP</sub>
+
+### [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) · 100 分
+
+⭐ 45,782（+56/天） · 🍴 7,933 · 👥 295 位贡献者 · 📝 30 天 87 次提交 · Python · MIT · 创建 1212 天
+
+> Build resilient agents.
+
+<sub>来源：LLM、AI Agent</sub>
+
+### [linshenkx/prompt-optimizer](https://github.com/linshenkx/prompt-optimizer) · 100 分
+
+⭐ 43,102（+85/天） · 🍴 4,836 · 👥 38 位贡献者 · 📝 30 天 150 次提交 · TypeScript · NOASSERTION · 创建 659 天
+
+> An AI prompt optimizer for writing better prompts and getting better AI results.
 
 <sub>来源：LLM</sub>
 
-### [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) · 100 分
+### [sgl-project/sglang](https://github.com/sgl-project/sglang) · 100 分
 
-⭐ 94,618（+451.5/天） · 🍴 8,882 · 👥 160 位贡献者 · 📝 30 天 1801 次提交 · TypeScript · Apache-2.0 · 创建 267 天
+⭐ 39,356（+54/天） · 🍴 11,109 · 👥 2417 位贡献者 · 📝 30 天 2451 次提交 · Python · Apache-2.0 · 创建 1060 天
 
-> Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
+> SGLang is a high-performance serving framework for large language models and multimodal models.
 
-<sub>来源：AI Agent、Agent Skill、MCP</sub>
+<sub>来源：LLM</sub>
 
-### [different-ai/openwork](https://github.com/different-ai/openwork) · 100 分
+### [langfuse/langfuse](https://github.com/langfuse/langfuse) · 100 分
 
-⭐ 24,657（+76.6/天，平均） · 🍴 2,507 · 👥 86 位贡献者 · 📝 30 天 899 次提交 · TypeScript · NOASSERTION · 创建 322 天
+⭐ 38,183（+61/天） · 🍴 4,372 · 👥 244 位贡献者 · 📝 30 天 1222 次提交 · TypeScript · NOASSERTION · 创建 1295 天
 
-> The open-source alternative to Claude Cowork (powered by opencode)
+> 🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.
 
-<sub>来源：AI Agent、自部署、MCP</sub>
+<sub>来源：LLM、自部署</sub>
 
-### [elie222/rakazo](https://github.com/elie222/rakazo) · 100 分
+### [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) · 100 分
 
-⭐ 10,795（+97.3/天，平均） · 🍴 1,908 · 👥 267 位贡献者 · 📝 30 天 2893 次提交 · TypeScript · Apache-2.0 · 创建 111 天
+⭐ 27,982（+50/天） · 🍴 2,915 · 👥 406 位贡献者 · 📝 30 天 332 次提交 · TypeScript · MIT · 创建 1315 天
 
-> Open-source Grok Bot alternative. Choose your own model and sandbox.
+> Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration. Used by OpenAI and Anthropic.
 
-<sub>来源：自部署</sub>
+<sub>来源：LLM</sub>
 
-### [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) · 100 分
+### [appwrite/appwrite](https://github.com/appwrite/appwrite) · 100 分
 
-⭐ 107,653（+133.5/天） · 🍴 11,328 · 👥 57 位贡献者 · 📝 30 天 79 次提交 · Python · BSD-3-Clause · 创建 779 天
+⭐ 58,813（+48/天） · 🍴 5,923 · 👥 558 位贡献者 · 📝 30 天 5685 次提交 · TypeScript · BSD-3-Clause · 创建 2796 天
 
-> 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev
-
-<sub>来源：MCP</sub>
-
-### [coollabsio/coolify](https://github.com/coollabsio/coolify) · 99 分
-
-⭐ 67,515（+54/天） · 🍴 6,176 · 👥 783 位贡献者 · 📝 30 天 567 次提交 · PHP · Apache-2.0 · 创建 2136 天
-
-> An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.
+> The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more
 
 <sub>来源：自部署</sub>
 
-### [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) · 99 分
+### [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) · 100 分
 
-⭐ 28,562（+93.5/天） · 🍴 2,570 · 👥 142 位贡献者 · 📝 30 天 1005 次提交 · Python · Apache-2.0 · 创建 256 天
+⭐ 34,180（+54/天） · 🍴 8,281 · 👥 185 位贡献者 · 📝 30 天 63 次提交 · C++ · MIT · 创建 824 天
 
-> Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.
-
-<sub>来源：Agent Skill、MCP</sub>
-
-### [t8y2/dbx](https://github.com/t8y2/dbx) · 99 分
-
-⭐ 32,207（+71/天） · 🍴 2,950 · 👥 485 位贡献者 · 📝 30 天 915 次提交 · Rust · Apache-2.0 · 创建 217 天
-
-> lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。
+> An MCP-based chatbot | 一个基于MCP的聊天机器人
 
 <sub>来源：MCP</sub>
 
-### [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) · 99 分
+### [unslothai/unsloth](https://github.com/unslothai/unsloth) · 99 分
 
-⭐ 121,342（+155/天） · 🍴 10,565 · 👥 427 位贡献者 · 📝 30 天 1338 次提交 · TypeScript · Apache-2.0 · 创建 457 天
+⭐ 80,702（+57/天） · 🍴 7,560 · 👥 501 位贡献者 · 📝 30 天 4006 次提交 · Python · Apache-2.0 · 创建 1100 天
 
-> Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More
+> Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
 
-<sub>来源：AI Agent、Claude Skill</sub>
+<sub>来源：LLM、自部署</sub>
 
-### [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) · 98 分
+### [1jehuang/jcode](https://github.com/1jehuang/jcode) · 98 分
 
-⭐ 81,367（+69/天） · 🍴 6,411 · 👥 426 位贡献者 · 📝 30 天 431 次提交 · Python · Apache-2.0 · 创建 328 天
+⭐ 22,283（+42/天） · 🍴 2,625 · 👥 66 位贡献者 · 📝 30 天 1238 次提交 · Rust · MIT · 创建 332 天
 
-> Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.
+> High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
+
+<sub>来源：MCP</sub>
+
+### [lobehub/lobehub](https://github.com/lobehub/lobehub) · 98 分
+
+⭐ 86,411（+40/天） · 🍴 16,395 · 👥 368 位贡献者 · 📝 30 天 1430 次提交 · TypeScript · NOASSERTION · 创建 1292 天
+
+> 🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.
+
+<sub>来源：MCP</sub>
+
+### [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) · 97 分
+
+⭐ 47,911（+46/天） · 🍴 3,735 · 👥 412 位贡献者 · 📝 30 天 234 次提交 · Python · AGPL-3.0 · 创建 1456 天
+
+> AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨
 
 <sub>来源：LLM、MCP</sub>
 
-### [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) · 98 分
+### [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) · 97 分
 
-⭐ 60,185（+70/天） · 🍴 4,853 · 👥 183 位贡献者 · 📝 30 天 200 次提交 · TypeScript · Apache-2.0 · 创建 447 天
+⭐ 61,480（+37/天） · 🍴 9,372 · 👥 396 位贡献者 · 📝 30 天 195 次提交 · Python · MIT · 创建 1133 天
 
-> Chrome DevTools for coding agents
+> Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.
 
-<sub>来源：MCP</sub>
-
-### [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) · 98 分
-
-⭐ 49,509（+46/天） · 🍴 4,160 · 👥 243 位贡献者 · 📝 30 天 455 次提交 · C · MIT · 创建 280 天
-
-> Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.
-
-<sub>来源：开发者工具、MCP</sub>
+<sub>来源：AI Agent</sub>
 
 ---
 
