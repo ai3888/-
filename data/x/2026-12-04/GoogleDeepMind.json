@@ -1,0 +1,77 @@
+{
+ "page": "https://x.com/GoogleDeepMind",
+ "collected_at": "2026-12-04T14:49:45.056Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 8,
+ "posts": [
+  {
+   "id": "2128562410038399436",
+   "url": "https://x.com/GoogleDeepMind/status/2128562410038399436",
+   "author": "GoogleDeepMind",
+   "name": "Google DeepMind",
+   "time": "2026-12-03T18:49:59.000Z",
+   "text": "AI has the potential to accelerate economic growth, yet its broad impact on GDP is still uncertain.\n\nOn our podcast, Director of AGI Economics and author for the DeepMind Institute \n@alexolegimas\n explores what happens when new technologies start to diffuse through the economy –",
+   "likes": 593,
+   "reposts": 90,
+   "replies": 80,
+   "views": 81728,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2128562411980423406",
+   "url": "https://x.com/GoogleDeepMind/status/2128562411980423406",
+   "author": "GoogleDeepMind",
+   "name": "Google DeepMind",
+   "time": "2026-12-03T18:50:00.000Z",
+   "text": "https://\nhttps://\n观看 → goo.gle/4jpqKaR\n\nhttps://\n \nSpotify → goo.gle/3Y5j9qR\n\n \n苹果播客 → \ngoo.gle/4CUqyJQ \n\n或者，你可以在任何能收听播客的地方进行收听哦！",
+   "likes": 45,
+   "reposts": 6,
+   "replies": 3,
+   "views": 25466,
+   "context": "",
+   "quoted": "",
+   "card": "AI, jobs and the future of the economy",
+   "links": [
+    "https:// 观看 →",
+    "https:// Spotify →",
+    "苹果播客 → goo.gle/4CUqyJQ"
+   ]
+  },
+  {
+   "id": "2128536778009108496",
+   "url": "https://x.com/GoogleDeepMind/status/2128536778009108496",
+   "author": "GoogleDeepMind",
+   "name": "Google DeepMind",
+   "time": "2026-12-03T17:08:08.000Z",
+   "text": "MedGemma 2 is our most advanced multimodal open model for health AI developers.\n\nBuilt on Gemma 4, it helps teams create apps with clinical oversight that allow providers to pull from authorized patient records and cite care guidelines they can verify.",
+   "likes": 3068,
+   "reposts": 490,
+   "replies": 205,
+   "views": 281044,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2128537845342130452",
+   "url": "https://x.com/GoogleDeepMind/status/2128537845342130452",
+   "author": "GoogleDeepMind",
+   "name": "Google DeepMind",
+   "time": "2026-12-03T17:12:23.000Z",
+   "text": "Organizations can run it inside their existing secure environments, where sensitive data already lives. Two sizes fit different settings:\n\n 26B: activates 4B parameters for fast, cost-effective server hosting.\n E4B: compact and made for completely offline use on phones,",
+   "likes": 216,
+   "reposts": 27,
+   "replies": 12,
+   "views": 28490,
+   "context": "",
+   "quoted": "",
+   "card": "Introducing MedGemma 2: our most advanced open model for healthcare",
+   "links": []
+  }
+ ]
+}

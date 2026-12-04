@@ -1,0 +1,41 @@
+{
+ "page": "https://x.com/OpenAI",
+ "collected_at": "2026-12-04T14:49:28.360Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2128580034936087028",
+   "url": "https://x.com/OpenAI/status/2128580034936087028",
+   "author": "OpenAI",
+   "name": "OpenAI",
+   "time": "2026-12-03T20:00:02.000Z",
+   "text": "OpenAI 基金会正在向 Frontier for All 项目提供 1 亿美元的资金支持，以帮助非营利组织利用人工智能技术来改善当地社区的生活状况。\n\n非营利组织可以选择最适合他们工作的那些人工智能工具。OpenAI 的专家和工程师将与他们合作，帮助他们做出正确的选择。",
+   "likes": 2886,
+   "reposts": 304,
+   "replies": 302,
+   "views": 352041,
+   "context": "",
+   "quoted": "我们宣布推出“面向所有人的 Frontier 计划”，这是 OpenAI 基金会新增的 1 亿美元资助项目，旨在帮助全球各类以使命为驱动的组织构建持久的人工智能能力。 Frontier for All 满足了非营利组织领导者们一直提到的三个需求：嵌入式技术能力。",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2128551052429635794",
+   "url": "https://x.com/OpenAI/status/2128551052429635794",
+   "author": "OpenAI",
+   "name": "OpenAI",
+   "time": "2026-12-03T18:04:52.000Z",
+   "text": "衡量一致性是非常困难的。我们想知道的是，这些模型在远远超过我们能够测试的范围的各种情况下是否能够按照预期运行。\n\n在 OpenAI，我们结合了固定任务的评估、训练过程中的监控以及内部部署的测试，同时还采用了对抗性审计方法来获取有用的反馈。",
+   "likes": 2340,
+   "reposts": 301,
+   "replies": 441,
+   "views": 338988,
+   "context": "",
+   "quoted": "",
+   "card": "How we measure alignment",
+   "links": []
+  }
+ ]
+}

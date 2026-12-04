@@ -1,0 +1,206 @@
+{
+ "page": "https://x.com/search?q=url%3Aarxiv.org%20min_faves%3A100%20-filter%3Areplies%20since%3A2026-12-03&src=typed_query",
+ "collected_at": "2026-12-04T14:55:12.609Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 13,
+ "posts": [
+  {
+   "id": "2128536987900781025",
+   "url": "https://x.com/GeodesResearch/status/2128536987900781025",
+   "author": "GeodesResearch",
+   "name": "Geodesic Research",
+   "time": "2026-12-03T17:08:58.000Z",
+   "text": "在我们的新论文中，我们构建了一个正式的框架，用于理解和解析强化学习过程中的选择压力。作为案例研究，我们探讨了在 Olmo-3-32B 模型上，强化学习过程中如何产生语言化的评估意识。\n\n论文： \nhttps://\narxiv.org/abs/2612.02221 \nLessWrong 的帖子：",
+   "likes": 143,
+   "reposts": 18,
+   "replies": 2,
+   "views": 7093,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/abs/2612.02221"
+   ]
+  },
+  {
+   "id": "2128754339099333012",
+   "url": "https://x.com/khazzz1c/status/2128754339099333012",
+   "author": "khazzz1c",
+   "name": "leb",
+   "time": "2026-12-04T07:32:39.000Z",
+   "text": "一篇关于 2027 年全分数 ILCR 论文（ \nhttps://\narxiv.org/pdf/2609.33791 ）刚刚提出了对“策略内蒸馏”方法的重大改进：甚至不需要使用 KL 散度了。\n\n将“反向 KL”机制移除，用一种简单的+1/-1 奖励替代——如果π_T > π_θ，则奖励为+1；否则为-1。这样的方案与标准 OPD 相当甚至更优。不过实际上效果并不如标准方案。",
+   "likes": 242,
+   "reposts": 17,
+   "replies": 5,
+   "views": 18843,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/pdf/2609.33791"
+   ]
+  },
+  {
+   "id": "2128525187175813279",
+   "url": "https://x.com/RTomMcCoy/status/2128525187175813279",
+   "author": "RTomMcCoy",
+   "name": "Tom McCoy",
+   "time": "2026-12-03T16:22:05.000Z",
+   "text": "NEW PAPER\n\nWhat internal structure can enable neural networks to learn rapidly?\n\nOur finding: Rapidly-learned networks are compositional - we can add & subtract *entire networks* to construct new networks implementing new functions!\n\nLink: \nhttps://\narxiv.org/abs/2611.17314\n\n1/n",
+   "likes": 169,
+   "reposts": 27,
+   "replies": 6,
+   "views": 6171,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/abs/2611.17314"
+   ]
+  },
+  {
+   "id": "2128490669752934788",
+   "url": "https://x.com/DEShawResearch/status/2128490669752934788",
+   "author": "DEShawResearch",
+   "name": "D. E. Shaw Research",
+   "time": "2026-12-03T14:04:55.000Z",
+   "text": "Our article “PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale” is now on arXiv.\n\n\nhttps://\narxiv.org/abs/2612.04288\nv1\n…",
+   "likes": 360,
+   "reposts": 79,
+   "replies": 0,
+   "views": 33722,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/abs/2612.04288 v1 …"
+   ]
+  },
+  {
+   "id": "2128704073767776751",
+   "url": "https://x.com/Hi_Mrinal/status/2128704073767776751",
+   "author": "Hi_Mrinal",
+   "name": "Mrinal",
+   "time": "2026-12-04T04:12:55.000Z",
+   "text": "A cool read for databasemaxxing \n\n\nhttps://\narxiv.org/pdf/2612.04074",
+   "likes": 179,
+   "reposts": 12,
+   "replies": 0,
+   "views": 9702,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/pdf/2612.04074"
+   ]
+  },
+  {
+   "id": "2128750938177609863",
+   "url": "https://x.com/giffmana/status/2128750938177609863",
+   "author": "giffmana",
+   "name": "Lucas Beyer (bl16)",
+   "time": "2026-12-04T07:19:08.000Z",
+   "text": "lol i love how everybody is \"Getting their ViT in Shape\" and d=27, dim=1152, mlp=4304 is the gold standard.\n\nAs it should be!\n\n\nhttps://\narxiv.org/abs/2305.13035",
+   "likes": 256,
+   "reposts": 11,
+   "replies": 8,
+   "views": 13773,
+   "context": "",
+   "quoted": "Qwen4-35B-A3B is open-weight under Apache 2.0, ready to tackle your real-world tasks! Qwen4-35B-A3B: - A native multimodal MoE model (35B total, 3B activated), 1M-token native context. - Outperforms dense Qwen3.8-27B, and matches Qwen3.8-Flash-Next at ~1/3 the size. -",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/abs/2305.13035"
+   ]
+  },
+  {
+   "id": "2128461646377243018",
+   "url": "https://x.com/nntaleb/status/2128461646377243018",
+   "author": "nntaleb",
+   "name": "Nassim Nicholas Taleb",
+   "time": "2026-12-03T12:09:36.000Z",
+   "text": "Maximum Ignorance Probability (max entropy) is now on ArXiv:\n\nhttps://\narxiv.org/pdf/2612.03869",
+   "likes": 547,
+   "reposts": 80,
+   "replies": 9,
+   "views": 42080,
+   "context": "",
+   "quoted": "New Paper on The Black Swan Problem, using Maximum Ignorance Probability.",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/pdf/2612.03869"
+   ]
+  },
+  {
+   "id": "2128589638621372760",
+   "url": "https://x.com/danielrjiang/status/2128589638621372760",
+   "author": "danielrjiang",
+   "name": "Daniel Jiang",
+   "time": "2026-12-03T20:38:11.000Z",
+   "text": "Sharing our NeurIPS paper on Iterative Policy Optimization (IterPO): batch-online multi-turn RL via approximate policy iteration, using only single-turn RL tools (reward modeling + GRPO) and importantly, no simulator!\n\nBlog: \nhttps://\niterativepo.github.io\nPaper: \nhttps://\narxiv.org/abs/2511.21638",
+   "likes": 112,
+   "reposts": 12,
+   "replies": 4,
+   "views": 4140,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// iterativepo.github.io",
+    "https:// arxiv.org/abs/2511.21638"
+   ]
+  },
+  {
+   "id": "2128519359723352147",
+   "url": "https://x.com/mathraphsody/status/2128519359723352147",
+   "author": "mathraphsody",
+   "name": "lestroarmonico",
+   "time": "2026-12-03T15:58:55.000Z",
+   "text": "And it looks like Professor Alain Connes has dropped a 600-page book on arXiv. Of course, it seems to have a lot to do with the Riemann hypothesis. He's really going strong.\n“The Spectral Frontier”\n\nhttps://\narxiv.org/abs/2612.00194",
+   "likes": 122,
+   "reposts": 21,
+   "replies": 0,
+   "views": 6126,
+   "context": "",
+   "quoted": "There's a new book by Alain Connes on Arxiv! https:// arxiv.org/abs/2612.00194",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/abs/2612.00194"
+   ]
+  },
+  {
+   "id": "2128553591925305464",
+   "url": "https://x.com/brunoborges/status/2128553591925305464",
+   "author": "brunoborges",
+   "name": "Bruno Borges",
+   "time": "2026-12-03T18:14:57.000Z",
+   "text": "Once again, I repeat: \n\nThe Harness is the Moat.\n\nMeet Microsoft's Freehand research.\n\n\nhttps://\narxiv.org/pdf/2612.02442",
+   "likes": 371,
+   "reposts": 50,
+   "replies": 13,
+   "views": 26769,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/pdf/2612.02442"
+   ]
+  },
+  {
+   "id": "2128676412282503324",
+   "url": "https://x.com/itsjustmarky/status/2128676412282503324",
+   "author": "itsjustmarky",
+   "name": "sudo rm -rf",
+   "time": "2026-12-04T02:23:00.000Z",
+   "text": "A new paper trains a 7B language model with reinforcement learning on a single RTX 5090.",
+   "likes": 238,
+   "reposts": 17,
+   "replies": 6,
+   "views": 9683,
+   "context": "",
+   "quoted": "",
+   "card": "arxiv.org PocketRL: Training a 7B Language Model with Reinforcement Learning... It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its",
+   "links": []
+  }
+ ]
+}

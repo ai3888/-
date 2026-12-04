@@ -1,0 +1,57 @@
+{
+ "page": "https://x.com/natolambert",
+ "collected_at": "2026-12-04T14:51:49.813Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2128829368814182909",
+   "url": "https://x.com/natolambert/status/2128829368814182909",
+   "author": "natolambert",
+   "name": "Nathan Lambert",
+   "time": "2026-12-04T12:30:47.000Z",
+   "text": "我愿意承担去年在圣地亚哥引发这一趋势的责任。",
+   "likes": 23,
+   "reposts": 0,
+   "replies": 0,
+   "views": 5256,
+   "context": "",
+   "quoted": "以下是迄今为止在 NeurIPS 悉尼举办的所有游艇相关活动列表：",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2128814475021308210",
+   "url": "https://x.com/natolambert/status/2128814475021308210",
+   "author": "natolambert",
+   "name": "Nathan Lambert",
+   "time": "2026-12-04T11:31:36.000Z",
+   "text": "对于 OpenAI 的模型，虽然它们在收入增长方面进展缓慢，但我认为它们之所以落后，是因为它们比 Claude 或 Gemini 更难使用。这项技术的成长阶段在于吸引新的用户。",
+   "likes": 100,
+   "reposts": 7,
+   "replies": 8,
+   "views": 9403,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2128622834083627300",
+   "url": "https://x.com/natolambert/status/2128622834083627300",
+   "author": "natolambert",
+   "name": "Nathan Lambert",
+   "time": "2026-12-03T22:50:06.000Z",
+   "text": "Minimax 因为其在“ benchmaxxing”方面的表现而获得了一定的声誉。希望这些分数能够真实反映产品的性能！同时，我们也希望这些实验室能够为其生态系统带来更多的价值。",
+   "likes": 132,
+   "reposts": 4,
+   "replies": 21,
+   "views": 12543,
+   "context": "",
+   "quoted": "介绍 MiniMax M4：在计算资源有限的情况下实现智能扩展 2.74T 参数。当前活跃状态为 66B。上下文信息大小为 1M。 超越单一芯片生态系统。这是一种全新的架构，能够降低对 HBM 的依赖，从而在 다양한硬件生态系统中释放更多的计算能力。 A",
+   "card": "",
+   "links": []
+  }
+ ]
+}

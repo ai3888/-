@@ -1,0 +1,25 @@
+{
+ "page": "https://x.com/simonw",
+ "collected_at": "2026-12-04T14:53:26.156Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 8,
+ "posts": [
+  {
+   "id": "2128653093068042563",
+   "url": "https://x.com/simonw/status/2128653093068042563",
+   "author": "simonw",
+   "name": "Simon Willison",
+   "time": "2026-12-04T00:50:20.000Z",
+   "text": "今天的 Datasette 视频展示了新的创建表、修改表、插入行以及更新行的界面。同时，还介绍了如何配置外键以及表与表之间的多对多关系。\n\n命令形式为“uvx --pre datasette sightings.db --create --root”，无需进行安装。",
+   "likes": 66,
+   "reposts": 4,
+   "replies": 73,
+   "views": 17280,
+   "context": "",
+   "quoted": "",
+   "card": "youtube.com 在 Datasette 中创建表格和输入数据（Datasette 入门第 3 天） 今天的视频介绍了如何在 Datasette 中创建表格，以及如何进行数据的插入等操作……",
+   "links": []
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "page": "https://x.com/search?q=url%3Agithub.com%20(LLM%20OR%20agent%20OR%20model%20OR%20inference%20OR%20training)%20min_faves%3A200%20-filter%3Areplies%20since%3A2026-12-03&src=typed_query",
+ "collected_at": "2026-12-04T14:55:31.358Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 5,
+ "posts": [
+  {
+   "id": "2128524985849520465",
+   "url": "https://x.com/AM09_21/status/2128524985849520465",
+   "author": "AM09_21",
+   "name": "AM09:21",
+   "time": "2026-12-03T16:21:17.000Z",
+   "text": "I seriously want everyone on Earth to read the MiniMax M4 technical report\n\nIt's genuinely fascinating, and it covers almost every area of modern LLMs, so you can just follow your curiosity and dig deeper into whatever you don't understand until you reach a point where you",
+   "likes": 3940,
+   "reposts": 459,
+   "replies": 39,
+   "views": 251002,
+   "context": "",
+   "quoted": "",
+   "card": "MiniMax-M4/docs/MiniMax_M4_Technical_Report.pdf at main · MiniMax-AI/MiniMax-M4",
+   "links": []
+  },
+  {
+   "id": "2128500515973783558",
+   "url": "https://x.com/RyanLeeMiniMax/status/2128500515973783558",
+   "author": "RyanLeeMiniMax",
+   "name": "RyanLee",
+   "time": "2026-12-03T14:44:03.000Z",
+   "text": "78 pages report to tell you how we \"Scaling Model Intelligence Under Compute Constraints\"\n\n\nhttps://\ngithub.com/MiniMax-AI/Min\niMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf\n…",
+   "likes": 1037,
+   "reposts": 114,
+   "replies": 52,
+   "views": 310660,
+   "context": "",
+   "quoted": "We will open a big thing",
+   "card": "",
+   "links": [
+    "https:// github.com/MiniMax-AI/Min iMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf …"
+   ]
+  },
+  {
+   "id": "2128467099198935489",
+   "url": "https://x.com/art_zucker/status/2128467099198935489",
+   "author": "art_zucker",
+   "name": "Arthur Zucker",
+   "time": "2026-12-03T12:31:16.000Z",
+   "text": "As you move away from Claude you will discover the strength of Open Source.\n\nI only use open models now, and I save each trace using \nhttps://\ngithub.com/huggingface/fu\nnes\n… to a private dataset on HF. This means I'll be able to distill my knowledge in a model later on with all the failures.\n\nI",
+   "likes": 395,
+   "reposts": 32,
+   "replies": 13,
+   "views": 24269,
+   "context": "",
+   "quoted": "",
+   "card": "GitHub - huggingface/funes: Durable, searchable memory of your past agent sessions.",
+   "links": [
+    "https:// github.com/huggingface/fu nes …"
+   ]
+  },
+  {
+   "id": "2128682746923127137",
+   "url": "https://x.com/jundotkim/status/2128682746923127137",
+   "author": "jundotkim",
+   "name": "Jun Kim",
+   "time": "2026-12-04T02:48:10.000Z",
+   "text": "oMLX 0.8.5 is out, and Qwen4-35B-A3B from \n@Alibaba_Qwen\n runs on it today!\n\nhttps://\ngithub.com/jundot/omlx/re\nleases/tag/v0.8.5\n…\n\nhttps://\nhuggingface.co/mlx-community/\nQwen4-35B-A3B-oQ4e-mtp\n…\n\nOn an M5 Ultra 256 GB:\n- Prefill: 10,000+ tok/s at every prompt length up to 64K, first token for a 64K prompt in 6.2 s\n- Decode: 278 tok/s for one request",
+   "likes": 322,
+   "reposts": 32,
+   "replies": 33,
+   "views": 19052,
+   "context": "",
+   "quoted": "Qwen4-35B-A3B is open-weight under Apache 2.0, ready to tackle your real-world tasks! Qwen4-35B-A3B: - A native multimodal MoE model (35B total, 3B activated), 1M-token native context. - Outperforms dense Qwen3.8-27B, and matches Qwen3.8-Flash-Next at ~1/3 the size. -",
+   "card": "",
+   "links": [
+    "https:// github.com/jundot/omlx/re leases/tag/v0.8.5 …",
+    "https:// huggingface.co/mlx-community/ Qwen4-35B-A3B-oQ4e-mtp …"
+   ]
+  },
+  {
+   "id": "2128599726844973359",
+   "url": "https://x.com/flxrnc/status/2128599726844973359",
+   "author": "flxrnc",
+   "name": "Florence",
+   "time": "2026-12-03T21:18:17.000Z",
+   "text": "F*ck, I just found pure gold for Fable 5.2 and Opus 5.5 creators\n\n12 GitHub repos, and nobody can tell my animations are AI anymore\n\nDesign. Styles. Characters. 3D. Cuts. Motion.\n\nOpen Design → a design studio your agent runs for you\n\nhttps://\ngithub.com/nexu-io/open-d\nesign\n…\n\nmg-styles-15 → 15",
+   "likes": 272,
+   "reposts": 35,
+   "replies": 3,
+   "views": 24136,
+   "context": "",
+   "quoted": "Fable 5.2 can make a film from one prompt Most of those films will be forgotten in a day A longer prompt won't save them, the problem is how you direct it I broke down 9 lessons from 40 finished films, with every prompt, setting and number ↓",
+   "card": "",
+   "links": [
+    "https:// github.com/nexu-io/open-d esign …"
+   ]
+  }
+ ]
+}

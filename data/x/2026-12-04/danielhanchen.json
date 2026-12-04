@@ -1,0 +1,57 @@
+{
+ "page": "https://x.com/danielhanchen",
+ "collected_at": "2026-12-04T14:53:32.645Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 5,
+ "posts": [
+  {
+   "id": "2128841387621965902",
+   "url": "https://x.com/danielhanchen/status/2128841387621965902",
+   "author": "danielhanchen",
+   "name": "Daniel Han",
+   "time": "2026-12-04T13:18:33.000Z",
+   "text": "同时，给那些刚醒来的人说一下——Qwen4 来了！遗憾的是，我们用来测试量化模型的本地互联网带宽，最高只能达到 2MB/s 而已。",
+   "likes": 11,
+   "reposts": 1,
+   "replies": 2,
+   "views": 1020,
+   "context": "",
+   "quoted": "伙计们，你们现在正在占用我们的网络带宽呢。 @Alibaba_Qwen",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2128743179440767058",
+   "url": "https://x.com/danielhanchen/status/2128743179440767058",
+   "author": "danielhanchen",
+   "name": "Daniel Han",
+   "time": "2026-12-04T06:48:18.000Z",
+   "text": "Qwen4 已经到来，我们使用与 Qwen3.8 和 DeepSeek-V4.1 类似的 UD3.1 算法，成功实现了一些动态量化算法！\n\n我们还将其应用到了 MLX 4 位版本上，结果表明，与通用的 MLX 量子计算算法相比，该算法的 KLD 降低了 87%，且符合用户需求。此外，我们还对 MMLU Pro、MATH500、BFCL、RULER 等算法进行了一些快速测试。",
+   "likes": 65,
+   "reposts": 14,
+   "replies": 18,
+   "views": 3740,
+   "context": "",
+   "quoted": "Qwen4 35B-A3B can now run locally! Run on 18GB RAM via Unsloth Dynamic GGUFs. Qwen4-35B is by far the strongest model for its size. We also uploaded MLX quants. Run via Unsloth Desktop for auto offloading. GGUF: https:// huggingface.co/unsloth/Qwen4- 35B-A3B-GGUF … Guide: https:// unsloth.ai/docs/models/qw en4 …",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2128743183828107738",
+   "url": "https://x.com/danielhanchen/status/2128743183828107738",
+   "author": "danielhanchen",
+   "name": "Daniel Han",
+   "time": "2026-12-04T06:48:19.000Z",
+   "text": "Unsloth UD3.1 UD-Q4_K_XL scored 95.0% across GSM8K, MATH-500, CRUXEval-O and MMLU-Pro, compared with 95.3% for BF16. We tested 300 questions with four samples per q & thinking enabled for all quants\n\nFor MLX we managed to port UD3.1 to it so more MLX quants from us in the future!",
+   "likes": 11,
+   "reposts": 3,
+   "replies": 2,
+   "views": 952,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

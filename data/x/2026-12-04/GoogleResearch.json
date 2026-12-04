@@ -1,0 +1,25 @@
+{
+ "page": "https://x.com/GoogleResearch",
+ "collected_at": "2026-12-04T14:49:51.626Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2128589957921206527",
+   "url": "https://x.com/GoogleResearch/status/2128589957921206527",
+   "author": "GoogleResearch",
+   "name": "Google Research",
+   "time": "2026-12-03T20:39:27.000Z",
+   "text": "What if we could prevent and treat diseases before they take a toll?\n\nToday, we introduce MedGemma 2 + the open-source HAI-DEF Cookbook.\n\nBuilt on Gemma 4, it provides a starting point for developers building clinical applications, enabling them to call tools, read electronic",
+   "likes": 317,
+   "reposts": 46,
+   "replies": 17,
+   "views": 10944,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

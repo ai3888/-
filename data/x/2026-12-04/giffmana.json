@@ -1,0 +1,43 @@
+{
+ "page": "https://x.com/giffmana",
+ "collected_at": "2026-12-04T14:51:36.528Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 8,
+ "posts": [
+  {
+   "id": "2128750938177609863",
+   "url": "https://x.com/giffmana/status/2128750938177609863",
+   "author": "giffmana",
+   "name": "Lucas Beyer (bl16)",
+   "time": "2026-12-04T07:19:08.000Z",
+   "text": "lol i love how everybody is \"Getting their ViT in Shape\" and d=27, dim=1152, mlp=4304 is the gold standard.\n\nAs it should be!\n\n\nhttps://\narxiv.org/abs/2305.13035",
+   "likes": 254,
+   "reposts": 11,
+   "replies": 8,
+   "views": 13668,
+   "context": "",
+   "quoted": "Qwen4-35B-A3B is open-weight under Apache 2.0, ready to tackle your real-world tasks! Qwen4-35B-A3B: - A native multimodal MoE model (35B total, 3B activated), 1M-token native context. - Outperforms dense Qwen3.8-27B, and matches Qwen3.8-Flash-Next at ~1/3 the size. -",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/abs/2305.13035"
+   ]
+  },
+  {
+   "id": "2128605601655927069",
+   "url": "https://x.com/giffmana/status/2128605601655927069",
+   "author": "giffmana",
+   "name": "Lucas Beyer (bl16)",
+   "time": "2026-12-03T21:41:37.000Z",
+   "text": "I think up to maybe a year ago, or maybe even just half a year ago, I was arguing to anybody who would want to listen, against sim for general robots. For single specific task, I was convinced sim can work ever since OpenAI's rubiks cube hand. But for getting towards a general",
+   "likes": 441,
+   "reposts": 34,
+   "replies": 39,
+   "views": 38572,
+   "context": "",
+   "quoted": "Introducing FUSE, a new paradigm of robot learning. FUSE trains robots using RL in simulation and achieves 96%+ accuracy on real world tasks at hundredths of the cost of existing methods. We’ve deployed over a dozen robot embodiments across several Fortune 500 customers",
+   "card": "",
+   "links": []
+  }
+ ]
+}

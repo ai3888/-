@@ -1,0 +1,25 @@
+{
+ "page": "https://x.com/ggerganov",
+ "collected_at": "2026-12-04T14:53:41.857Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2128731264601747584",
+   "url": "https://x.com/ggerganov/status/2128731264601747584",
+   "author": "ggerganov",
+   "name": "Georgi Gerganov",
+   "time": "2026-12-04T06:00:58.000Z",
+   "text": "今天尝试了一下：\n\nllama 服务器 -hf ggml-org/Qwen4-35B-A3B-GGUF --spec-type draft-mtp --agent",
+   "likes": 319,
+   "reposts": 22,
+   "replies": 32,
+   "views": 16292,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "page": "https://x.com/rasbt",
+ "collected_at": "2026-12-04T14:51:57.306Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 7,
+ "posts": [
+  {
+   "id": "2128511153374482839",
+   "url": "https://x.com/rasbt/status/2128511153374482839",
+   "author": "rasbt",
+   "name": "Sebastian Raschka",
+   "time": "2026-12-03T15:26:19.000Z",
+   "text": "开放式重量模型与最新技术相比还有多远的距离呢？以下是一些具体的数据来加以说明。",
+   "likes": 921,
+   "reposts": 141,
+   "replies": 87,
+   "views": 81560,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2128484118480495078",
+   "url": "https://x.com/rasbt/status/2128484118480495078",
+   "author": "rasbt",
+   "name": "Sebastian Raschka",
+   "time": "2026-12-03T13:38:53.000Z",
+   "text": "For some short-term stress relief: the best open-weight models are still roughly 6 months behind the frontier in terms of general capabilities.\n\nSo if one of the big labs made a major cryptographic discovery and handles it responsibly, this gap could buy us some additional time",
+   "likes": 236,
+   "reposts": 14,
+   "replies": 29,
+   "views": 20037,
+   "context": "",
+   "quoted": "Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography: We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2128472828781498852",
+   "url": "https://x.com/rasbt/status/2128472828781498852",
+   "author": "rasbt",
+   "name": "Sebastian Raschka",
+   "time": "2026-12-03T12:54:02.000Z",
+   "text": "Behold the power of vagueposting",
+   "likes": 14363,
+   "reposts": 896,
+   "replies": 134,
+   "views": 332473,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2128475167688982571",
+   "url": "https://x.com/rasbt/status/2128475167688982571",
+   "author": "rasbt",
+   "name": "Sebastian Raschka",
+   "time": "2026-12-03T13:03:19.000Z",
+   "text": "For context see below (Prince deleted the response but grok found me a screenshot):",
+   "likes": 221,
+   "reposts": 7,
+   "replies": 5,
+   "views": 16901,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "page": "https://x.com/allen_ai",
+ "collected_at": "2026-12-04T14:50:19.311Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2128523607835807865",
+   "url": "https://x.com/allen_ai/status/2128523607835807865",
+   "author": "allen_ai",
+   "name": "Ai2",
+   "time": "2026-12-03T16:15:48.000Z",
+   "text": "",
+   "likes": 840,
+   "reposts": 152,
+   "replies": 34,
+   "views": 44078,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https://huggingface.co/collections/allenai/molmo3…"
+   ]
+  },
+  {
+   "id": "2128523609064829370",
+   "url": "https://x.com/allen_ai/status/2128523609064829370",
+   "author": "allen_ai",
+   "name": "Ai2",
+   "time": "2026-12-03T16:15:49.000Z",
+   "text": "",
+   "likes": 18,
+   "reposts": 0,
+   "replies": 1,
+   "views": 2093,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https://narrative.allen.ai/molmo3"
+   ]
+  }
+ ]
+}

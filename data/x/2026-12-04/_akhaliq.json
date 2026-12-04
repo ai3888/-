@@ -1,0 +1,99 @@
+{
+ "page": "https://x.com/_akhaliq",
+ "collected_at": "2026-12-04T14:52:46.592Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 8,
+ "posts": [
+  {
+   "id": "2128752756387422376",
+   "url": "https://x.com/_akhaliq/status/2128752756387422376",
+   "author": "_akhaliq",
+   "name": "AK",
+   "time": "2026-12-04T07:26:22.000Z",
+   "text": "Nvidia just released AnyFlow 2.0\n\nLarge-Scale Video Diffusion Distillation with Distributional Trajectory Regression \n\npaper: \nhttps://\nhuggingface.co/papers/2612.05\n524\n…",
+   "likes": 153,
+   "reposts": 23,
+   "replies": 23,
+   "views": 15394,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/papers/2612.05 524 …"
+   ]
+  },
+  {
+   "id": "2128584209233228259",
+   "url": "https://x.com/_akhaliq/status/2128584209233228259",
+   "author": "_akhaliq",
+   "name": "AK",
+   "time": "2026-12-03T20:16:37.000Z",
+   "text": "Fast and Adaptive Visual Memory for Video and World Models\n\npaper: \nhttps://\nhuggingface.co/papers/2612.04\n174\n…",
+   "likes": 69,
+   "reposts": 12,
+   "replies": 7,
+   "views": 11371,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/papers/2612.04 174 …"
+   ]
+  },
+  {
+   "id": "2128579025300025471",
+   "url": "https://x.com/_akhaliq/status/2128579025300025471",
+   "author": "_akhaliq",
+   "name": "AK",
+   "time": "2026-12-03T19:56:01.000Z",
+   "text": "RoMA\n\nVLM as Universal Robot Policy via Environment Scaling\n\npaper: \nhttps://\nhuggingface.co/papers/2611.41\n797\n…",
+   "likes": 86,
+   "reposts": 21,
+   "replies": 4,
+   "views": 14501,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/papers/2611.41 797 …"
+   ]
+  },
+  {
+   "id": "2128578595853668748",
+   "url": "https://x.com/_akhaliq/status/2128578595853668748",
+   "author": "_akhaliq",
+   "name": "AK",
+   "time": "2026-12-03T19:54:18.000Z",
+   "text": "Rover\n\nInteraction-Preserving Video Reshooting\n\npaper: \nhttps://\nhuggingface.co/papers/2612.04\n354\n…",
+   "likes": 20,
+   "reposts": 3,
+   "replies": 0,
+   "views": 9816,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/papers/2612.04 354 …"
+   ]
+  },
+  {
+   "id": "2128578135549714912",
+   "url": "https://x.com/_akhaliq/status/2128578135549714912",
+   "author": "_akhaliq",
+   "name": "AK",
+   "time": "2026-12-03T19:52:29.000Z",
+   "text": "Synchro\n\nLearning a Unified Video World Model with View-Time Autoregression\n\npaper: \nhttps://\nhuggingface.co/papers/2612.04\n228\n…",
+   "likes": 85,
+   "reposts": 20,
+   "replies": 3,
+   "views": 15377,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/papers/2612.04 228 …"
+   ]
+  }
+ ]
+}
