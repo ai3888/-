@@ -1,0 +1,25 @@
+{
+ "page": "https://x.com/tri_dao",
+ "collected_at": "2026-12-06T15:54:17.834Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 4,
+ "posts": [
+  {
+   "id": "2129433153072992500",
+   "url": "https://x.com/tri_dao/status/2129433153072992500",
+   "author": "tri_dao",
+   "name": "Tri Dao",
+   "time": "2026-12-06T04:30:01.000Z",
+   "text": "We finally have KV cache quantization that gets all 3: accuracy, speed, and low storage",
+   "likes": 466,
+   "reposts": 37,
+   "replies": 16,
+   "views": 19646,
+   "context": "",
+   "quoted": "Happy to share SealKV: 2- to 4-bit KV cache quantization from my AWS Annapurna internship . With Computed Permutation Trellis Coding (CPTC), SealKV brings 3.5x KV cache cut and lossless performance not only on GPUs but also upcoming Trainium4 Glad to see Ron Diamant,",
+   "card": "",
+   "links": []
+  }
+ ]
+}

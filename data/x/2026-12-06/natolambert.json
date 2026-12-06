@@ -1,0 +1,41 @@
+{
+ "page": "https://x.com/natolambert",
+ "collected_at": "2026-12-06T15:54:35.306Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 5,
+ "posts": [
+  {
+   "id": "2129573240477814930",
+   "url": "https://x.com/natolambert/status/2129573240477814930",
+   "author": "natolambert",
+   "name": "Nathan Lambert",
+   "time": "2026-12-06T13:46:40.000Z",
+   "text": "Releasing recovered base models could be very influential to research communities. I didn’t know this was possible.",
+   "likes": 132,
+   "reposts": 14,
+   "replies": 7,
+   "views": 10847,
+   "context": "",
+   "quoted": "Interesting: Thinking Machines recovered the Kimi base model > we fine-tuned on a dataset of pretrain-formatted .... this procedure mostly recovers base model loss on other models where [the actual base model is unavailable]. https:// thinkingmachines.ai/news/inkling-2 -small/ …",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2129296524697805294",
+   "url": "https://x.com/natolambert/status/2129296524697805294",
+   "author": "natolambert",
+   "name": "Nathan Lambert",
+   "time": "2026-12-05T19:27:06.000Z",
+   "text": "I want to see the pretraining plots but evaluating GPT on Anthropic’s codebase and Claude on OpenAI’s codebase.",
+   "likes": 283,
+   "reposts": 11,
+   "replies": 15,
+   "views": 17866,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

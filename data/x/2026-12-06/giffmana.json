@@ -1,0 +1,91 @@
+{
+ "page": "https://x.com/giffmana",
+ "collected_at": "2026-12-06T15:54:24.324Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 8,
+ "posts": [
+  {
+   "id": "2129563234055184588",
+   "url": "https://x.com/giffmana/status/2129563234055184588",
+   "author": "giffmana",
+   "name": "Lucas Beyer (bl16)",
+   "time": "2026-12-06T13:06:55.000Z",
+   "text": "ok I say this rarely, but this is a goated LinkedIn. Especially the 3rd screenshot is super nice.",
+   "likes": 294,
+   "reposts": 9,
+   "replies": 3,
+   "views": 36656,
+   "context": "",
+   "quoted": "Worked a bit with folks over the past 5-6 days. Since Nov 29th we cut global cache misses in roughly half. On TPU Neon cells cache hit rate ~roofline. Remaining cells will finish rolling out fixes in the next 2-3 days. More to come from paid TTL. @Oskarlso - lovely working with",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2129552536948646174",
+   "url": "https://x.com/giffmana/status/2129552536948646174",
+   "author": "giffmana",
+   "name": "Lucas Beyer (bl16)",
+   "time": "2026-12-06T12:24:24.000Z",
+   "text": "Come on \n@GeminiApp\n as soon as i give you a new try after a while, I'm immediately greeted with such severe lack of polish.",
+   "likes": 68,
+   "reposts": 2,
+   "replies": 14,
+   "views": 7832,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2129556655713014261",
+   "url": "https://x.com/giffmana/status/2129556655713014261",
+   "author": "giffmana",
+   "name": "Lucas Beyer (bl16)",
+   "time": "2026-12-06T12:40:46.000Z",
+   "text": "The answer and link is correct btw, if only it was clickable lol. Good thing MetaAI or actually any other chatbot works correctly.\n\nLink: \nhttps://\nrapporteur.com/news/europe-la\nunches-push-for-world-model-ai-lab/\n…\n\nImage/news source:",
+   "likes": 4,
+   "reposts": 0,
+   "replies": 0,
+   "views": 1628,
+   "context": "",
+   "quoted": "what could go wrong",
+   "card": "",
+   "links": [
+    "https:// rapporteur.com/news/europe-la unches-push-for-world-model-ai-lab/ …"
+   ]
+  },
+  {
+   "id": "2129497562118000699",
+   "url": "https://x.com/giffmana/status/2129497562118000699",
+   "author": "giffmana",
+   "name": "Lucas Beyer (bl16)",
+   "time": "2026-12-06T08:45:57.000Z",
+   "text": "Breaking: their friend from NSA discovered a compression algorithm that compresses literally anything to 32 bytes.\n\nSell all your memory and disk stocks. Say goodbye to downloading terabytes for an llm. Local inference is easy now. Long live the floppy disk!",
+   "likes": 199,
+   "reposts": 8,
+   "replies": 15,
+   "views": 15283,
+   "context": "",
+   "quoted": "It’s so over. My friend from the NSA told me that the problem is much larger than just elliptic curve cryptography. Cryptographic hashes can now be reversed. Imagine taking a photo, message or of password and turning it into a unique digital fingerprint(a hash). This process is",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2129497566257762419",
+   "url": "https://x.com/giffmana/status/2129497566257762419",
+   "author": "giffmana",
+   "name": "Lucas Beyer (bl16)",
+   "time": "2026-12-06T08:45:58.000Z",
+   "text": "For the technical ones: It's because with infinite integers, we can bijectively map anything to a unique integer, since we have infinitely many. And BigInt is 32 bytes on average. Yay for the power of math!",
+   "likes": 20,
+   "reposts": 1,
+   "replies": 0,
+   "views": 1898,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

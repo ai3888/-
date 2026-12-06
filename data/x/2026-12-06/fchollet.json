@@ -1,0 +1,57 @@
+{
+ "page": "https://x.com/fchollet",
+ "collected_at": "2026-12-06T15:54:52.107Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 8,
+ "posts": [
+  {
+   "id": "2129321633232089578",
+   "url": "https://x.com/fchollet/status/2129321633232089578",
+   "author": "fchollet",
+   "name": "François Chollet",
+   "time": "2026-12-05T21:06:52.000Z",
+   "text": "That's a lot of tokens. Congrats!",
+   "likes": 305,
+   "reposts": 6,
+   "replies": 16,
+   "views": 29099,
+   "context": "",
+   "quoted": "100,000,000,000,000 Neon tokens in the Gemini API so far, wow!",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2129285542634570186",
+   "url": "https://x.com/fchollet/status/2129285542634570186",
+   "author": "fchollet",
+   "name": "François Chollet",
+   "time": "2026-12-05T18:43:28.000Z",
+   "text": "ECC has been broken / weakened. Anything at or below 256 bit should be considered insecure and crackable with very reasonable amounts of compute, making attacks not only theoretically feasible but practical.",
+   "likes": 1332,
+   "reposts": 131,
+   "replies": 182,
+   "views": 157749,
+   "context": "",
+   "quoted": "Joint statement from Anthropic and OpenAI on recent advances in cryptography https:// anthropic.com/news/joint-sta tement-cryptography …",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2129287365185372420",
+   "url": "https://x.com/fchollet/status/2129287365185372420",
+   "author": "fchollet",
+   "name": "François Chollet",
+   "time": "2026-12-05T18:50:42.000Z",
+   "text": "The C in BTC stands for Cooked",
+   "likes": 44,
+   "reposts": 3,
+   "replies": 6,
+   "views": 8592,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

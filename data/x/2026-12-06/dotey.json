@@ -1,0 +1,76 @@
+{
+ "page": "https://x.com/dotey",
+ "collected_at": "2026-12-06T15:56:58.545Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 8,
+ "posts": [
+  {
+   "id": "2129365734069329958",
+   "url": "https://x.com/dotey/status/2129365734069329958",
+   "author": "dotey",
+   "name": "宝玉",
+   "time": "2026-12-06T00:02:07.000Z",
+   "text": "美东时间 12 月 5 日，Anthropic 和 OpenAI 两家公司罕见地在官网发了同一份联合声明。两家测试未发布的 AI 模型时，各自在保护日常互联网的部分加密算法里，找到了底层数学弱点。\n\n核心信息有三点：\n\n1.",
+   "likes": 182,
+   "reposts": 44,
+   "replies": 115,
+   "views": 87143,
+   "context": "",
+   "quoted": "OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours. Jared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier: https:// anthropic.com/research/measu ring-capabilities-pacing-frontier …",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2129336736497139807",
+   "url": "https://x.com/dotey/status/2129336736497139807",
+   "author": "dotey",
+   "name": "宝玉",
+   "time": "2026-12-05T22:06:53.000Z",
+   "text": "Gemini reset again",
+   "likes": 64,
+   "reposts": 7,
+   "replies": 37,
+   "views": 22468,
+   "context": "",
+   "quoted": "Antigravity is growing quickly, just hit 5 million weekly active users Resetting Gemini quota for everyone! Once again, thank you all for being users and keep the feedback coming, lots more to come!",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2129327785533444505",
+   "url": "https://x.com/dotey/status/2129327785533444505",
+   "author": "dotey",
+   "name": "宝玉",
+   "time": "2026-12-05T21:31:19.000Z",
+   "text": "AI-native development, as practiced by Anthropic, which has little legacy baggage and unlimited tokens, has explored many established practices. Here are two recommended reads on the software lifecycle:\n《The AI-native SDLC playbook》\n《How Anthropic secures its AI-native",
+   "likes": 296,
+   "reposts": 79,
+   "replies": 88,
+   "views": 24353,
+   "context": "",
+   "quoted": "仔细反复阅读： 《The AI-native SDLC playbook》 https:// claude.com/resources/arti cles/how-anthropic-secures-its-ai-native-software-development-lifecycle … 《How Anthropic secures its AI-native software development lifecycle》 https:// claude.com/resources/arti cles/how-anthropic-secures-its-ai-native-software-development-lifecycle … https:// x.com/321djdjdjdjdj/ status/2129250283012370825?a=0j61GAs6Sp6ZZhzAPR0&s=20 …",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2129271386413941043",
+   "url": "https://x.com/dotey/status/2129271386413941043",
+   "author": "dotey",
+   "name": "宝玉",
+   "time": "2026-12-05T17:47:13.000Z",
+   "text": "仔细反复阅读：\n《The AI-native SDLC playbook》\n\nhttps://\nclaude.com/resources/arti\ncles/how-anthropic-secures-its-ai-native-software-development-lifecycle\n…\n《How Anthropic secures its AI-native software development lifecycle》\n\nhttps://\nclaude.com/resources/arti\ncles/how-anthropic-secures-its-ai-native-software-development-lifecycle\n…",
+   "likes": 115,
+   "reposts": 29,
+   "replies": 7,
+   "views": 34787,
+   "context": "",
+   "quoted": "I’d love to hear from Baoyu about how an AI-era system should handle alerts and troubleshooting for a business as complex and large-scale as Kuaishou. What insights might we gain? For now, major companies in China still can’t do without their legacy systems. From what I",
+   "card": "",
+   "links": [
+    "https:// claude.com/resources/arti cles/how-anthropic-secures-its-ai-native-software-development-lifecycle …",
+    "https:// claude.com/resources/arti cles/how-anthropic-secures-its-ai-native-software-development-lifecycle …"
+   ]
+  }
+ ]
+}

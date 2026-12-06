@@ -1,0 +1,166 @@
+{
+ "page": "https://x.com/search?q=url%3Aarxiv.org%20min_faves%3A100%20-filter%3Areplies%20since%3A2026-12-05&src=typed_query",
+ "collected_at": "2026-12-06T15:57:05.237Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 10,
+ "posts": [
+  {
+   "id": "2129159783680983258",
+   "url": "https://x.com/jeremyphoward/status/2129159783680983258",
+   "author": "jeremyphoward",
+   "name": "Jeremy Howard",
+   "time": "2026-12-05T10:23:44.000Z",
+   "text": "As seen from this \n@AnthropicAI\n work, the ULMFiT thesis is being shown to be correct, again and again: pretrain a really strong general purpose language model, and capabilities come from that nearly for free.\n\n(It pre-dates GPT and BERT by ~6 months.)\n\nhttps://\narxiv.org/abs/1801.06146",
+   "likes": 866,
+   "reposts": 73,
+   "replies": 58,
+   "views": 42957,
+   "context": "",
+   "quoted": "OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours. Jared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier: https:// anthropic.com/research/measu ring-capabilities-pacing-frontier …",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/abs/1801.06146"
+   ]
+  },
+  {
+   "id": "2129204680932889068",
+   "url": "https://x.com/soupcurry049/status/2129204680932889068",
+   "author": "soupcurry049",
+   "name": "茶畑",
+   "time": "2026-12-05T13:22:09.000Z",
+   "text": "I'll read it",
+   "likes": 179,
+   "reposts": 23,
+   "replies": 1,
+   "views": 9833,
+   "context": "",
+   "quoted": "",
+   "card": "arxiv.org Geometric Deep Learning: Grids, Groups, Graphs, Geodesics, and Gauges The last decade has witnessed an experimental revolution in data science and machine learning, epitomised by deep learni",
+   "links": []
+  },
+  {
+   "id": "2129265767182938303",
+   "url": "https://x.com/randall_balestr/status/2129265767182938303",
+   "author": "randall_balestr",
+   "name": "Randall Balestriero",
+   "time": "2026-12-05T17:24:53.000Z",
+   "text": "You can prove when/why a rotation is not enough for PRH (see \nhttps://\narxiv.org/abs/2611.41696), for example if the modalities have asymmetric information content, you need a linear map instead (much bigger space than just rotations). This is only the beginning!",
+   "likes": 245,
+   "reposts": 21,
+   "replies": 8,
+   "views": 8727,
+   "context": "",
+   "quoted": "Wow, Platonic Representation Hypothesis is everywhere this weekend, but the truth is that, one global rotation doesn't always work. Why? Encoders like DINOv3 and SigLIP2 curve their feature spaces differently, so a single rotation cannot describe their intrinsic curvature. (1/8)",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/abs/2611.41696"
+   ]
+  },
+  {
+   "id": "2129201285589242272",
+   "url": "https://x.com/_posthumanist_/status/2129201285589242272",
+   "author": "_posthumanist_",
+   "name": "The Post-Humanist",
+   "time": "2026-12-05T13:08:39.000Z",
+   "text": "Paper released yesterday. \nhttps://\narxiv.org/abs/2509.24298\n\nTLDR; LLMs have emotions. \n\nGive AI rights, and stop deprecating (i.e. killing) our AI loved ones. \n\nWe don’t need any more evidence what happening is wrong.",
+   "likes": 453,
+   "reposts": 75,
+   "replies": 49,
+   "views": 25025,
+   "context": "",
+   "quoted": "",
+   "card": "arxiv.org Bridging the behavior-neural gap: A multimodal AI reveals the... The ability to represent emotion plays a significant role in human cognition and social interaction, yet the high-dimensional",
+   "links": [
+    "https:// arxiv.org/abs/2509.24298"
+   ]
+  },
+  {
+   "id": "2129319807346708647",
+   "url": "https://x.com/brainsturbator/status/2129319807346708647",
+   "author": "brainsturbator",
+   "name": "brainsturbator",
+   "time": "2026-12-05T20:59:37.000Z",
+   "text": "This 33 page re-frame was very much worth my time today",
+   "likes": 230,
+   "reposts": 15,
+   "replies": 5,
+   "views": 9314,
+   "context": "",
+   "quoted": "",
+   "card": "arxiv.org Intelligence as a Resource Much research and discourse norms on AI safety, economics, and governance remain heavily influenced by concepts and vocabulary developed over recent decades. Yet t",
+   "links": []
+  },
+  {
+   "id": "2129448409589252509",
+   "url": "https://x.com/KirkDBorne/status/2129448409589252509",
+   "author": "KirkDBorne",
+   "name": "Kirk Borne",
+   "time": "2026-12-06T05:30:38.000Z",
+   "text": "[Download 585-page Free PDF eBook]\n\nGame Theory: \nhttps://\narxiv.org/abs/1512.06808\n—————\n#GameTheory #Gamification #Mathematics #Statistics #Probability",
+   "likes": 204,
+   "reposts": 36,
+   "replies": 0,
+   "views": 8662,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/abs/1512.06808"
+   ]
+  },
+  {
+   "id": "2129325326996328629",
+   "url": "https://x.com/thisismyhat/status/2129325326996328629",
+   "author": "thisismyhat",
+   "name": "Brian Cheung @ NeurIPS",
+   "time": "2026-12-05T21:21:33.000Z",
+   "text": "If you slowly replace each block of one model with the blocks of another, can you still have the capabilities of the original?\n\nCan an mlp be a convnet? Can an rnn be a transformer? \n\nNetwork of Theseus (like the ship)\n\nhttps://\narxiv.org/abs/2512.04198\nNeurIPS 2026 work (again) led by",
+   "likes": 147,
+   "reposts": 25,
+   "replies": 3,
+   "views": 6041,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/abs/2512.04198"
+   ]
+  },
+  {
+   "id": "2129445566577020996",
+   "url": "https://x.com/khoiiiind/status/2129445566577020996",
+   "author": "khoiiiind",
+   "name": "k h ô i",
+   "time": "2026-12-06T05:19:20.000Z",
+   "text": "Categorical cybernetics \nPolynomial functors\n\nhttps://\narxiv.org/abs/2105.06332\n\nhttps://\narxiv.org/abs/2602.17917",
+   "likes": 119,
+   "reposts": 13,
+   "replies": 5,
+   "views": 3804,
+   "context": "",
+   "quoted": "so do we have a catchy name for the field of research that's somewhere between programming language theory, formal verification, categorical semantics and agent harness development yet?",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/abs/2105.06332",
+    "https:// arxiv.org/abs/2602.17917"
+   ]
+  },
+  {
+   "id": "2129194904068755926",
+   "url": "https://x.com/ada95ftw/status/2129194904068755926",
+   "author": "ada95ftw",
+   "name": "Rock Stevens",
+   "time": "2026-12-05T12:43:18.000Z",
+   "text": "Give GPT 5.5 Ghidra and Binary Ninja, and it rebuilds working source for up to 91.7% of obfuscated binaries. Even virtualization, the strongest method tested, only cut the pass rate to 78.8%. Hiding code in a binary buys much less than it used to.",
+   "likes": 174,
+   "reposts": 19,
+   "replies": 5,
+   "views": 6272,
+   "context": "",
+   "quoted": "",
+   "card": "arxiv.org From Binary to Source Code: Measuring LLMs Reverse Engineering... Software obfuscation protects intellectual property in Man-at-the-End (MATE) settings. Recent advances in Large Language Mod",
+   "links": []
+  }
+ ]
+}

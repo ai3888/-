@@ -1,0 +1,43 @@
+{
+ "page": "https://x.com/simonw",
+ "collected_at": "2026-12-06T15:55:35.755Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 5,
+ "posts": [
+  {
+   "id": "2129367277577662902",
+   "url": "https://x.com/simonw/status/2129367277577662902",
+   "author": "simonw",
+   "name": "Simon Willison",
+   "time": "2026-12-06T00:08:15.000Z",
+   "text": "Today's Datasette Advent calendar entry covers Datasette Agent!\n\nThis AI assistant plugin for Datasette lets you analyze and your data in SQLite, and integrates with other plugins to support things like generating (and annotating) charts",
+   "likes": 85,
+   "reposts": 17,
+   "replies": 146,
+   "views": 21380,
+   "context": "",
+   "quoted": "",
+   "card": "youtube.com Datasette Agent - an AI assistant for analyzing data in SQLite... Demonstrating Datasette Agent - a plugin that adds an AI assistant ...",
+   "links": []
+  },
+  {
+   "id": "2129297278758486401",
+   "url": "https://x.com/simonw/status/2129297278758486401",
+   "author": "simonw",
+   "name": "Simon Willison",
+   "time": "2026-12-05T19:30:06.000Z",
+   "text": "The Datasette advent calendar is now live on the \nhttps://\ndatasette.io homepage - four videos so far, will post another one later today",
+   "likes": 55,
+   "reposts": 3,
+   "replies": 25,
+   "views": 13728,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// datasette.io"
+   ]
+  }
+ ]
+}
