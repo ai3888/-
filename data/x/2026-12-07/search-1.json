@@ -1,0 +1,116 @@
+{
+ "page": "https://x.com/search?q=url%3Aarxiv.org%20min_faves%3A100%20-filter%3Areplies%20since%3A2026-12-06&src=typed_query",
+ "collected_at": "2026-12-07T13:35:06.303Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2129516424767136047",
+   "url": "https://x.com/anshuman1/status/2129516424767136047",
+   "author": "anshuman1",
+   "name": "Anshuman Lall @ NeurIPS 2026",
+   "time": "2026-12-06T10:00:54.000Z",
+   "text": "Looped Diffusion Language Models",
+   "likes": 102,
+   "reposts": 11,
+   "replies": 0,
+   "views": 5517,
+   "context": "",
+   "quoted": "",
+   "card": "arxiv.org Looped Diffusion Language Models Masked diffusion models (MDMs) have emerged as a promising alternative to autoregressive models for language modeling, yet the effective design of transforme",
+   "links": []
+  },
+  {
+   "id": "2129567753577304448",
+   "url": "https://x.com/MskSakata/status/2129567753577304448",
+   "author": "MskSakata",
+   "name": "Masaki",
+   "time": "2026-12-06T13:24:52.000Z",
+   "text": "“Linear Representations of Hierarchical Concepts in Language Models” has been accepted to #EACL2027 Main! \n\nWe analyzed how hierarchical structures of concepts, such as Japan ⊂ Eastern Asia ⊂ Asia, are represented in the intermediate layers of LMs.\n\n\nhttps://\narxiv.org/abs/2604.07886",
+   "likes": 293,
+   "reposts": 46,
+   "replies": 1,
+   "views": 16287,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/abs/2604.07886"
+   ]
+  },
+  {
+   "id": "2129768678015344920",
+   "url": "https://x.com/Hi_Mrinal/status/2129768678015344920",
+   "author": "Hi_Mrinal",
+   "name": "Mrinal",
+   "time": "2026-12-07T02:43:16.000Z",
+   "text": "recommend reading and implementing \n\n\nhttps://\narxiv.org/pdf/2611.15263",
+   "likes": 189,
+   "reposts": 6,
+   "replies": 3,
+   "views": 14199,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/pdf/2611.15263"
+   ]
+  },
+  {
+   "id": "2129743355416658250",
+   "url": "https://x.com/ahatamiz1/status/2129743355416658250",
+   "author": "ahatamiz1",
+   "name": "Ali Hatamizadeh",
+   "time": "2026-12-07T01:02:39.000Z",
+   "text": "This benchmark paper has a linear attention comparison I've wanted someone to run properly for a while, and the layer that came out on top is built on Gated DeltaNet-2.\n\nThe paper is FantasticML (\nhttps://\narxiv.org/abs/2612.03329). It holds 48 open ML research questions, each one built by",
+   "likes": 102,
+   "reposts": 15,
+   "replies": 11,
+   "views": 5342,
+   "context": "",
+   "quoted": "Has the “Riemann hypothesis moment” for machine learning research come? AI has made superhuman advances in mathematics and theoretical computer science, yet nothing comparable on core ML research problems like LLM pretraining. We’ve lacked a trustworthy way to verify progress.",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/abs/2612.03329"
+   ]
+  },
+  {
+   "id": "2129508143042588920",
+   "url": "https://x.com/Harman26Singh/status/2129508143042588920",
+   "author": "Harman26Singh",
+   "name": "Harman Singh @ NeurIPS",
+   "time": "2026-12-06T09:28:00.000Z",
+   "text": "In Sydney for NeurIPS! \n\nI’m working on RL, self-improvement and related directions. Would be great to meet folks in sydney\n\nHappy to discuss my recent work on Agent Plasticity: \nhttps://\narxiv.org/abs/2610.08902\n\nAlso co-organizing a great workshop:\n\nhttps://\npretrain2posttrain.github.io",
+   "likes": 125,
+   "reposts": 8,
+   "replies": 10,
+   "views": 5813,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/abs/2610.08902",
+    "https:// pretrain2posttrain.github.io"
+   ]
+  },
+  {
+   "id": "2129804027521024383",
+   "url": "https://x.com/emuse1955/status/2129804027521024383",
+   "author": "emuse1955",
+   "name": "Ethan Muse",
+   "time": "2026-12-07T05:03:44.000Z",
+   "text": "I can confirm with extremely high confidence that Kennedy Hall was reading from an AI-generated script during his reply to \n@JesusandWhatnot\n and I.\n\nFirst, Pangram is a highly reliable AI detector  (\nhttps://\narxiv.org/pdf/2607.27183). I used it to analyze portions of Kennedy's video where",
+   "likes": 171,
+   "reposts": 18,
+   "replies": 9,
+   "views": 8198,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/pdf/2607.27183"
+   ]
+  }
+ ]
+}

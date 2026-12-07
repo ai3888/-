@@ -1,0 +1,63 @@
+{
+ "page": "https://x.com/_akhaliq",
+ "collected_at": "2026-12-07T13:33:26.337Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2129848294541340913",
+   "url": "https://x.com/_akhaliq/status/2129848294541340913",
+   "author": "_akhaliq",
+   "name": "AK",
+   "time": "2026-12-07T07:59:38.000Z",
+   "text": "Generate, Track, Match (GTM)\n\nZero-Shot 3D Shape Correspondence via Video Generation\n\npaper: \nhttps://\nhuggingface.co/papers/2612.05\n610\n…",
+   "likes": 59,
+   "reposts": 10,
+   "replies": 10,
+   "views": 9449,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/papers/2612.05 610 …"
+   ]
+  },
+  {
+   "id": "2129847956442661374",
+   "url": "https://x.com/_akhaliq/status/2129847956442661374",
+   "author": "_akhaliq",
+   "name": "AK",
+   "time": "2026-12-07T07:58:18.000Z",
+   "text": "PokéWorld\n\nTraining Video World Models for an Hours-Long Role-Playing Game\n\npaper: \nhttps://\nhuggingface.co/papers/2612.07\n628\n…",
+   "likes": 38,
+   "reposts": 13,
+   "replies": 9,
+   "views": 8914,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/papers/2612.07 628 …"
+   ]
+  },
+  {
+   "id": "2129846411361722601",
+   "url": "https://x.com/_akhaliq/status/2129846411361722601",
+   "author": "_akhaliq",
+   "name": "AK",
+   "time": "2026-12-07T07:52:09.000Z",
+   "text": "MiniMax Sparse Attention 2\n\nHardware-Efficient Long-Context Modeling at Frontier Scale\n\npaper: \nhttps://\nhuggingface.co/papers/2612.07\n395\n…",
+   "likes": 50,
+   "reposts": 9,
+   "replies": 18,
+   "views": 8135,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/papers/2612.07 395 …"
+   ]
+  }
+ ]
+}

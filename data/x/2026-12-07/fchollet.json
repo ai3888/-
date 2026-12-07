@@ -1,0 +1,25 @@
+{
+ "page": "https://x.com/fchollet",
+ "collected_at": "2026-12-07T13:33:03.060Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2129685026321400168",
+   "url": "https://x.com/fchollet/status/2129685026321400168",
+   "author": "fchollet",
+   "name": "François Chollet",
+   "time": "2026-12-06T21:10:52.000Z",
+   "text": "The primary way in which agents accelerate productivity is that they let you make better decisions, much faster, by turning every decision into an empirical problem. Any test/experiment you can imagine is a prompt away.\n\nAll important decisions can now be systematically tested,",
+   "likes": 762,
+   "reposts": 69,
+   "replies": 97,
+   "views": 40215,
+   "context": "",
+   "quoted": "Decision making was the bottleneck all along. Productivity is the rate at which you make open-ended decisions, the rate at which you reduce future paths.",
+   "card": "",
+   "links": []
+  }
+ ]
+}

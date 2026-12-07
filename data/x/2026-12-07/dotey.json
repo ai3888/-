@@ -1,0 +1,25 @@
+{
+ "page": "https://x.com/dotey",
+ "collected_at": "2026-12-07T13:34:55.230Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 5,
+ "posts": [
+  {
+   "id": "2129614288151290064",
+   "url": "https://x.com/dotey/status/2129614288151290064",
+   "author": "dotey",
+   "name": "宝玉",
+   "time": "2026-12-06T16:29:47.000Z",
+   "text": "There are two famous sayings in software engineering that I’ve always kept in mind:\n\n1. \"Premature optimization is the root of all evil.\"--Donald Knuth\n“Premature optimization is the root of all evil”\n\n2. \"Make it work, make it right, make it fast.\" -- Kent Beck\n“First make it",
+   "likes": 2624,
+   "reposts": 333,
+   "replies": 201,
+   "views": 172973,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

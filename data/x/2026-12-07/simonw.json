@@ -1,0 +1,25 @@
+{
+ "page": "https://x.com/simonw",
+ "collected_at": "2026-12-07T13:33:44.390Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 5,
+ "posts": [
+  {
+   "id": "2129697003789779187",
+   "url": "https://x.com/simonw/status/2129697003789779187",
+   "author": "simonw",
+   "name": "Simon Willison",
+   "time": "2026-12-06T21:58:28.000Z",
+   "text": "Here's my video demo of Datasette Apps - think Claude Artifacts for Datasette, it lets you build HTML-JS apps inside Datasette that can run queries against your data",
+   "likes": 85,
+   "reposts": 11,
+   "replies": 128,
+   "views": 22901,
+   "context": "",
+   "quoted": "",
+   "card": "youtube.com Datasette Apps - build custom HTML+JS apps against your data in... Datasette Apps are HTML+JavaScript apps that live inside Datasette,...",
+   "links": []
+  }
+ ]
+}

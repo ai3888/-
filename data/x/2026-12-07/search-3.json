@@ -1,0 +1,152 @@
+{
+ "page": "https://x.com/search?q=url%3Agithub.com%20(LLM%20OR%20agent%20OR%20model%20OR%20inference%20OR%20training)%20min_faves%3A200%20-filter%3Areplies%20since%3A2026-12-06&src=typed_query",
+ "collected_at": "2026-12-07T13:35:19.659Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 8,
+ "posts": [
+  {
+   "id": "2129625731898462392",
+   "url": "https://x.com/kaijucode/status/2129625731898462392",
+   "author": "kaijucode",
+   "name": "Kaiju",
+   "time": "2026-12-06T17:15:15.000Z",
+   "text": "This is gold ! \n\nGoogle and Karpathy dropped self-improving setups for Gemini on GitHub, all free\n\nset these up once and Gemini stops making things up, double-checks its own answers and stops eating your quota:\n\n→ autoresearch by karpathy\n\nhttps://\ngithub.com/karpathy/autor\nesearch\n…\ngives Gemini a",
+   "likes": 466,
+   "reposts": 78,
+   "replies": 13,
+   "views": 42553,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// github.com/karpathy/autor esearch …"
+   ]
+  },
+  {
+   "id": "2129556013254865368",
+   "url": "https://x.com/d3xvn/status/2129556013254865368",
+   "author": "d3xvn",
+   "name": "Deven Joshi",
+   "time": "2026-12-06T12:38:13.000Z",
+   "text": "I trained a tiny chess model (<1M params, 2MB) that, as far as I can find, is the strongest searchless chess model of its size published (~2100 ELO v Stockfish). \n\nHere's a video of it beating Stockfish even at 2500.\n\nGitHub: \nhttps://\ngithub.com/d3xvn/pawn\nHF: \nhttps://\nhuggingface.co/d3xvn/pawn",
+   "likes": 2825,
+   "reposts": 177,
+   "replies": 125,
+   "views": 305560,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// github.com/d3xvn/pawn",
+    "https:// huggingface.co/d3xvn/pawn"
+   ]
+  },
+  {
+   "id": "2129539097207394742",
+   "url": "https://x.com/huang_chao4969/status/2129539097207394742",
+   "author": "huang_chao4969",
+   "name": "Chao Huang",
+   "time": "2026-12-06T11:31:00.000Z",
+   "text": "Game-Anything is finally open source. Turn whatever you want to learn into a game of your own, and try to truly learn by playing and play while learning.\n\nGitHub: \nhttps://\ngithub.com/HKUDS/Game-Any\nthing\n…\n\nLately, the team has been tinkering with things that make learning fun. Now that AI is",
+   "likes": 4421,
+   "reposts": 623,
+   "replies": 103,
+   "views": 236425,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// github.com/HKUDS/Game-Any thing …"
+   ]
+  },
+  {
+   "id": "2129566369834520666",
+   "url": "https://x.com/jaimintf/status/2129566369834520666",
+   "author": "jaimintf",
+   "name": "jaimin",
+   "time": "2026-12-06T13:19:22.000Z",
+   "text": "ios skills starter pack for 2027.\n\napp design → \nhttps://\ngithub.com/Appllama/appll\nama-skills\n…\ninteractions → \nhttps://\ngithub.com/emilkowalski/s\nkills\n…\nbest practices → \nhttps://\ngithub.com/expo/skills\nperformance → \nhttps://\ngithub.com/vercel-labs/ag\nent-skills\n…\nswiftui → \nhttps://\ngithub.com/twostraws/Swif\ntUI-Agent-Skill\n…",
+   "likes": 314,
+   "reposts": 26,
+   "replies": 10,
+   "views": 16898,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// github.com/Appllama/appll ama-skills …",
+    "https:// github.com/emilkowalski/s kills …",
+    "https:// github.com/expo/skills",
+    "https:// github.com/vercel-labs/ag ent-skills …",
+    "https:// github.com/twostraws/Swif tUI-Agent-Skill …"
+   ]
+  },
+  {
+   "id": "2129659571203424558",
+   "url": "https://x.com/debs_obrien/status/2129659571203424558",
+   "author": "debs_obrien",
+   "name": "Debbie O'Brien",
+   "time": "2026-12-06T19:29:43.000Z",
+   "text": "Check out my new \n@github\n profile page. Thought it might help with the job hunt. If you are also looking for work and want to do similar just ask your agent to look at mine and make suggestions on what it can do for your profile page.",
+   "likes": 270,
+   "reposts": 18,
+   "replies": 20,
+   "views": 19067,
+   "context": "",
+   "quoted": "",
+   "card": "github.com debs-obrien - Overview Developer Educator focused on AI agents, Playwright & testing. Former Microsoft TPM on Playwright. GDE, GitHub Star Alumni. - debs-obrien",
+   "links": []
+  },
+  {
+   "id": "2129833747881382062",
+   "url": "https://x.com/EurekaBerry/status/2129833747881382062",
+   "author": "EurekaBerry",
+   "name": "Yurika",
+   "time": "2026-12-07T07:01:50.000Z",
+   "text": "An Introduction to AI Agents for Beginners (Microsoft)\n\nhttps://\ngithub.com/microsoft/ai-a\ngents-for-beginners\n…\nA free introductory course from Microsoft that teaches you how to build AI agents from scratch. Available in Japanese, too.\nLearn everything from agent concepts and design patterns to production",
+   "likes": 213,
+   "reposts": 39,
+   "replies": 0,
+   "views": 10039,
+   "context": "",
+   "quoted": "",
+   "card": "GitHub - microsoft/ai-agents-for-beginners: 18 Lessons to Get Started Building AI Agents",
+   "links": [
+    "https:// github.com/microsoft/ai-a gents-for-beginners …"
+   ]
+  },
+  {
+   "id": "2129545510449185090",
+   "url": "https://x.com/Remake___/status/2129545510449185090",
+   "author": "Remake___",
+   "name": "Eas0n Bot",
+   "time": "2026-12-06T11:56:29.000Z",
+   "text": "I turned the process of tuning the Big Fat Fish persona and getting Big Fat Fish to talk like a human into a skill called persona-loop\n\nThis skill can automatically tune a persona with a single prompt. The process is: use a model to generate hundreds of replies → have an agent",
+   "likes": 396,
+   "reposts": 17,
+   "replies": 35,
+   "views": 35812,
+   "context": "",
+   "quoted": "",
+   "card": "GitHub - Eas00000n/persona-loop: 把 AI 角色人设调到「像人在说话」的 Claude Code skill：生成几百条样本 → agent 盲审 → 改人设 →...",
+   "links": []
+  },
+  {
+   "id": "2129576317985382678",
+   "url": "https://x.com/hsianghui/status/2129576317985382678",
+   "author": "hsianghui",
+   "name": "HsiangHui",
+   "time": "2026-12-06T13:58:54.000Z",
+   "text": "Blender MCP rewritten in Rust: 26 typed tools for modeling, materials, UVs, baking, rendering and export, so the agent rarely writes Python. Each change is one undo step with a scene diff and a rollback, and it can return a labelled viewport screenshot.",
+   "likes": 339,
+   "reposts": 29,
+   "replies": 7,
+   "views": 17839,
+   "context": "",
+   "quoted": "",
+   "card": "GitHub - EL4CTEO/rust-blender-mcp: Blender MCP, in Rust. 20x faster tool calls.",
+   "links": []
+  }
+ ]
+}

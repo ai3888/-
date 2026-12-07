@@ -1,0 +1,201 @@
+{
+ "page": "https://x.com/search?q=url%3Ahuggingface.co%20min_faves%3A100%20-filter%3Areplies%20since%3A2026-12-06&src=typed_query",
+ "collected_at": "2026-12-07T13:35:13.082Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 11,
+ "posts": [
+  {
+   "id": "2129556013254865368",
+   "url": "https://x.com/d3xvn/status/2129556013254865368",
+   "author": "d3xvn",
+   "name": "Deven Joshi",
+   "time": "2026-12-06T12:38:13.000Z",
+   "text": "I trained a tiny chess model (<1M params, 2MB) that, as far as I can find, is the strongest searchless chess model of its size published (~2100 ELO v Stockfish). \n\nHere's a video of it beating Stockfish even at 2500.\n\nGitHub: \nhttps://\ngithub.com/d3xvn/pawn\nHF: \nhttps://\nhuggingface.co/d3xvn/pawn",
+   "likes": 2824,
+   "reposts": 177,
+   "replies": 125,
+   "views": 305545,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// github.com/d3xvn/pawn",
+    "https:// huggingface.co/d3xvn/pawn"
+   ]
+  },
+  {
+   "id": "2129505681338458386",
+   "url": "https://x.com/maanas_tyagi/status/2129505681338458386",
+   "author": "maanas_tyagi",
+   "name": "Maanas Tyagi",
+   "time": "2026-12-06T09:18:13.000Z",
+   "text": "some good resources for RL\n\ntake them\n\n→ OpenAI's intro to deep RL\n\nhttps://\nspinningup.openai.com\n\n→ Hugging Face's free deep RL course\n\nhttps://\nhuggingface.co/learn/deep-rl-\ncourse\n…\n\n→ Berkeley's deep RL course\n\nhttps://\nrail.eecs.berkeley.edu/deeprlcourse/\n\n→ David Silver's RL lectures\n\nhttps://\ndavidstarsilver.wordpress.com/teaching/\n\n→ the RLHF",
+   "likes": 266,
+   "reposts": 29,
+   "replies": 2,
+   "views": 13196,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// spinningup.openai.com",
+    "https:// huggingface.co/learn/deep-rl- course …",
+    "https:// rail.eecs.berkeley.edu/deeprlcourse/",
+    "https:// davidstarsilver.wordpress.com/teaching/"
+   ]
+  },
+  {
+   "id": "2129770345574052147",
+   "url": "https://x.com/zapabob_ouj/status/2129770345574052147",
+   "author": "zapabob_ouj",
+   "name": "ボブにゃんVRC",
+   "time": "2026-12-07T02:49:54.000Z",
+   "text": "https://\nhuggingface.co/SC117/Qwen4-35\nB-A3B-abliterated-Strata\n… \nUncensored version of Strata Native",
+   "likes": 567,
+   "reposts": 37,
+   "replies": 1,
+   "views": 27726,
+   "context": "",
+   "quoted": "",
+   "card": "SC117/Qwen4-35B-A3B-abliterated-Strata · Hugging Face",
+   "links": [
+    "https:// huggingface.co/SC117/Qwen4-35 B-A3B-abliterated-Strata …"
+   ]
+  },
+  {
+   "id": "2129596521461236154",
+   "url": "https://x.com/Enzoooai/status/2129596521461236154",
+   "author": "Enzoooai",
+   "name": "Enzo",
+   "time": "2026-12-06T15:19:11.000Z",
+   "text": "fu*ck paying for ai images \n\n\nhttps://\nhuggingface.co/spaces/webml-c\nommunity/bonsai-image-webgpu\n…\n\nruns in your browser. $0.\n\nsave this",
+   "likes": 1121,
+   "reposts": 61,
+   "replies": 28,
+   "views": 160088,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/spaces/webml-c ommunity/bonsai-image-webgpu …"
+   ]
+  },
+  {
+   "id": "2129679027736547789",
+   "url": "https://x.com/MiaAI_lab/status/2129679027736547789",
+   "author": "MiaAI_lab",
+   "name": "Mia",
+   "time": "2026-12-06T20:47:02.000Z",
+   "text": "A NEW BETTER Qwen4-35B for your 16 GB VRAM GPU",
+   "likes": 451,
+   "reposts": 14,
+   "replies": 30,
+   "views": 17666,
+   "context": "",
+   "quoted": "",
+   "card": "Mia-AiLab/Qwen4-35B-A3B-EXL3-16GB · Hugging Face",
+   "links": []
+  },
+  {
+   "id": "2129532940149563605",
+   "url": "https://x.com/kohya_tech/status/2129532940149563605",
+   "author": "kohya_tech",
+   "name": "Kohya Tech",
+   "time": "2026-12-06T11:06:32.000Z",
+   "text": "I tried out PixAI Tagger v1.0 a bit, and it seems pretty good.",
+   "likes": 144,
+   "reposts": 10,
+   "replies": 1,
+   "views": 11251,
+   "context": "",
+   "quoted": "",
+   "card": "pixai-labs/pixai-tagger-v1.0 · Hugging Face",
+   "links": []
+  },
+  {
+   "id": "2129648717477405001",
+   "url": "https://x.com/SD_Tutorial/status/2129648717477405001",
+   "author": "SD_Tutorial",
+   "name": "Stable Diffusion Tutorials",
+   "time": "2026-12-06T18:46:35.000Z",
+   "text": "Minimax H3 Sulphur3 10Erosmax SingularityV2 TriPrism (Merged)\n\n-only 10GB",
+   "likes": 153,
+   "reposts": 10,
+   "replies": 3,
+   "views": 9936,
+   "context": "",
+   "quoted": "",
+   "card": "Sulphur3_10ErosMax_SingularityV2_TriPRISM_TurboFusion_realism_h3tiny17b_w4a8_mixed.safetensors ·...",
+   "links": []
+  },
+  {
+   "id": "2129544355312709885",
+   "url": "https://x.com/eternityspring/status/2129544355312709885",
+   "author": "eternityspring",
+   "name": "烁皓",
+   "time": "2026-12-06T11:51:53.000Z",
+   "text": "MiniMax-H3 multi-reference video generation is now up to 8× faster \n\nAdobe Research + the University of Virginia just released an optimization called CodecOPSD:\n\n- Automatically cuts out about 70% of reference tokens\n- 1.87× faster on average, up to 8.4× with multiple",
+   "likes": 666,
+   "reposts": 59,
+   "replies": 20,
+   "views": 41479,
+   "context": "",
+   "quoted": "",
+   "card": "HikariDawn/CodecOPSD-H3-Ref2VA · Hugging Face",
+   "links": []
+  },
+  {
+   "id": "2129817642395709671",
+   "url": "https://x.com/OrcaCyberHQ/status/2129817642395709671",
+   "author": "OrcaCyberHQ",
+   "name": "OrcaCyber",
+   "time": "2026-12-07T05:57:50.000Z",
+   "text": "OrcaCyber Qwen4-35B-A3B Abliterated/Uncensored in native BF16 is live.\n\nUncensored. Full weights. Zero quantization.\n\nRun it locally, fine-tune it, make it yours.",
+   "likes": 347,
+   "reposts": 37,
+   "replies": 5,
+   "views": 51195,
+   "context": "",
+   "quoted": "",
+   "card": "orcarouter/Qwen4-35B-A3B-abliterated · Hugging Face",
+   "links": []
+  },
+  {
+   "id": "2129558823874793800",
+   "url": "https://x.com/Biggest/status/2129558823874793800",
+   "author": "Biggest",
+   "name": "shaun",
+   "time": "2026-12-06T12:49:23.000Z",
+   "text": "Qwen4-35B-A3B GSQ RCO quantizations from ISTA are out now for those interested!\n\nWeights: \nhttps://\nhuggingface.co/ISTA-DASLab/Qw\nen4-35B-A3B-GSQ-RCO-GGUF\n…\n\nQuant comparison & benchmarks below.",
+   "likes": 111,
+   "reposts": 3,
+   "replies": 9,
+   "views": 5658,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/ISTA-DASLab/Qw en4-35B-A3B-GSQ-RCO-GGUF …"
+   ]
+  },
+  {
+   "id": "2129486214839607488",
+   "url": "https://x.com/MiaAI_lab/status/2129486214839607488",
+   "author": "MiaAI_lab",
+   "name": "Mia",
+   "time": "2026-12-06T08:00:52.000Z",
+   "text": "Got a RTX 5080? 5070 ti? 4070 ti? 5060 ti?\n\nAny other NVIDIA 16 GB GPU? \n\n\nhttps://\nhuggingface.co/Mia-AiLab/Qwen\n4-35B-A3B-EXL3-16GB\n…",
+   "likes": 232,
+   "reposts": 3,
+   "replies": 23,
+   "views": 21356,
+   "context": "",
+   "quoted": "Holy, it is running on my RTX 5080 and averaging 100.5–112.1 tok/s x.com/MiaAI_lab/stat…",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/Mia-AiLab/Qwen 4-35B-A3B-EXL3-16GB …"
+   ]
+  }
+ ]
+}
