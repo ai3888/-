@@ -1,0 +1,75 @@
+{
+ "page": "https://x.com/simonw",
+ "collected_at": "2026-12-08T13:48:17.095Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 7,
+ "posts": [
+  {
+   "id": "2130114071387369931",
+   "url": "https://x.com/simonw/status/2130114071387369931",
+   "author": "simonw",
+   "name": "Simon Willison",
+   "time": "2026-12-08T01:35:44.000Z",
+   "text": "我制作了一个视频，介绍了今年我的 LLM CLI 中的新功能——其中最值得注意的是推理词元显示、任意的 OpenAI 兼容端点支持，以及与 Datasette 的更深入集成。",
+   "likes": 93,
+   "reposts": 12,
+   "replies": 90,
+   "views": 18619,
+   "context": "",
+   "quoted": "",
+   "card": "youtube.com 具备推理、OpenAI 接口及集成的 LLM CLI 工具…… LLM——位于 https://llm.datasette.io/——是一个 CLI 工具和 Python 库……",
+   "links": []
+  },
+  {
+   "id": "2130056958887780487",
+   "url": "https://x.com/simonw/status/2130056958887780487",
+   "author": "simonw",
+   "name": "Simon Willison",
+   "time": "2026-12-07T21:48:48.000Z",
+   "text": "",
+   "likes": 615,
+   "reposts": 49,
+   "replies": 125,
+   "views": 54084,
+   "context": "",
+   "quoted": "介绍 Transcribe 2.0。 全球最优秀的开放语音识别模型，为“最先进”赋予了新的内涵。现已提供纳米尺寸版本。 基于 Apache 2.0 发布",
+   "card": "",
+   "links": [
+    "https://simonwillison.net/2026/Dec/7/transcribe-2/…"
+   ]
+  },
+  {
+   "id": "2130057259812290867",
+   "url": "https://x.com/simonw/status/2130057259812290867",
+   "author": "simonw",
+   "name": "Simon Willison",
+   "time": "2026-12-07T21:49:59.000Z",
+   "text": "这里有一段我的 cohere-transcript-ui 网页应用的视频演示，它可以运行文件、麦克风录音，或使用新的 Cohere 语音转文字模型进行实时转录。",
+   "likes": 43,
+   "reposts": 2,
+   "replies": 8,
+   "views": 11654,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2130008832923570687",
+   "url": "https://x.com/simonw/status/2130008832923570687",
+   "author": "simonw",
+   "name": "Simon Willison",
+   "time": "2026-12-07T18:37:34.000Z",
+   "text": "这些版权拒绝真是让人头疼。当我要求它提供直接引文来支持它所对该文档所作的论断时，Claude 常常拒绝把文本回给我！\n\n直接引用是抵御幻觉的最佳防线",
+   "likes": 1052,
+   "reposts": 56,
+   "replies": 223,
+   "views": 55894,
+   "context": "",
+   "quoted": "Wanted to read a 1989 scanned PDF which is hard to do. So asked AI to transcribe it. Claude refused on the basis of copyright violation. I mean WTH - why does my tool talk back? And next, will it file a report that I’m trying to read a PDF? I am souring on Claude big time",
+   "card": "",
+   "links": []
+  }
+ ]
+}

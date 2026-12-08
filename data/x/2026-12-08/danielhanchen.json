@@ -1,0 +1,25 @@
+{
+ "page": "https://x.com/danielhanchen",
+ "collected_at": "2026-12-08T13:48:27.556Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 5,
+ "posts": [
+  {
+   "id": "2129947240072724692",
+   "url": "https://x.com/danielhanchen/status/2129947240072724692",
+   "author": "danielhanchen",
+   "name": "Daniel Han",
+   "time": "2026-12-07T14:32:49.000Z",
+   "text": "官方的 Qwen4 35B MTP 更新！\n我们发现，对于所有≥2 的草稿 token，其处理速度快了 15% - 20%！\n\n我们编写了一个带有 SHA 验证部分的嫁接脚本，以确认只有分片 0 中的最后一个 MTP 模块才会针对 Unsloth 量化进行更新——因此无需重新下载 GGUFs！",
+   "likes": 598,
+   "reposts": 65,
+   "replies": 48,
+   "views": 82308,
+   "context": "",
+   "quoted": "",
+   "card": "unsloth/Qwen4-35B-A3B-GGUF · Official Qwen4 MTP Update +15-20% faster",
+   "links": []
+  }
+ ]
+}

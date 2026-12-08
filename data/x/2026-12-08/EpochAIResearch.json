@@ -1,0 +1,43 @@
+{
+ "page": "https://x.com/EpochAIResearch",
+ "collected_at": "2026-12-08T13:48:54.688Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 5,
+ "posts": [
+  {
+   "id": "2130058155665334578",
+   "url": "https://x.com/EpochAIResearch/status/2130058155665334578",
+   "author": "EpochAIResearch",
+   "name": "Epoch AI",
+   "time": "2026-12-07T21:53:33.000Z",
+   "text": "Earlier AI models barely improved with practice on our board game benchmark. Gemini 4 Carbon gains 80% as much as people do.\n\nAfter 8 practice games on EBR-bench, Carbon completes 7 more of 21 objectives. Gemini 4 Neon and Fable 5.2 gain about half as much.\n\nThe difference is in",
+   "likes": 479,
+   "reposts": 64,
+   "replies": 38,
+   "views": 31521,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2130058170110521402",
+   "url": "https://x.com/EpochAIResearch/status/2130058170110521402",
+   "author": "EpochAIResearch",
+   "name": "Epoch AI",
+   "time": "2026-12-07T21:53:36.000Z",
+   "text": "The strongest models already complete up to 18 of 21 objectives before practice, so EBR-bench is nearing its ceiling. See how models compare with our human players in the full Data Insight: \nhttps://\nepoch.ai/data-insights/\nebr-bench-learning-from-practice\n…\n\nWe'll keep publishing results for new models on our EBR-bench",
+   "likes": 25,
+   "reposts": 0,
+   "replies": 3,
+   "views": 3481,
+   "context": "",
+   "quoted": "",
+   "card": "AI can now learn from practice almost as much as humans on EBR-bench",
+   "links": [
+    "https:// epoch.ai/data-insights/ ebr-bench-learning-from-practice …"
+   ]
+  }
+ ]
+}

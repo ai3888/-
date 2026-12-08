@@ -1,0 +1,41 @@
+{
+ "page": "https://x.com/fchollet",
+ "collected_at": "2026-12-08T13:47:03.522Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 10,
+ "posts": [
+  {
+   "id": "2130122714891624940",
+   "url": "https://x.com/fchollet/status/2130122714891624940",
+   "author": "fchollet",
+   "name": "François Chollet",
+   "time": "2026-12-08T02:10:05.000Z",
+   "text": "ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ…",
+   "likes": 6,
+   "reposts": 0,
+   "replies": 0,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2129944590665019473",
+   "url": "https://x.com/fchollet/status/2129944590665019473",
+   "author": "fchollet",
+   "name": "François Chollet",
+   "time": "2026-12-07T14:22:17.000Z",
+   "text": "霓虹真的很好",
+   "likes": 1659,
+   "reposts": 62,
+   "replies": 84,
+   "views": 66290,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

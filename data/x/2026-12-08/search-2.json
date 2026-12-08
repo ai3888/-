@@ -1,0 +1,222 @@
+{
+ "page": "https://x.com/search?q=url%3Ahuggingface.co%20min_faves%3A100%20-filter%3Areplies%20since%3A2026-12-07&src=typed_query",
+ "collected_at": "2026-12-08T13:49:59.406Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 12,
+ "posts": [
+  {
+   "id": "2130013975836553621",
+   "url": "https://x.com/SergioPaniego/status/2130013975836553621",
+   "author": "SergioPaniego",
+   "name": "Sergio Paniego",
+   "time": "2026-12-07T18:58:00.000Z",
+   "text": "培训代理课程结束了！\n\n全新免费课程 @huggingface ，讲解模型如何经过后训练以作为智能体运行，包含理论内容与实践练习，你可以进行实践。\n\n前 3 台已于今日上线，其余的很快就会到货。\n\n \nhttps://\nhuggingface.co/learn/training\n-agents-course\n…",
+   "likes": 786,
+   "reposts": 128,
+   "replies": 25,
+   "views": 31833,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/learn/training -agents-course …"
+   ]
+  },
+  {
+   "id": "2129955914891608166",
+   "url": "https://x.com/Enzoooai/status/2129955914891608166",
+   "author": "Enzoooai",
+   "name": "Enzo",
+   "time": "2026-12-07T15:07:17.000Z",
+   "text": "7 款感觉使用免费就违法的 AI 工具\n\n照片 → 视频\n \nhttps://\nhuggingface.co/spaces/zerogpu\n-aoti/wan2-2-fp8da-aoti-faster\n… \n\n快速 AI 视频（2-4 步）\n \nhttps://\nhuggingface.co/spaces/Lakonik\n/pi-H3\n… \n\n文本 → 图像 + 编辑\n \nhttps://\nhuggingface.co/spaces/MiniMax\nAI/minimax-h3-image\n… \n\n编辑并提升任何照片的清晰度\n \nhttps://\nhuggingface.co/spaces/selfit-\ncamera/Omni-Image-Editor\n… \n\n提示 → 可游玩的浏览器游戏",
+   "likes": 340,
+   "reposts": 72,
+   "replies": 17,
+   "views": 25820,
+   "context": "",
+   "quoted": "",
+   "card": "Wan2.2 14B Fast - a Hugging Face Space by zerogpu-aoti",
+   "links": [
+    "https:// huggingface.co/spaces/zerogpu -aoti/wan2-2-fp8da-aoti-faster …",
+    "https:// huggingface.co/spaces/Lakonik /pi-H3 …",
+    "https:// huggingface.co/spaces/MiniMax AI/minimax-h3-image …",
+    "https:// huggingface.co/spaces/selfit- camera/Omni-Image-Editor …"
+   ]
+  },
+  {
+   "id": "2129877315035500939",
+   "url": "https://x.com/anuragdotdev/status/2129877315035500939",
+   "author": "anuragdotdev",
+   "name": "Anurag",
+   "time": "2026-12-07T09:54:57.000Z",
+   "text": "",
+   "likes": 140,
+   "reposts": 24,
+   "replies": 1,
+   "views": 4800,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https://kipp.ly/transformer-in",
+    "https://huggingface.co/docs/transform",
+    "https://docs.vllm.ai",
+    "https://github.com/sgl-project/sg",
+    "https://arxiv.org/abs/2205.14135"
+   ]
+  },
+  {
+   "id": "2129947240072724692",
+   "url": "https://x.com/danielhanchen/status/2129947240072724692",
+   "author": "danielhanchen",
+   "name": "Daniel Han",
+   "time": "2026-12-07T14:32:49.000Z",
+   "text": "官方的 Qwen4 35B MTP 更新！\n我们发现，对于所有≥2 的草稿 token，其处理速度快了 15% - 20%！\n\n我们编写了一个带有 SHA 验证部分的嫁接脚本，以确认只有分片 0 中的最后一个 MTP 模块才会针对 Unsloth 量化进行更新——因此无需重新下载 GGUFs！",
+   "likes": 598,
+   "reposts": 65,
+   "replies": 48,
+   "views": 82402,
+   "context": "",
+   "quoted": "",
+   "card": "unsloth/Qwen4-35B-A3B-GGUF · Official Qwen4 MTP Update +15-20% faster",
+   "links": []
+  },
+  {
+   "id": "2130077839307517988",
+   "url": "https://x.com/MiaAI_lab/status/2130077839307517988",
+   "author": "MiaAI_lab",
+   "name": "Mia",
+   "time": "2026-12-07T23:11:46.000Z",
+   "text": "FITS ONE DGX SPARK. Recipe coming soon.",
+   "likes": 179,
+   "reposts": 9,
+   "replies": 12,
+   "views": 9404,
+   "context": "",
+   "quoted": "",
+   "card": "Mia-AiLab/GLM-5.3-Flash-EXL3-2.33bpw · Hugging Face",
+   "links": []
+  },
+  {
+   "id": "2130190115347853611",
+   "url": "https://x.com/sa38_aojiru100/status/2130190115347853611",
+   "author": "sa38_aojiru100",
+   "name": "えんぴつ",
+   "time": "2026-12-08T06:37:55.000Z",
+   "text": "【Update】We've released “Enpitsu-JA,” an improved version of the uncensored Qwen4-35B-A3B model for Japanese!\n\n・Significantly reduced mixing of English into Japanese\n・No Chinese mixed in during testing\n・Improved instruction following and more natural-sounding text\n・Still",
+   "likes": 1021,
+   "reposts": 95,
+   "replies": 5,
+   "views": 51719,
+   "context": "",
+   "quoted": "",
+   "card": "yasono-enpitsu/Qwen4-35B-A3B-Enpitsu-JA-GGUF · Hugging Face",
+   "links": []
+  },
+  {
+   "id": "2129978873542815955",
+   "url": "https://x.com/mhelcig/status/2129978873542815955",
+   "author": "mhelcig",
+   "name": "Michael Helcig",
+   "time": "2026-12-07T16:38:31.000Z",
+   "text": "Our Qwen4-35B-A3B GSQ-RCO GGUFs now include Qwen's updated MTP layer: for the same output, llama.cpp needs 17-18% fewer forward passes at 3 draft tokens and 29% fewer at 4. \n\nAlready downloaded? A 0.49 GB patch updates your file in place: \nhttps://\nhuggingface.co/ISTA-DASLab/Qw\nen4-35B-A3B-GSQ-RCO-GGUF#speculative-decoding\n…",
+   "likes": 376,
+   "reposts": 29,
+   "replies": 26,
+   "views": 19388,
+   "context": "",
+   "quoted": "The Qwaiting is over. We release Qwen4 35B A3B GSQ-RCO models under 12GB. Achieving over 99% of the base model's performance at 3.25 bpw. More details below. Smaller versions are coming soon.",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/ISTA-DASLab/Qw en4-35B-A3B-GSQ-RCO-GGUF#speculative-decoding …"
+   ]
+  },
+  {
+   "id": "2129959789396361266",
+   "url": "https://x.com/thomasmc/status/2129959789396361266",
+   "author": "thomasmc",
+   "name": "th0rgal",
+   "time": "2026-12-07T15:22:41.000Z",
+   "text": "Like most of us I have become dependent on AI. It has access to data I would not share with my closest friends and working without it is pretty much useless.\n\nSo here is Opus 4.5 level of intelligence, running locally on a phone:\n\nhttps://\nhuggingface.co/th0rgal/Qwen4-\n35B-A3B-Hexagon-HMX-GGUF\n…\n\nIt is the latest Qwen4",
+   "likes": 164,
+   "reposts": 3,
+   "replies": 6,
+   "views": 6111,
+   "context": "",
+   "quoted": "Permanent underclass is cancelled Qwen 4 will be biblical x.com/Alibaba_Qwen/s…",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/th0rgal/Qwen4- 35B-A3B-Hexagon-HMX-GGUF …"
+   ]
+  },
+  {
+   "id": "2130082812791341504",
+   "url": "https://x.com/EmperoAI/status/2130082812791341504",
+   "author": "EmperoAI",
+   "name": "Empero",
+   "time": "2026-12-07T23:31:32.000Z",
+   "text": "Quark 1M is out: our 165M-parameter model, now with a 1,048,576-token context.\n\nThree checkpoints (Base, SFT, RL) plus GGUF files of the RL model, all Apache-2.0. It's a research model: small and fast to run, with clear limits (8/8).\n\n\nhttps://\nhuggingface.co/empero-ai/Quar\nk-150M-1M-RL\n…",
+   "likes": 219,
+   "reposts": 27,
+   "replies": 23,
+   "views": 74982,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/empero-ai/Quar k-150M-1M-RL …"
+   ]
+  },
+  {
+   "id": "2129913373303390502",
+   "url": "https://x.com/pentacoxian_dev/status/2129913373303390502",
+   "author": "pentacoxian_dev",
+   "name": "PentaCoxian",
+   "time": "2026-12-07T12:18:14.000Z",
+   "text": "Well, you're probably already doing this, but I've released a model tuned to fix the issue where qwen4 35BA3B mixes up languages〜\n\nIt doesn't force Japanese or anything across the board—it's tuned to output in the same language as the input! There are GGUF versions too, so give",
+   "likes": 234,
+   "reposts": 41,
+   "replies": 3,
+   "views": 20676,
+   "context": "",
+   "quoted": "",
+   "card": "pentacoxian-dev/Qwen4-35B-A3B-LangCohesive-v3.7 · Hugging Face",
+   "links": []
+  },
+  {
+   "id": "2130123406255538498",
+   "url": "https://x.com/SlipperyGem/status/2130123406255538498",
+   "author": "SlipperyGem",
+   "name": "Brie Wensleydale",
+   "time": "2026-12-08T02:12:50.000Z",
+   "text": "A beautiful video editing lora for MMH3. Quite impressive.\n\n\nhttps://\nhuggingface.co/VoidEclipseAI/\nMiniMax-H3-ReFrame-VideoInpainting-LoRA\n…",
+   "likes": 129,
+   "reposts": 12,
+   "replies": 4,
+   "views": 5629,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/VoidEclipseAI/ MiniMax-H3-ReFrame-VideoInpainting-LoRA …"
+   ]
+  },
+  {
+   "id": "2129961619073507620",
+   "url": "https://x.com/MiaAI_lab/status/2129961619073507620",
+   "author": "MiaAI_lab",
+   "name": "Mia",
+   "time": "2026-12-07T15:29:57.000Z",
+   "text": "Qwen4-35B Cyber Ablitirated for 16 GB VRAM GPUs",
+   "likes": 558,
+   "reposts": 23,
+   "replies": 20,
+   "views": 22142,
+   "context": "",
+   "quoted": "",
+   "card": "Mia-AiLab/Cyber-Frost-35B-EXL3-16GB · Hugging Face",
+   "links": []
+  }
+ ]
+}

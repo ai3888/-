@@ -1,0 +1,171 @@
+{
+ "page": "https://x.com/_akhaliq",
+ "collected_at": "2026-12-08T13:47:45.961Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 10,
+ "posts": [
+  {
+   "id": "2130220256451084794",
+   "url": "https://x.com/_akhaliq/status/2130220256451084794",
+   "author": "_akhaliq",
+   "name": "AK",
+   "time": "2026-12-08T08:37:41.000Z",
+   "text": "BLIP-3D\n\nFully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation\n\npaper: \nhttps://\nhuggingface.co/papers/2612.04\n855\n…",
+   "likes": 77,
+   "reposts": 11,
+   "replies": 7,
+   "views": 9273,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/papers/2612.04 855 …"
+   ]
+  },
+  {
+   "id": "2130218129876041753",
+   "url": "https://x.com/_akhaliq/status/2130218129876041753",
+   "author": "_akhaliq",
+   "name": "AK",
+   "time": "2026-12-08T08:29:14.000Z",
+   "text": "TMin\n\nEfficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute\n\npaper: \nhttps://\nhuggingface.co/papers/2612.04\n874\n…",
+   "likes": 27,
+   "reposts": 6,
+   "replies": 16,
+   "views": 7149,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/papers/2612.04 874 …"
+   ]
+  },
+  {
+   "id": "2130216943160561718",
+   "url": "https://x.com/_akhaliq/status/2130216943160561718",
+   "author": "_akhaliq",
+   "name": "AK",
+   "time": "2026-12-08T08:24:31.000Z",
+   "text": "Nanolize Code with Agents\n\npaper: \nhttps://\nhuggingface.co/papers/2612.10\n354\n…",
+   "likes": 23,
+   "reposts": 9,
+   "replies": 3,
+   "views": 7201,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/papers/2612.10 354 …"
+   ]
+  },
+  {
+   "id": "2130216653556465683",
+   "url": "https://x.com/_akhaliq/status/2130216653556465683",
+   "author": "_akhaliq",
+   "name": "AK",
+   "time": "2026-12-08T08:23:22.000Z",
+   "text": "MoTIF\n\nMotion, Trajectory, and Identity Factorization for Multi-Subject Video Generation\n\npaper: \nhttps://\nhuggingface.co/papers/2612.10\n066\n…",
+   "likes": 14,
+   "reposts": 3,
+   "replies": 4,
+   "views": 6160,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/papers/2612.10 066 …"
+   ]
+  },
+  {
+   "id": "2130003498003746949",
+   "url": "https://x.com/_akhaliq/status/2130003498003746949",
+   "author": "_akhaliq",
+   "name": "AK",
+   "time": "2026-12-07T18:16:22.000Z",
+   "text": "CoRe\n\nJointly Learning Contextual Representations for Understanding and Generation\n\npaper: \nhttps://\nhuggingface.co/papers/2611.31\n397\n…",
+   "likes": 60,
+   "reposts": 12,
+   "replies": 9,
+   "views": 14503,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/papers/2611.31 397 …"
+   ]
+  },
+  {
+   "id": "2130001999496393098",
+   "url": "https://x.com/_akhaliq/status/2130001999496393098",
+   "author": "_akhaliq",
+   "name": "AK",
+   "time": "2026-12-07T18:10:24.000Z",
+   "text": "The True Teacher Is Data\n\nMatching Diffusion Rollouts to Data Distributions\n\npaper: \nhttps://\nhuggingface.co/papers/2612.05\n783\n…",
+   "likes": 99,
+   "reposts": 12,
+   "replies": 4,
+   "views": 15590,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/papers/2612.05 783 …"
+   ]
+  },
+  {
+   "id": "2129848294541340913",
+   "url": "https://x.com/_akhaliq/status/2129848294541340913",
+   "author": "_akhaliq",
+   "name": "AK",
+   "time": "2026-12-07T07:59:38.000Z",
+   "text": "Generate, Track, Match (GTM)\n\nZero-Shot 3D Shape Correspondence via Video Generation\n\npaper: \nhttps://\nhuggingface.co/papers/2612.05\n610\n…",
+   "likes": 107,
+   "reposts": 19,
+   "replies": 14,
+   "views": 17731,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/papers/2612.05 610 …"
+   ]
+  },
+  {
+   "id": "2129847956442661374",
+   "url": "https://x.com/_akhaliq/status/2129847956442661374",
+   "author": "_akhaliq",
+   "name": "AK",
+   "time": "2026-12-07T07:58:18.000Z",
+   "text": "PokéWorld\n\nTraining Video World Models for an Hours-Long Role-Playing Game\n\npaper: \nhttps://\nhuggingface.co/papers/2612.07\n628\n…",
+   "likes": 91,
+   "reposts": 19,
+   "replies": 10,
+   "views": 17245,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/papers/2612.07 628 …"
+   ]
+  },
+  {
+   "id": "2129846411361722601",
+   "url": "https://x.com/_akhaliq/status/2129846411361722601",
+   "author": "_akhaliq",
+   "name": "AK",
+   "time": "2026-12-07T07:52:09.000Z",
+   "text": "MiniMax Sparse Attention 2\n\nHardware-Efficient Long-Context Modeling at Frontier Scale\n\npaper: \nhttps://\nhuggingface.co/papers/2612.07\n395\n…",
+   "likes": 97,
+   "reposts": 23,
+   "replies": 25,
+   "views": 16940,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/papers/2612.07 395 …"
+   ]
+  }
+ ]
+}

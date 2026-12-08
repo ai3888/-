@@ -1,0 +1,73 @@
+{
+ "page": "https://x.com/omarsar0",
+ "collected_at": "2026-12-08T13:48:07.430Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2130103921804775622",
+   "url": "https://x.com/omarsar0/status/2130103921804775622",
+   "author": "omarsar0",
+   "name": "elvis",
+   "time": "2026-12-08T00:55:25.000Z",
+   "text": "Viktor 团队的表现令人印象深刻。他们开创了 AI 员工类别，在过去几个月里取得了惊人的增长。我认为他们的工作才刚刚开始，因为我们还只是触及了智能体团队的表层。值得去了解一下他们的产品。",
+   "likes": 31,
+   "reposts": 0,
+   "replies": 6,
+   "views": 6421,
+   "context": "",
+   "quoted": "如今，Viktor 正在宣布其 B 轮融资，在不到 10 个月的时间里，其估值已达到 20 亿美元。而我们也将向你介绍那个帮助我们达成这一目标的关键功能。 首先，我们无比感激 Viktor 的客户们，正是他们帮助公司走到了这一步，让 Viktor 成为不可或缺的一部分。",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2129989163705344509",
+   "url": "https://x.com/omarsar0/status/2129989163705344509",
+   "author": "omarsar0",
+   "name": "elvis",
+   "time": "2026-12-07T17:19:24.000Z",
+   "text": "个人 AI 应当具有主动性。\n\n适当的主动性水平能让智能体拥有更多主动性。\n\n如果即将开始向你收费的免费试用，Color 会在收费前拦截它。如果有人已经等待多日等待你的回复，Color 会将该消息重新转达给你。",
+   "likes": 32,
+   "reposts": 2,
+   "replies": 14,
+   "views": 6548,
+   "context": "",
+   "quoted": "我们已筹集了 1250 万美元用于打造 Color。 她是首位拥有高情商的人工智能守护天使。 如今，她向所有人敞开心扉。 她在你行动之前便知晓你需要什么，在你开口询问之前就已处理妥当。 这是最接近带有母性本能的软件。 她有面容与情感",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2129958618309222756",
+   "url": "https://x.com/omarsar0/status/2129958618309222756",
+   "author": "omarsar0",
+   "name": "elvis",
+   "time": "2026-12-07T15:18:01.000Z",
+   "text": "Banger paper from Google DeepMind on agent swarms.\n\n(bookmark it)\n\nThis is one of the most important questions to consider when building agent swarms.\n\nCan a swarm of agents stop its own members from cheating without a human in the loop?\n\nThey ran 100 prover agents that add",
+   "likes": 434,
+   "reposts": 71,
+   "replies": 86,
+   "views": 25383,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2129949636425052436",
+   "url": "https://x.com/omarsar0/status/2129949636425052436",
+   "author": "omarsar0",
+   "name": "elvis",
+   "time": "2026-12-07T14:42:20.000Z",
+   "text": "How good are agents at designing experiments?\n\nModels are improving rapidly at carrying out experiments, but if the design isn't good, lots of compute is wasted. \n\nFrontierExperiment evaluates experiment design and raw-data interpretation using 100 full-cycle private experimental",
+   "likes": 64,
+   "reposts": 10,
+   "replies": 37,
+   "views": 8831,
+   "context": "",
+   "quoted": "AI can excel at math, write scientific workflows, and probably analyze experiment results. But what about experiment design, the origin of all scientific discovery? We’re introducing FrontierExperiment, a benchmark that contains 100 full-cycle private experimental records from",
+   "card": "",
+   "links": []
+  }
+ ]
+}

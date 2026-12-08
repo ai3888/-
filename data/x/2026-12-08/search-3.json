@@ -1,0 +1,82 @@
+{
+ "page": "https://x.com/search?q=url%3Agithub.com%20(LLM%20OR%20agent%20OR%20model%20OR%20inference%20OR%20training)%20min_faves%3A200%20-filter%3Areplies%20since%3A2026-12-07&src=typed_query",
+ "collected_at": "2026-12-08T13:50:12.180Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 4,
+ "posts": [
+  {
+   "id": "2129886104325173659",
+   "url": "https://x.com/0xdierich/status/2129886104325173659",
+   "author": "0xdierich",
+   "name": "Imadierich",
+   "time": "2026-12-07T10:29:53.000Z",
+   "text": "您的 AI 代理现在可以免费读取并搜索 X。\n\n无需 X API 或 GrokBot 订阅。\n\n \nhttps://\ngithub.com/Panniantong/Ag\nent-Reach\n… \n\n117 千 GitHub 星标，是有原因的。\n\n把它发给你的经纪人，就搞定。",
+   "likes": 1585,
+   "reposts": 74,
+   "replies": 51,
+   "views": 162152,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// github.com/Panniantong/Ag ent-Reach …"
+   ]
+  },
+  {
+   "id": "2129880619702256030",
+   "url": "https://x.com/piotr_minkowski/status/2129880619702256030",
+   "author": "piotr_minkowski",
+   "name": "Piotr Mińkowski",
+   "time": "2026-12-07T10:08:05.000Z",
+   "text": "我的 AI 软件工厂更新  \n\n  每个代理均在 OpenShell 沙盒中运行，并采用声明式策略\n  OpenShell + k8s 代理沙箱：每个代理运行对应一个隔离的沙箱 Pod\n  失败运行自动重试\n\n展示： \nhttps://\ngithub.com/piomin/ai-soft\nware-factory-showcase\n… \n工厂： \nhttps://\ngithub.com/piomin/ai-soft\nware-factory\n…",
+   "likes": 360,
+   "reposts": 42,
+   "replies": 7,
+   "views": 21667,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// github.com/piomin/ai-soft ware-factory-showcase …",
+    "https:// github.com/piomin/ai-soft ware-factory …"
+   ]
+  },
+  {
+   "id": "2129918561351323950",
+   "url": "https://x.com/chengqing198/status/2129918561351323950",
+   "author": "chengqing198",
+   "name": "酸奶大福",
+   "time": "2026-12-07T12:38:51.000Z",
+   "text": "https://\ngithub.com/chengqing198-l\nang/paper-ai-detector\n… \n一款专为学术期刊论文设计的 AIGC 检测工具，可在本地运行\n\n源自 LLM 之前时期超过 14000 篇多学科论文的提炼\n\n使用 12 个通道和一种词盲 TCN-Transformer 来检测一维中的差异",
+   "likes": 300,
+   "reposts": 49,
+   "replies": 5,
+   "views": 106347,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// github.com/chengqing198-l ang/paper-ai-detector …"
+   ]
+  },
+  {
+   "id": "2130044902985629992",
+   "url": "https://x.com/seeconvm/status/2130044902985629992",
+   "author": "seeconvm",
+   "name": "seeco",
+   "time": "2026-12-07T21:00:53.000Z",
+   "text": "",
+   "likes": 260,
+   "reposts": 41,
+   "replies": 4,
+   "views": 19221,
+   "context": "",
+   "quoted": "Gemini 4 Neon got 3x smarter and nobody changed the model alone it scores 12.8%. as a team it hits 39% Carbon just doubled in price. Neon didn't full playbook in 13 steps:",
+   "card": "",
+   "links": [
+    "https://github.com/google-gemini/gemini-cli…"
+   ]
+  }
+ ]
+}

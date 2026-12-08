@@ -1,0 +1,81 @@
+{
+ "page": "https://x.com/allen_ai",
+ "collected_at": "2026-12-08T13:45:00.681Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2129988802512830736",
+   "url": "https://x.com/allen_ai/status/2129988802512830736",
+   "author": "allen_ai",
+   "name": "Ai2",
+   "time": "2026-12-07T17:17:58.000Z",
+   "text": "天气可以从一个坡地或街区变化到另一个，这对应急队伍以及任何围绕其进行规划的人来说都很重要。如今的预报无法呈现那种程度的细节。\n\n我们的新开放模型 Vernier 会添加精确到 100 米的那些细节。  \n\n \nhttps://\nallenai.org/blog/weather-d\nownscaling\n…",
+   "likes": 87,
+   "reposts": 22,
+   "replies": 8,
+   "views": 6822,
+   "context": "已固定",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// allenai.org/blog/weather-d ownscaling …"
+   ]
+  },
+  {
+   "id": "2130006880877498762",
+   "url": "https://x.com/allen_ai/status/2130006880877498762",
+   "author": "allen_ai",
+   "name": "Ai2",
+   "time": "2026-12-07T18:29:48.000Z",
+   "text": "",
+   "likes": 17,
+   "reposts": 3,
+   "replies": 2,
+   "views": 3702,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https://job-boards.greenhouse.io/thealleninstitute/jobs/8372422…",
+    "https://job-boards.greenhouse.io/thealleninstitute/jobs/8384601…"
+   ]
+  },
+  {
+   "id": "2130006883150762113",
+   "url": "https://x.com/allen_ai/status/2130006883150762113",
+   "author": "allen_ai",
+   "name": "Ai2",
+   "time": "2026-12-07T18:29:49.000Z",
+   "text": "",
+   "likes": 1,
+   "reposts": 0,
+   "replies": 0,
+   "views": 806,
+   "context": "",
+   "quoted": "",
+   "card": "job-boards.greenhouse.io Young Investigator, Open Language Models for Biology Seattle, WA",
+   "links": [
+    "https://job-boards.greenhouse.io/thealleninstitute/jobs/8090222…",
+    "https://allenai.org/careers"
+   ]
+  },
+  {
+   "id": "2129974377873879104",
+   "url": "https://x.com/allen_ai/status/2129974377873879104",
+   "author": "allen_ai",
+   "name": "Ai2",
+   "time": "2026-12-07T16:20:39.000Z",
+   "text": "Molmo 3 is now on \n@paperswithcode\n.  \n\nAmong the models listed, Molmo 3 variants rank #1 on 8 benchmarks, including 3DSRBench, VSI-Bench, & RefCOCO (fine-tuned). Molmo 3 8B ranks #2 on ERQA, Omni3D, & OpenEQA and #3 on SAT.",
+   "likes": 67,
+   "reposts": 7,
+   "replies": 7,
+   "views": 3976,
+   "context": "",
+   "quoted": "",
+   "card": "Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model |...",
+   "links": []
+  }
+ ]
+}
