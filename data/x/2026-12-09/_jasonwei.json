@@ -1,0 +1,25 @@
+{
+ "page": "https://x.com/_jasonwei",
+ "collected_at": "2026-12-09T15:07:39.934Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 5,
+ "posts": [
+  {
+   "id": "2130444025102827615",
+   "url": "https://x.com/_jasonwei/status/2130444025102827615",
+   "author": "_jasonwei",
+   "name": "Jason Wei",
+   "time": "2026-12-08T23:26:51.000Z",
+   "text": "CoworkerBench：衡量代理在模拟组织中运作一天的能力\n\n尽管我们正身处这样一个境地：原始智能已被商品化，但我认为大家都会认同，对于模型来说，真正能够持续运行的空间其实还是很大的。",
+   "likes": 177,
+   "reposts": 21,
+   "replies": 27,
+   "views": 13396,
+   "context": "",
+   "quoted": "任何有过工作经历的人都知道，任务只是其中一部分。围绕它，存在着我们无意识中处理的方方面面：谁来做决定、我们能承诺什么、曾以秘密方式告知我们的内容。许多情报活动都发生在互动之中，而借助 τ-bench，我们开始衡量",
+   "card": "",
+   "links": []
+  }
+ ]
+}

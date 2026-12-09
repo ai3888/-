@@ -1,0 +1,25 @@
+{
+ "page": "https://x.com/OpenAI",
+ "collected_at": "2026-12-09T15:06:14.350Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2130429982266843333",
+   "url": "https://x.com/OpenAI/status/2130429982266843333",
+   "author": "OpenAI",
+   "name": "OpenAI",
+   "time": "2026-12-08T22:31:03.000Z",
+   "text": "微软刚刚修复了 Windows 上.NET Framework 中的一个严重漏洞，该漏洞由 \n@SLCyberSec\n 利用 Codex 和我们的 Daybreak 模型发现，OpenAI 负责协调应对措施。\n\n搜索灯向我们带来了这一发现，以帮助确定它传播到了多远。其中一项最困难的",
+   "likes": 2711,
+   "reposts": 442,
+   "replies": 401,
+   "views": 427511,
+   "context": "",
+   "quoted": "",
+   "card": "Scaling a coordinated response to critical vulnerabilities",
+   "links": []
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "page": "https://x.com/danielhanchen",
+ "collected_at": "2026-12-09T15:09:57.159Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 5,
+ "posts": [
+  {
+   "id": "2130421485529653452",
+   "url": "https://x.com/danielhanchen/status/2130421485529653452",
+   "author": "danielhanchen",
+   "name": "Daniel Han",
+   "time": "2026-12-08T21:57:18.000Z",
+   "text": "Just got word from Hugging Face that Qwen4 Unsloth GGUFs is the fastest downloaded model in history, with 18M+ downloads in 4 days!\n\nThat’s 9x more than OpenAI’s gpt-oss, the previous record holder!",
+   "likes": 212,
+   "reposts": 21,
+   "replies": 14,
+   "views": 14494,
+   "context": "",
+   "quoted": "Qwen4 Unsloth GGUFs have been downloaded 18M+ times in just four days! It's also #2 trending on Hugging Face. Run Qwen4 35B-A3B on 18GB RAM setups. GGUF: https:// huggingface.co/unsloth/Qwen4- 35B-A3B-GGUF … Run fast via Unsloth Desktop: https:// github.com/unslothai/unsl oth …",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2130309063326179838",
+   "url": "https://x.com/danielhanchen/status/2130309063326179838",
+   "author": "danielhanchen",
+   "name": "Daniel Han",
+   "time": "2026-12-08T14:30:34.000Z",
+   "text": "Local AI is growing rapidly with Qwen4. In just 4 days, Unsloth Qwen4 GGUFs were downloaded 200-500GB every second - our fastest downloaded quants ever!\n\nAnd it's not stopping! Engrams, sparse atn & MoEs are what make local shine & it's the \"cheatcode\" for scaling laws - keeping",
+   "likes": 173,
+   "reposts": 14,
+   "replies": 34,
+   "views": 6622,
+   "context": "",
+   "quoted": "Qwen4 Unsloth GGUFs have been downloaded 18M+ times in just four days! It's also #2 trending on Hugging Face. Run Qwen4 35B-A3B on 18GB RAM setups. GGUF: https:// huggingface.co/unsloth/Qwen4- 35B-A3B-GGUF … Run fast via Unsloth Desktop: https:// github.com/unslothai/unsl oth …",
+   "card": "",
+   "links": []
+  }
+ ]
+}

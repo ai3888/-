@@ -1,0 +1,41 @@
+{
+ "page": "https://x.com/rasbt",
+ "collected_at": "2026-12-09T15:08:38.551Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 5,
+ "posts": [
+  {
+   "id": "2130668790702825665",
+   "url": "https://x.com/rasbt/status/2130668790702825665",
+   "author": "rasbt",
+   "name": "Sebastian Raschka",
+   "time": "2026-12-09T14:20:00.000Z",
+   "text": "OpenAI 最近提出将预训练损失作为 LLM 进展的代理指标。因此，我将它与人工分析进展指数进行了对比，以一窥训练后贡献情况。\n\n（轴已重新缩放，以使 GPT-3.5 到 GPT-4 的斜率保持一致。）\n\n从 GPT-4o 到 GPT-5.2，基础",
+   "likes": 114,
+   "reposts": 17,
+   "replies": 24,
+   "views": 8480,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2130349240996237796",
+   "url": "https://x.com/rasbt/status/2130349240996237796",
+   "author": "rasbt",
+   "name": "Sebastian Raschka",
+   "time": "2026-12-08T17:10:13.000Z",
+   "text": "How LLMs build on each other XXL update. \nAdded a bunch of things including some of the newest models (Amazon Ergo, Qwen 4)",
+   "likes": 623,
+   "reposts": 95,
+   "replies": 43,
+   "views": 27467,
+   "context": "",
+   "quoted": "I seriously think US open-weight models wouldn't be this good without Chinese open-weight models and vice versa. And proprietary models wouldn't be this good (and cheap) without open-weight models. Competition is a good thing.",
+   "card": "",
+   "links": []
+  }
+ ]
+}

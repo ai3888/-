@@ -1,0 +1,41 @@
+{
+ "page": "https://x.com/AnthropicAI",
+ "collected_at": "2026-12-09T15:06:21.927Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2130380794904317956",
+   "url": "https://x.com/AnthropicAI/status/2130380794904317956",
+   "author": "AnthropicAI",
+   "name": "Anthropic",
+   "time": "2026-12-08T19:15:36.000Z",
+   "text": "天文学家已经发现了数千颗围绕其他恒星运行的行星，但在我们太阳系中，除了海王星之外，只有几十个大型天体。利用 Claude，研究星系的博士生诺兰·科布利什克发现了一个隐藏在公共望远镜数据中的新矮行星候选体。",
+   "likes": 24119,
+   "reposts": 3386,
+   "replies": 810,
+   "views": 4787386,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2130380798281068685",
+   "url": "https://x.com/AnthropicAI/status/2130380798281068685",
+   "author": "AnthropicAI",
+   "name": "Anthropic",
+   "time": "2026-12-08T19:15:37.000Z",
+   "text": "@astro_nolan\n 要求 Claude Fable 5.2 寻找我们太阳系中可能存在的第九颗行星。为此，Claude 编写了自己的软件，将许多天文图像合并在一起，以便让一个暗淡的天体显现出来。",
+   "likes": 2231,
+   "reposts": 79,
+   "replies": 47,
+   "views": 358268,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

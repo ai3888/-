@@ -1,0 +1,134 @@
+{
+ "page": "https://x.com/search?q=url%3Agithub.com%20(LLM%20OR%20agent%20OR%20model%20OR%20inference%20OR%20training)%20min_faves%3A200%20-filter%3Areplies%20since%3A2026-12-08&src=typed_query",
+ "collected_at": "2026-12-09T15:11:47.214Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 8,
+ "posts": [
+  {
+   "id": "2130417041333006786",
+   "url": "https://x.com/mojeskoqq/status/2130417041333006786",
+   "author": "mojeskoqq",
+   "name": "mojesko",
+   "time": "2026-12-08T21:39:38.000Z",
+   "text": "我睡不着。Anthropic 团队悄悄把他们内部的 Claude Code 工作发布到了 GitHub 上。全部免费。与此同时，大多数人仍在用空聊天框打开 Fable 5.2。\n\n今晚值得关注的五个仓库：\n\n→ \nhttps://\ngithub.com/anthropics/ski\nlls\n… \nClaude 在 Pro 中用于制作 Word 的确切技能",
+   "likes": 517,
+   "reposts": 53,
+   "replies": 21,
+   "views": 92700,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// github.com/anthropics/ski lls …"
+   ]
+  },
+  {
+   "id": "2130316242712236307",
+   "url": "https://x.com/mayaislam_ai/status/2130316242712236307",
+   "author": "mayaislam_ai",
+   "name": "Maya",
+   "time": "2026-12-08T14:59:06.000Z",
+   "text": "",
+   "likes": 218,
+   "reposts": 49,
+   "replies": 12,
+   "views": 17461,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https://github.com/anthropics/cla",
+    "https://github.com/anthropics/ski"
+   ]
+  },
+  {
+   "id": "2130282999010714055",
+   "url": "https://x.com/AnnatarXBT/status/2130282999010714055",
+   "author": "AnnatarXBT",
+   "name": "Annatar.md",
+   "time": "2026-12-08T12:47:00.000Z",
+   "text": "harness engineering now comes with a free syllabus: 8 GitHub repos, 206,156 stars, in an order that actually makes sense\n\nweek 1 -> the principles\n12-factor-agents (26,882 stars): what LLM software needs before it's ready to ship\n↳ \nhttps://\ngithub.com/humanlayer/12-\nfactor-agents\n…\n\nweek 2 -> build a tiny",
+   "likes": 217,
+   "reposts": 41,
+   "replies": 5,
+   "views": 8750,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// github.com/humanlayer/12- factor-agents …"
+   ]
+  },
+  {
+   "id": "2130380695545733209",
+   "url": "https://x.com/zhojyu/status/2130380695545733209",
+   "author": "zhojyu",
+   "name": "Jingyu Zhou",
+   "time": "2026-12-08T19:15:13.000Z",
+   "text": "Releasing NeDO's training code today!\nWe've nearly doubled training speed, down to 48 minutes on an RTX 4090.\nYou can retrain, fine-tune, and customize NeDO for your own data and workflows, and explore new use cases far beyond the paper.\nrepo:",
+   "likes": 283,
+   "reposts": 38,
+   "replies": 2,
+   "views": 14001,
+   "context": "",
+   "quoted": "",
+   "card": "GitHub - zhojyu/nedo",
+   "links": []
+  },
+  {
+   "id": "2130346920128479425",
+   "url": "https://x.com/FeiziSoheil/status/2130346920128479425",
+   "author": "FeiziSoheil",
+   "name": "Soheil Feizi",
+   "time": "2026-12-08T17:01:00.000Z",
+   "text": "Introducing verdict, an open-source skill that tells you which coding agent is best on your code: \n\n\nhttps://\ngithub.com/relai-ai/agent\n-eval-loop\n…\n\nClaude Code, Codex or Antigravity? Opus, GPT or Gemini? We ran them on 50 real tasks from 20 open-source repos, and a different agent won on different",
+   "likes": 370,
+   "reposts": 46,
+   "replies": 70,
+   "views": 33143,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// github.com/relai-ai/agent -eval-loop …"
+   ]
+  },
+  {
+   "id": "2130422140193419433",
+   "url": "https://x.com/Saboo_Shubham_/status/2130422140193419433",
+   "author": "Saboo_Shubham_",
+   "name": "Shubham Saboo",
+   "time": "2026-12-08T21:59:54.000Z",
+   "text": "This is f*** INSANE. Software is now Solved.\n\nReverse Engineer Anything  + Gemini 4 Neon in Antigravity re-created this OpenAI capture plugin for me in a few hours that you can now use with any coding agent. \n\nAnd I made it 100% open-source: \nhttps://\ngithub.com/Shubhamsaboo/a\nwesome-llm-apps/tree/main/plugins/open-capture\n…",
+   "likes": 1657,
+   "reposts": 142,
+   "replies": 74,
+   "views": 107200,
+   "context": "",
+   "quoted": "Your next PR can come with its own video walkthrough. Sometimes it’s easier to just see what changed. With the new Capture plugin, Codex can record your app or project in action, edit the footage, and create demos ready to share with reviewers, teammates, or the world.",
+   "card": "",
+   "links": [
+    "https:// github.com/Shubhamsaboo/a wesome-llm-apps/tree/main/plugins/open-capture …"
+   ]
+  },
+  {
+   "id": "2130233957820096689",
+   "url": "https://x.com/oliviscusAI/status/2130233957820096689",
+   "author": "oliviscusAI",
+   "name": "Oliver",
+   "time": "2026-12-08T09:32:08.000Z",
+   "text": "CAD is officially F*CKED\n\nHere are 9 GitHub projects for CAD your agent can actually drive:\n\nCAD YOU CAN SCRIPT \n\n01 / SolidCraft → open-source parametric CAD in pure Rust with a headless CLI and an MCP server\n\nhttps://\ngithub.com/tangency-labs/\nsolidcraft\n…\n\n02 / SolidCore → the Rust B-rep kernel",
+   "likes": 569,
+   "reposts": 79,
+   "replies": 17,
+   "views": 35208,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// github.com/tangency-labs/ solidcraft …"
+   ]
+  }
+ ]
+}

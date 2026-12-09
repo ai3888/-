@@ -1,0 +1,59 @@
+{
+ "page": "https://x.com/simonw",
+ "collected_at": "2026-12-09T15:09:50.371Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2130668383368818898",
+   "url": "https://x.com/simonw/status/2130668383368818898",
+   "author": "simonw",
+   "name": "Simon Willison",
+   "time": "2026-12-09T14:18:23.000Z",
+   "text": "距离提交 PyCon US 2027 演讲提案还有十天——该会议将于 5 月 12 日至 16 日在加利福尼亚州长滩举行，提案征集截止日期为 12 月 19 日。 \nhttps://\npycon.blogspot.com/2026/11/pycon-\nus-2027-call-for-proposals-now.html\n…",
+   "likes": 18,
+   "reposts": 3,
+   "replies": 8,
+   "views": 4304,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// pycon.blogspot.com/2026/11/pycon- us-2027-call-for-proposals-now.html …"
+   ]
+  },
+  {
+   "id": "2130486239854047346",
+   "url": "https://x.com/simonw/status/2130486239854047346",
+   "author": "simonw",
+   "name": "Simon Willison",
+   "time": "2026-12-09T02:14:36.000Z",
+   "text": "Today's advent calendar video is an introduction to the Datasette 1.0 alpha json API, including creating restricted access API tokens for inserting and updating data",
+   "likes": 57,
+   "reposts": 5,
+   "replies": 72,
+   "views": 16860,
+   "context": "",
+   "quoted": "",
+   "card": "The Datasette JSON API (Datasette Advent Day 8)",
+   "links": []
+  },
+  {
+   "id": "2130396474257309968",
+   "url": "https://x.com/simonw/status/2130396474257309968",
+   "author": "simonw",
+   "name": "Simon Willison",
+   "time": "2026-12-08T20:17:54.000Z",
+   "text": "Here's \n@cohere\n Transcribe 2 Nano quantized down to ~265MB running live transcription directly in the browser, and it even worked in Mobile Safari on my iPhone!",
+   "likes": 641,
+   "reposts": 55,
+   "replies": 132,
+   "views": 34729,
+   "context": "",
+   "quoted": "I wanted to see if I could get this live transcription working fully in the browser (on WebGPU) with a few more features (speaker diarization, some interesting waveform views!) Try it at: https:// huggingface.co/spaces/rjwitta ms/earshot … Amazing job on the model @cohere, and nice use case @simonw . Full",
+   "card": "",
+   "links": []
+  }
+ ]
+}

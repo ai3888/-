@@ -1,0 +1,93 @@
+{
+ "page": "https://x.com/allen_ai",
+ "collected_at": "2026-12-09T15:06:53.526Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 9,
+ "posts": [
+  {
+   "id": "2130406184779940297",
+   "url": "https://x.com/allen_ai/status/2130406184779940297",
+   "author": "allen_ai",
+   "name": "Ai2",
+   "time": "2026-12-08T20:56:30.000Z",
+   "text": "Heading to #NeurIPS2026? Ai2 researchers will present the methods and findings from training our next Olmo model on TPUs.\n\nFind us at the Google booth (#316) in Atlanta on Dec. 10. More soon.",
+   "likes": 30,
+   "reposts": 4,
+   "replies": 1,
+   "views": 3342,
+   "context": "已固定",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2130396866932003222",
+   "url": "https://x.com/allen_ai/status/2130396866932003222",
+   "author": "allen_ai",
+   "name": "Ai2",
+   "time": "2026-12-08T20:19:28.000Z",
+   "text": "Before a research agent can answer a question, it needs the right evidence.\n\nToday we’re introducing SPECTER3, a family of embedding models for scientific papers & patents, plus SPECTER-Bench for training & evaluating scientific retrieval systems. \n\n\nhttps://\nhuggingface.co/collections/al\nlenai/specter3\n…",
+   "likes": 154,
+   "reposts": 38,
+   "replies": 9,
+   "views": 11179,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/collections/al lenai/specter3 …"
+   ]
+  },
+  {
+   "id": "2130396868320346147",
+   "url": "https://x.com/allen_ai/status/2130396868320346147",
+   "author": "allen_ai",
+   "name": "Ai2",
+   "time": "2026-12-08T20:19:28.000Z",
+   "text": "Embedding models turn text into vectors so search systems can compare content by relevance. Stronger embeddings mean better evidence.\n\nWe launched SPECTER in 2020 & SPECTER2 in 2023. SPECTER2 has 12M+ downloads & is used for reviewer matching on platforms like OpenReview.",
+   "likes": 2,
+   "reposts": 1,
+   "replies": 1,
+   "views": 524,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2130326264087007435",
+   "url": "https://x.com/allen_ai/status/2130326264087007435",
+   "author": "allen_ai",
+   "name": "Ai2",
+   "time": "2026-12-08T15:38:55.000Z",
+   "text": "A week after we released Olmicro, our five small, fully open language models, people are already using them for research—on single GPUs & even in a web browser. \n\n100K+ downloads on Hugging Face so far. Here are a few highlights from the community \n\n\nhttps://\nhuggingface.co/collections/al\nlenai/olmicro\n…",
+   "likes": 116,
+   "reposts": 19,
+   "replies": 9,
+   "views": 6375,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/collections/al lenai/olmicro …"
+   ]
+  },
+  {
+   "id": "2130326265580093483",
+   "url": "https://x.com/allen_ai/status/2130326265580093483",
+   "author": "allen_ai",
+   "name": "Ai2",
+   "time": "2026-12-08T15:38:55.000Z",
+   "text": "Harsha (harsha-gouru on GitHub) built a C++/Vulkan engine to run Olmicro on an AMD GPU—no PyTorch or ROCm. \n\nWith 275M drafting for 2.7B, he hit 188 tok/s on code, identical output, ~2x the 2.7B alone (91 tok/s). \n\nHow would other Olmicro sizes pair up?",
+   "likes": 1,
+   "reposts": 0,
+   "replies": 1,
+   "views": 512,
+   "context": "",
+   "quoted": "",
+   "card": "GitHub - harsha-gouru/olmicro-vk: Zero-ROCm C++/Vulkan engine, lossless speculative decoding, and...",
+   "links": []
+  }
+ ]
+}
