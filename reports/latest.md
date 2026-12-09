@@ -1,130 +1,130 @@
-# GitHub 项目雷达 · 2026-12-08
+# GitHub 项目雷达 · 2026-12-09
 
-> 搜到 603 个候选 → 过滤后 351 个 → 详细检查 40 个 → 入选 15 个
+> 搜到 601 个候选 → 过滤后 349 个 → 详细检查 40 个 → 入选 15 个
 
 ## 🚀 潜力股（新项目、涨得快）
 
-### [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) · 100 分
+### [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) · 100 分
 
-⭐ 10,304（+92/天） · 🍴 1,027 · 👥 75 位贡献者 · 📝 30 天 2103 次提交 · JavaScript · MIT · 创建 40 天
+⭐ 13,636（+206/天） · 🍴 1,306 · 👥 289 位贡献者 · 📝 30 天 4418 次提交 · TypeScript · Apache-2.0 · 创建 48 天
 
-> The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.
+> The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.
 
-<sub>来源：近 90 天新项目</sub>
+<sub>来源：近 90 天新项目、开发者工具</sub>
 
-### [KKKKhazix/AIHOT](https://github.com/KKKKhazix/AIHOT) · 95 分
+### [Fei-Craft/DS-Bot](https://github.com/Fei-Craft/DS-Bot) · 100 分
 
-⭐ 11,935（+64/天） · 🍴 2,756 · 👥 32 位贡献者 · 📝 30 天 256 次提交 · TypeScript · MIT · 创建 70 天
+⭐ 10,130（+90/天） · 🍴 1,022 · 👥 52 位贡献者 · 📝 30 天 5920 次提交 · JavaScript · Apache-2.0 · 创建 62 天
 
-> 一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。
-
-<sub>来源：近 90 天新项目、自部署</sub>
-
-### [amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness) · 95 分
-
-⭐ 16,099（+234/天） · 🍴 1,960 · 👥 58 位贡献者 · 📝 30 天 260 次提交 · TypeScript · AGPL-3.0 · 创建 52 天
-
-> Agent harness for learning difficult things.
+> A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.
 
 <sub>来源：近 90 天新项目</sub>
 
-### [KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) · 95 分
+### [microsoft/FreeHand](https://github.com/microsoft/FreeHand) · 97 分
 
-⭐ 7,247（+63/天） · 🍴 1,327 · 👥 50 位贡献者 · 📝 30 天 193 次提交 · TypeScript · MIT · 创建 34 天
+⭐ 8,641（+411.5/天，平均） · 🍴 595 · 👥 17 位贡献者 · 📝 30 天 159 次提交 · Python · MIT · 创建 21 天
 
-> 让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。
+> An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.
 
 <sub>来源：近 90 天新项目</sub>
 
-### [DozenTwelve/Papermorph](https://github.com/DozenTwelve/Papermorph) · 94 分
+### [storytold/wordcraft](https://github.com/storytold/wordcraft) · 93 分
 
-⭐ 2,835（+38/天） · 🍴 371 · 👥 8 位贡献者 · 📝 30 天 178 次提交 · JavaScript · MIT · 创建 66 天
+⭐ 19,126（+43/天） · 🍴 5,313 · 👥 300 位贡献者 · 📝 30 天 2397 次提交 · Rust · Apache-2.0 · 创建 62 天
 
-> An AI skill that turns books into animated, narrated, interactive web experiences
+> WordCraft: an open-source, clean-room word processor in pure Rust
+
+<sub>来源：近 90 天新项目</sub>
+
+### [Aaryan1524/Visualize](https://github.com/Aaryan1524/Visualize) · 92 分
+
+⭐ 1,454（+89/天） · 🍴 154 · 👥 2 位贡献者 · 📝 30 天 254 次提交 · HTML · MIT · 创建 28 天
+
+> An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.
 
 <sub>来源：Claude Skill</sub>
 
 ## 👀 值得关注
 
-### [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) · 100 分
+### [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) · 97 分
 
-⭐ 109,762（+53/天） · 🍴 15,109 · 👥 705 位贡献者 · 📝 30 天 55 次提交 · TypeScript · Apache-2.0 · 创建 599 天
+⭐ 95,938（+91/天） · 🍴 8,161 · 👥 80 位贡献者 · 📝 30 天 39 次提交 · TypeScript · MIT · 创建 269 天
 
-> An open-source AI agent that brings the power of Gemini directly into your terminal.
+> Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.
 
-<sub>来源：AI Agent</sub>
+<sub>来源：Claude Skill</sub>
 
-### [krillinai/OpenCreator](https://github.com/krillinai/OpenCreator) · 100 分
+### [upstash/context7](https://github.com/upstash/context7) · 96 分
 
-⭐ 14,968（+49/天） · 🍴 1,719 · 👥 38 位贡献者 · 📝 30 天 57 次提交 · TypeScript · Apache-2.0 · 创建 721 天
+⭐ 66,143（+67/天） · 🍴 3,330 · 👥 147 位贡献者 · 📝 30 天 161 次提交 · TypeScript · MIT · 创建 622 天
 
-> Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.
+> Context7 Platform -- Up-to-date docs for AI agents
 
-<sub>来源：Agent Skill</sub>
+<sub>来源：LLM、MCP</sub>
 
-### [liketrek/TREK](https://github.com/liketrek/TREK) · 99 分
+### [xerj-org/xerj](https://github.com/xerj-org/xerj) · 96 分
 
-⭐ 16,212（+49/天） · 🍴 1,402 · 👥 107 位贡献者 · 📝 30 天 866 次提交 · TypeScript · AGPL-3.0 · 创建 263 天
+⭐ 26,588（+874/天） · 🍴 1,393 · 👥 274 位贡献者 · 📝 30 天 553 次提交 · Rust · Apache-2.0 · 创建 162 天
 
-> The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server, with planet-wide place search and routing built in.
+> AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.
+
+<sub>来源：AI Agent、MCP</sub>
+
+### [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) · 95 分
+
+⭐ 40,037（+79/天） · 🍴 4,296 · 👥 63 位贡献者 · 📝 30 天 83 次提交 · Python · MIT · 创建 222 天
+
+> Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.
+
+<sub>来源：LLM、AI Agent、Agent Skill</sub>
+
+### [agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw) · 95 分
+
+⭐ 38,611（+35/天） · 🍴 3,354 · 👥 283 位贡献者 · 📝 30 天 173 次提交 · Python · Apache-2.0 · 创建 288 天
+
+> Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities.
+
+<sub>来源：AI Agent、自部署、MCP</sub>
+
+### [usememos/memos](https://github.com/usememos/memos) · 95 分
+
+⭐ 64,979（+36/天） · 🍴 5,054 · 👥 446 位贡献者 · 📝 30 天 114 次提交 · TypeScript · MIT · 创建 1826 天
+
+> Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.
 
 <sub>来源：自部署</sub>
 
-### [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) · 96 分
+### [openai/openai-agents-python](https://github.com/openai/openai-agents-python) · 94 分
 
-⭐ 188,353（+35/天） · 🍴 45,814 · 👥 885 位贡献者 · 📝 30 天 553 次提交 · Python · NOASSERTION · 创建 1362 天
+⭐ 31,120（+28/天） · 🍴 5,196 · 👥 409 位贡献者 · 📝 30 天 212 次提交 · Python · MIT · 创建 638 天
 
-> AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.
-
-<sub>来源：LLM、AI Agent、自部署、MCP</sub>
-
-### [docmost/docmost](https://github.com/docmost/docmost) · 96 分
-
-⭐ 22,601（+39/天） · 🍴 1,734 · 👥 55 位贡献者 · 📝 30 天 164 次提交 · TypeScript · AGPL-3.0 · 创建 1222 天
-
-> Docmost is an open-source collaborative wiki and documentation software. It is an open-source alternative to Confluence and Notion.
-
-<sub>来源：AI Agent</sub>
-
-### [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) · 95 分
-
-⭐ 148,313（+248/天） · 🍴 23,965 · 👥 193 位贡献者 · 📝 30 天 72 次提交 · Python · MIT · 创建 1002 天
-
-> 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.
+> A lightweight, powerful framework for multi-agent workflows
 
 <sub>来源：LLM</sub>
 
-### [files-community/Files](https://github.com/files-community/Files) · 95 分
+### [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) · 94 分
 
-⭐ 47,039（+40/天） · 🍴 3,080 · 👥 334 位贡献者 · 📝 30 天 81 次提交 · C# · MIT · 创建 2894 天
+⭐ 82,526（+437/天） · 🍴 7,501 · 👥 207 位贡献者 · 📝 30 天 285 次提交 · Python · MIT · 创建 319 天
 
-> A modern file manager that helps users organize their files and folders.
+> The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
 
-<sub>来源：开发者工具</sub>
+<sub>来源：Agent Skill</sub>
 
-### [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app) · 94 分
+### [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) · 94 分
 
-⭐ 23,943（+129/天） · 🍴 4,400 · 👥 7 位贡献者 · 📝 30 天 27 次提交 · TypeScript · MIT · 创建 312 天
+⭐ 19,935（+173/天） · 🍴 527 · 👥 58 位贡献者 · 📝 30 天 157 次提交 · TypeScript · MIT · 创建 705 天
 
-> 短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboarding, image and video generation. Self-hosted and extensible, with a canvas-based approach similar to LibTV and TapNow.
+> The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automation tools available on the Apify Store.
 
-<sub>来源：AI Agent</sub>
+<sub>来源：MCP</sub>
 
-### [monid-ai/monid](https://github.com/monid-ai/monid) · 94 分
+### [Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily) · 92 分
 
-⭐ 6,285（+445/天） · 🍴 821 · 👥 14 位贡献者 · 📝 30 天 13 次提交 · TypeScript · MIT · 创建 104 天
+⭐ 33,380（+33/天） · 🍴 3,737 · 👥 21 位贡献者 · 📝 30 天 16 次提交 · Rust · MIT · 创建 712 天
 
-> Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8
+> Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and speaker diarization, no meeting bot. Open-source alternative to Granola, Otter and Fireflies. https://meetily.ai
 
-<sub>来源：开发者工具</sub>
-
-### [zenbu-labs/terminal-browser](https://github.com/zenbu-labs/terminal-browser) · 93 分
-
-⭐ 5,297（+60/天） · 🍴 273 · 👥 9 位贡献者 · 📝 30 天 89 次提交 · Rust · MIT · 创建 154 天
-
-> A real browser inside your terminal
-
-<sub>来源：Claude Skill</sub>
+<sub>来源：LLM、自部署</sub>
 
 ---
 
