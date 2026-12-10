@@ -1,0 +1,200 @@
+{
+ "page": "https://x.com/search?q=url%3Ahuggingface.co%20min_faves%3A100%20-filter%3Areplies%20since%3A2026-12-09&src=typed_query",
+ "collected_at": "2026-12-10T13:56:50.084Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 11,
+ "posts": [
+  {
+   "id": "2130712511523729553",
+   "url": "https://x.com/julien_c/status/2130712511523729553",
+   "author": "julien_c",
+   "name": "Julien Chaumond",
+   "time": "2026-12-09T17:13:44.000Z",
+   "text": "A new era for local image generation:\nIdeogram 4.6 is available on Hugging Face",
+   "likes": 1078,
+   "reposts": 94,
+   "replies": 17,
+   "views": 60384,
+   "context": "",
+   "quoted": "",
+   "card": "ideogram-ai/Ideogram-4.6-dev · Hugging Face",
+   "links": []
+  },
+  {
+   "id": "2130917714227290186",
+   "url": "https://x.com/nanbeige/status/2130917714227290186",
+   "author": "nanbeige",
+   "name": "Nanbeige",
+   "time": "2026-12-10T06:49:08.000Z",
+   "text": "We’ve released the technical report for Nanbeige4.3-3B:\n\nhttps://\nhuggingface.co/Nanbeige/Nanbe\nige4.3-3B/blob/main/report.pdf\n…\nNanbeige4.4 is coming soon, addressing KV-cache issue and bringing vision capabilities.",
+   "likes": 525,
+   "reposts": 52,
+   "replies": 21,
+   "views": 30801,
+   "context": "",
+   "quoted": "We're releasing Nanbeige4.3-3B! Built on Nanbeige4.2-3B's Looped Transformer with On-Policy Distillation from Nanbeige4.3-33B + RL, it ranks #1 among open-weight models under 20B on the Artificial Analysis Intelligence Index (15). Across diverse benchmarks spanning coding, x.com/ArtificialAnly…",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/Nanbeige/Nanbe ige4.3-3B/blob/main/report.pdf …"
+   ]
+  },
+  {
+   "id": "2130718145732280438",
+   "url": "https://x.com/oracomputing/status/2130718145732280438",
+   "author": "oracomputing",
+   "name": "Ora Computing",
+   "time": "2026-12-09T17:36:07.000Z",
+   "text": "We compressed Qwen4-35B-A3B (71.8 GB in BF16) into two quantized GGUF models that keep most of the BF16 quality\n\n3.5bpw, 15.5 GB, for 24 GB GPUs: keeps 99.7% of the accuracy\n2.6bpw, 11.9 GB, for 16 GB GPUs: keeps 97.9% of the accuracy\n\n\nhttps://\nhuggingface.co/oracomputing/Q\nwen4-35B-A3B-Ora-GGUF\n… (1/4)",
+   "likes": 1274,
+   "reposts": 106,
+   "replies": 51,
+   "views": 67480,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/oracomputing/Q wen4-35B-A3B-Ora-GGUF …"
+   ]
+  },
+  {
+   "id": "2130954333504287100",
+   "url": "https://x.com/RyanLeeMiniMax/status/2130954333504287100",
+   "author": "RyanLeeMiniMax",
+   "name": "RyanLee",
+   "time": "2026-12-10T09:14:38.000Z",
+   "text": "The MiniMax-M4 tech blog week, collected. \n\nThe model\n• MiniMax-M4: Scaling Model Intelligence Under Compute Constraints\n  arXiv: \nhttps://\narxiv.org/pdf/2612.11484\n\nHow we train \n• Forge V2: Cluster-Scale Agentic RL Systems and Algorithms\n  \nhttps://\nhuggingface.co/blog/MiniMaxAI\n/forge-v2\n…\n• MGraph: A",
+   "likes": 383,
+   "reposts": 55,
+   "replies": 18,
+   "views": 8146,
+   "context": "",
+   "quoted": "78 pages report to tell you how we \"Scaling Model Intelligence Under Compute Constraints\" https:// github.com/MiniMax-AI/Min iMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf …",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/pdf/2612.11484",
+    "https:// huggingface.co/blog/MiniMaxAI /forge-v2 …"
+   ]
+  },
+  {
+   "id": "2130866167673999801",
+   "url": "https://x.com/support_huihui/status/2130866167673999801",
+   "author": "support_huihui",
+   "name": "huihui.ai",
+   "time": "2026-12-10T03:24:18.000Z",
+   "text": "New Model:\n\nhuihui-ai/Huihui-Qwen4-35B-A3B-abliterated\n\nThis is an uncensored version of Qwen/Qwen4-35B-A3B created with abliteration.\n\nNote\nOnly ablated layers 3–31 (0-indexed).\n\n\nhttps://\nhuggingface.co/huihui-ai/Huih\nui-Qwen4-35B-A3B-abliterated\n…",
+   "likes": 783,
+   "reposts": 80,
+   "replies": 23,
+   "views": 51065,
+   "context": "",
+   "quoted": "We are conducting ablation tests on Qwen/Qwen4-35B-A3B. There are two approaches: one that does not ablate the expert modules, and another that also ablates the expert modules. The required ablation strengths differ between them, and a large amount of testing is still needed.",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/huihui-ai/Huih ui-Qwen4-35B-A3B-abliterated …"
+   ]
+  },
+  {
+   "id": "2130703651857445147",
+   "url": "https://x.com/0xSero/status/2130703651857445147",
+   "author": "0xSero",
+   "name": "0xSero",
+   "time": "2026-12-09T16:38:31.000Z",
+   "text": "This will literally run on anything, no more dooming. \n\nBetter than even Gemma-4-12B \n\ncheck it out \nhttps://\nhuggingface.co/Nanbeige/Nanbe\nige4.3-3B\n…",
+   "likes": 766,
+   "reposts": 29,
+   "replies": 31,
+   "views": 27455,
+   "context": "",
+   "quoted": "Nanbeige4.3-3B scores 15 on the Artificial Analysis Intelligence Index, the highest of any open weights model under 20B total parameters @nanbeige's new dense 4.17B parameter (3B non-embedding) reasoning model scores ahead of MiniCPM5-15B-A2.5B (11) and K2 Horizon 3.7B (8).",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/Nanbeige/Nanbe ige4.3-3B …"
+   ]
+  },
+  {
+   "id": "2130893269630435610",
+   "url": "https://x.com/bencongyyds/status/2130893269630435610",
+   "author": "bencongyyds",
+   "name": "王本聪",
+   "time": "2026-12-10T05:12:00.000Z",
+   "text": "I lost it. The uncensored Qwen4-35B-A3B has racked up 4.28 million downloads in 4 days—a million a day.\n\nBefore, it would refuse to answer or lecture you at the drop of a hat whenever you asked anything. This version has driven the refusal rate all the way down to zero while",
+   "likes": 570,
+   "reposts": 41,
+   "replies": 27,
+   "views": 51979,
+   "context": "",
+   "quoted": "",
+   "card": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF · Hugging Face",
+   "links": []
+  },
+  {
+   "id": "2130620479983829005",
+   "url": "https://x.com/SlipperyGem/status/2130620479983829005",
+   "author": "SlipperyGem",
+   "name": "Brie Wensleydale",
+   "time": "2026-12-09T11:08:02.000Z",
+   "text": "YuE2-RS-FTW-4.6B Lyrics to Music model.\n\nA quote from the creator:\n\"FTW 4.6B is truly the open-source killer of the proprietary SUNO.\"\nViktor, Ruach Studio, Presumably incredibly based individual.\n\nVery cool Viktor, I like them words.",
+   "likes": 386,
+   "reposts": 43,
+   "replies": 7,
+   "views": 18585,
+   "context": "",
+   "quoted": "",
+   "card": "goldhub/YuE2-RS-FTW-4.6B · Hugging Face",
+   "links": []
+  },
+  {
+   "id": "2130614926381334683",
+   "url": "https://x.com/AdinaYakup/status/2130614926381334683",
+   "author": "AdinaYakup",
+   "name": "Adina Yakup",
+   "time": "2026-12-09T10:45:58.000Z",
+   "text": "Another SOTA small model  Nanbeige4.3-3B\n\n\nhttps://\nhuggingface.co/collections/Na\nnbeige/nanbeige43-3b\n…\n\n- 3B\n- 512K context\n- Apache 2.0\n- Top across 41 benchmarks against ≤4B models",
+   "likes": 190,
+   "reposts": 15,
+   "replies": 5,
+   "views": 7485,
+   "context": "",
+   "quoted": "We're releasing Nanbeige4.3-3B! Built on Nanbeige4.2-3B's Looped Transformer with On-Policy Distillation from Nanbeige4.3-33B + RL, it ranks #1 among open-weight models under 20B on the Artificial Analysis Intelligence Index (15). Across diverse benchmarks spanning coding, x.com/ArtificialAnly…",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/collections/Na nbeige/nanbeige43-3b …"
+   ]
+  },
+  {
+   "id": "2130926842030989696",
+   "url": "https://x.com/sa38_aojiru100/status/2130926842030989696",
+   "author": "sa38_aojiru100",
+   "name": "えんぴつ",
+   "time": "2026-12-10T07:25:24.000Z",
+   "text": "【Update】Enpitsu-JA v2 is now available (uncensored, optimized for Japanese on Qwen4-35B-A3B)\n\n・Switched the base model to Unbound, further reducing English leakage and improving accuracy and response quality.\n・4 formats: GGUF(Q4_K_M) / Basalt(NVFP4) / FP8 / BF16\n・0 Chinese",
+   "likes": 267,
+   "reposts": 26,
+   "replies": 5,
+   "views": 13189,
+   "context": "",
+   "quoted": "",
+   "card": "yasono-enpitsu/Qwen4-35B-A3B-Enpitsu-JA-v2 · Hugging Face",
+   "links": []
+  },
+  {
+   "id": "2130627700650025083",
+   "url": "https://x.com/SolhawkGo/status/2130627700650025083",
+   "author": "SolhawkGo",
+   "name": "Solhawk",
+   "time": "2026-12-09T11:36:43.000Z",
+   "text": "Holy shit, an uncensored version of DeepSeek has actually been made that can run on a phone \n\n\nhttps://\nhuggingface.co/mradermacher/D\neepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF\n…\n\nA 4B model, 2.78GB, can run offline.\n\nBookmarking this for later.",
+   "likes": 136,
+   "reposts": 26,
+   "replies": 2,
+   "views": 10596,
+   "context": "",
+   "quoted": "",
+   "card": "mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF · Hugging Face",
+   "links": [
+    "https:// huggingface.co/mradermacher/D eepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF …"
+   ]
+  }
+ ]
+}

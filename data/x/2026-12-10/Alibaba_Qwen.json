@@ -1,0 +1,25 @@
+{
+ "page": "https://x.com/Alibaba_Qwen",
+ "collected_at": "2026-12-10T13:53:19.057Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 4,
+ "posts": [
+  {
+   "id": "2130971078004724007",
+   "url": "https://x.com/Alibaba_Qwen/status/2130971078004724007",
+   "author": "Alibaba_Qwen",
+   "name": "Qwen",
+   "time": "2026-12-10T10:21:11.000Z",
+   "text": "Introducing Qwen-SVG — our first take on unifying vision, language, and audio generation, all in pure code.\n\nMultimodal alignment is hard: pixels and waveforms stay implicit and hard to read. So Qwen-SVG writes them as code — shapes as <path>, text as <text>, motion as",
+   "likes": 4460,
+   "reposts": 699,
+   "replies": 210,
+   "views": 186109,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

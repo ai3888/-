@@ -1,0 +1,45 @@
+{
+ "page": "https://x.com/_akhaliq",
+ "collected_at": "2026-12-10T13:55:05.417Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 5,
+ "posts": [
+  {
+   "id": "2131023470318211377",
+   "url": "https://x.com/_akhaliq/status/2131023470318211377",
+   "author": "_akhaliq",
+   "name": "AK",
+   "time": "2026-12-10T13:49:22.000Z",
+   "text": "",
+   "likes": 6,
+   "reposts": 0,
+   "replies": 2,
+   "views": 1310,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https://huggingface.co/papers/2612.15486…"
+   ]
+  },
+  {
+   "id": "2130912416246685843",
+   "url": "https://x.com/_akhaliq/status/2130912416246685843",
+   "author": "_akhaliq",
+   "name": "AK",
+   "time": "2026-12-10T06:28:05.000Z",
+   "text": "Ideogram 4.6 Dev TurboTime LoRA  2-Step Editing\n\nmodel: \nhttps://\nhuggingface.co/akhaliq/Ideogr\nam-4.6-dev-TurboTime\n…",
+   "likes": 69,
+   "reposts": 9,
+   "replies": 13,
+   "views": 10465,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/akhaliq/Ideogr am-4.6-dev-TurboTime …"
+   ]
+  }
+ ]
+}

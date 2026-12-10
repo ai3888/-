@@ -1,0 +1,57 @@
+{
+ "page": "https://x.com/fchollet",
+ "collected_at": "2026-12-10T13:54:39.369Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 10,
+ "posts": [
+  {
+   "id": "2130780897666609233",
+   "url": "https://x.com/fchollet/status/2130780897666609233",
+   "author": "fchollet",
+   "name": "François Chollet",
+   "time": "2026-12-09T21:45:28.000Z",
+   "text": "ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ…",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 1,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2130701155009450433",
+   "url": "https://x.com/fchollet/status/2130701155009450433",
+   "author": "fchollet",
+   "name": "François Chollet",
+   "time": "2026-12-09T16:28:36.000Z",
+   "text": "Keras 现在拥有可插拔的 MLX 后端。在 MacBook 上支持原生 Apple Silicon 与 Metal 4 加速。试试吧！\n\nKeras 可在 JAX/MLX/torch/TF 之间实现完全可移植性。",
+   "likes": 192,
+   "reposts": 27,
+   "replies": 32,
+   "views": 27914,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2130781093679038557",
+   "url": "https://x.com/fchollet/status/2130781093679038557",
+   "author": "fchollet",
+   "name": "François Chollet",
+   "time": "2026-12-09T21:46:15.000Z",
+   "text": "",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

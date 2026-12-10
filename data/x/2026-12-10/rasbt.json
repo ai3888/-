@@ -1,0 +1,57 @@
+{
+ "page": "https://x.com/rasbt",
+ "collected_at": "2026-12-10T13:54:27.346Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2130723116418818238",
+   "url": "https://x.com/rasbt/status/2130723116418818238",
+   "author": "rasbt",
+   "name": "Sebastian Raschka",
+   "time": "2026-12-09T17:55:52.000Z",
+   "text": "即使该智能体能够/将会编写代码，学习如何编码是否仍然值得？\n\n我仍然认为，如果你同时理解工具和主题内容，你将从该智能体中获得更多收获。因此，我建议采取双管齐下的方法：\n\n1. 理解代码与基础，以便询问",
+   "likes": 976,
+   "reposts": 100,
+   "replies": 123,
+   "views": 57660,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2130737193488359613",
+   "url": "https://x.com/rasbt/status/2130737193488359613",
+   "author": "rasbt",
+   "name": "Sebastian Raschka",
+   "time": "2026-12-09T18:51:48.000Z",
+   "text": "更简短的版本：学习如何完成这项工作，这样你就能更好地实现工作的自动化。",
+   "likes": 67,
+   "reposts": 5,
+   "replies": 4,
+   "views": 5243,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2130668790702825665",
+   "url": "https://x.com/rasbt/status/2130668790702825665",
+   "author": "rasbt",
+   "name": "Sebastian Raschka",
+   "time": "2026-12-09T14:20:00.000Z",
+   "text": "OpenAI 最近提出将预训练损失作为 LLM 进展的代理指标。因此，我将它与人工分析进展指数进行了对比，以一窥训练后贡献情况。\n\n（轴已重新缩放，以使 GPT-3.5 到 GPT-4 的斜率保持一致。）\n\n从 GPT-4o 到 GPT-5.2，基础",
+   "likes": 795,
+   "reposts": 92,
+   "replies": 89,
+   "views": 77288,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

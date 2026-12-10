@@ -1,0 +1,25 @@
+{
+ "page": "https://x.com/AnthropicAI",
+ "collected_at": "2026-12-10T13:52:43.803Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2130790798488994004",
+   "url": "https://x.com/AnthropicAI/status/2130790798488994004",
+   "author": "AnthropicAI",
+   "name": "Anthropic",
+   "time": "2026-12-09T22:24:49.000Z",
+   "text": "在我们的新《Alignment Science》博客文章中，我们提出了若干证据，表明预训练数据可能会促成模型不一致性。\n\n我们建议 AI 开发者在预训练阶段过滤高风险数据：",
+   "likes": 3549,
+   "reposts": 665,
+   "replies": 560,
+   "views": 700493,
+   "context": "",
+   "quoted": "",
+   "card": "Pretraining Data Can Play a Large Role in Misalignment",
+   "links": []
+  }
+ ]
+}

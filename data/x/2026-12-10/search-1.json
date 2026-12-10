@@ -1,0 +1,254 @@
+{
+ "page": "https://x.com/search?q=url%3Aarxiv.org%20min_faves%3A100%20-filter%3Areplies%20since%3A2026-12-09&src=typed_query",
+ "collected_at": "2026-12-10T13:56:43.337Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 14,
+ "posts": [
+  {
+   "id": "2130816648923971874",
+   "url": "https://x.com/ShiZheng24517/status/2130816648923971874",
+   "author": "ShiZheng24517",
+   "name": "Todd Zheng",
+   "time": "2026-12-10T00:07:32.000Z",
+   "text": "https://\narxiv.org/abs/2508.21038 This Google DeepMind paper really puts the final nail in the coffin of the widespread fantasy that traditional RAG can handle everything. Through some very clever calculations and validation with real data, the authors prove that:\n\nSingle-vector",
+   "likes": 320,
+   "reposts": 59,
+   "replies": 5,
+   "views": 22300,
+   "context": "",
+   "quoted": "",
+   "card": "arxiv.org On the Theoretical Limitations of Embedding-Based Retrieval Vector embeddings have been tasked with an ever-increasing set of retrieval tasks over the years, with a nascent rise in using the",
+   "links": [
+    "https:// arxiv.org/abs/2508.21038"
+   ]
+  },
+  {
+   "id": "2130591371723759676",
+   "url": "https://x.com/rosinality/status/2130591371723759676",
+   "author": "rosinality",
+   "name": "Rosinality",
+   "time": "2026-12-09T09:12:22.000Z",
+   "text": "https://\narxiv.org/abs/2612.13385 \n\n小米的无环变压器，采用预训练的 700B HySparse2 MoE 构建。",
+   "likes": 320,
+   "reposts": 37,
+   "replies": 3,
+   "views": 39855,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/abs/2612.13385"
+   ]
+  },
+  {
+   "id": "2130950143528853629",
+   "url": "https://x.com/Ronny_MiniMax/status/2130950143528853629",
+   "author": "Ronny_MiniMax",
+   "name": "RonnyHe",
+   "time": "2026-12-10T08:58:00.000Z",
+   "text": "Our paper is now on arXiv.",
+   "likes": 114,
+   "reposts": 8,
+   "replies": 3,
+   "views": 4009,
+   "context": "",
+   "quoted": "",
+   "card": "arxiv.org MiniMax Code: Harness Engineering for Agent Efficiency Agent harnesses are often dismissed as thin wrappers around a model, yet running the same M4 checkpoint across eight mainstream coding ",
+   "links": []
+  },
+  {
+   "id": "2130676316827443366",
+   "url": "https://x.com/q_le_2004/status/2130676316827443366",
+   "author": "q_le_2004",
+   "name": "Q Le",
+   "time": "2026-12-09T14:49:54.000Z",
+   "text": "NeurIPS 2026 Best Paper from ENS Paris + UCL.\n\nPaper: \nhttps://\narxiv.org/abs/2603.28764\n\nIt's one of those “wait, why didn’t we think of this earlier” papers.\n\nMost of us compare neural representations with CKA or RSA, which look at the outer shape of the activations. This work instead",
+   "likes": 370,
+   "reposts": 42,
+   "replies": 6,
+   "views": 25097,
+   "context": "",
+   "quoted": "",
+   "card": "arxiv.org Geometry-aware similarity metrics for neural representations on... Similarity measures such as centred kernel alignment (CKA) or representational similarity analysis (RSA) are widely used to",
+   "links": [
+    "https:// arxiv.org/abs/2603.28764"
+   ]
+  },
+  {
+   "id": "2130705047550054602",
+   "url": "https://x.com/mrdrozdov/status/2130705047550054602",
+   "author": "mrdrozdov",
+   "name": "Andrew Drozdov",
+   "time": "2026-12-09T16:44:04.000Z",
+   "text": "In 2027 it will become more well recognized that embeddings and rankers are no longer the bottleneck. Context is!\n\nIf you want to get ahead of the curve then give AutoIndex a try.",
+   "likes": 130,
+   "reposts": 13,
+   "replies": 4,
+   "views": 8576,
+   "context": "",
+   "quoted": "",
+   "card": "arxiv.org AutoIndex: Learning Representation Programs for Retrieval We present AutoIndex, a framework for learning representation programs: executable transformations that map raw documents into the r",
+   "links": []
+  },
+  {
+   "id": "2130738827388215540",
+   "url": "https://x.com/NeonKernel/status/2130738827388215540",
+   "author": "NeonKernel",
+   "name": "KaushiK",
+   "time": "2026-12-09T18:58:18.000Z",
+   "text": "Tech bros: We need 10,000 giant GPUs and enough electricity to power a small country just to run this AI.\nMIT: Cool, what if we just shrunk it down to fit on a smartwatch instead?\nThey just dropped a new training trick called \"Network of Theseus,\"",
+   "likes": 1050,
+   "reposts": 102,
+   "replies": 20,
+   "views": 51864,
+   "context": "",
+   "quoted": "",
+   "card": "arxiv.org Network of Theseus (like the ship) A standard assumption in deep learning is that the inductive bias introduced by a neural network architecture must persist from training through inference.",
+   "links": []
+  },
+  {
+   "id": "2130677519942590877",
+   "url": "https://x.com/elfriedchicken/status/2130677519942590877",
+   "author": "elfriedchicken",
+   "name": "Siddhant Midha",
+   "time": "2026-12-09T14:54:41.000Z",
+   "text": "A modern perspective on quantum and classical tensor networks using the language of belief propagation \n\n\nhttps://\narxiv.org/abs/2612.13693\n\nFunnily enough, all these cool new results really come from deep, and very old, insights from statistical mechanics. Seemingly different tensor",
+   "likes": 154,
+   "reposts": 35,
+   "replies": 2,
+   "views": 6998,
+   "context": "",
+   "quoted": "",
+   "card": "arxiv.org Belief Propagation for Tensor Networks: A Free Energy Perspective Belief propagation (BP), long a workhorse of statistical inference and error correction, has emerged as a powerful tool for ",
+   "links": [
+    "https:// arxiv.org/abs/2612.13693"
+   ]
+  },
+  {
+   "id": "2130954333504287100",
+   "url": "https://x.com/RyanLeeMiniMax/status/2130954333504287100",
+   "author": "RyanLeeMiniMax",
+   "name": "RyanLee",
+   "time": "2026-12-10T09:14:38.000Z",
+   "text": "The MiniMax-M4 tech blog week, collected. \n\nThe model\n• MiniMax-M4: Scaling Model Intelligence Under Compute Constraints\n  arXiv: \nhttps://\narxiv.org/pdf/2612.11484\n\nHow we train \n• Forge V2: Cluster-Scale Agentic RL Systems and Algorithms\n  \nhttps://\nhuggingface.co/blog/MiniMaxAI\n/forge-v2\n…\n• MGraph: A",
+   "likes": 383,
+   "reposts": 55,
+   "replies": 18,
+   "views": 8146,
+   "context": "",
+   "quoted": "78 pages report to tell you how we \"Scaling Model Intelligence Under Compute Constraints\" https:// github.com/MiniMax-AI/Min iMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf …",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/pdf/2612.11484",
+    "https:// huggingface.co/blog/MiniMaxAI /forge-v2 …"
+   ]
+  },
+  {
+   "id": "2130670360131514604",
+   "url": "https://x.com/zdeborova/status/2130670360131514604",
+   "author": "zdeborova",
+   "name": "Lenka Zdeborova",
+   "time": "2026-12-09T14:26:14.000Z",
+   "text": "How to abstract mathematical reasoning? We propose a Sudoku-like toy model of deduction. The model is basic, but its reasoning properties aren't; we uncover an emergent phase transition from a shallow to a deep regime. Very excited about this work:  \n\nhttps://\narxiv.org/abs/2612.12049",
+   "likes": 550,
+   "reposts": 65,
+   "replies": 10,
+   "views": 19052,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/abs/2612.12049"
+   ]
+  },
+  {
+   "id": "2130896739628716464",
+   "url": "https://x.com/liquidai/status/2130896739628716464",
+   "author": "liquidai",
+   "name": "Liquid AI",
+   "time": "2026-12-10T05:25:47.000Z",
+   "text": "LFM3 technical report is out! Please enjoy \n\nhttps://\narxiv.org/abs/2612.00514",
+   "likes": 903,
+   "reposts": 147,
+   "replies": 48,
+   "views": 1628771,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/abs/2612.00514"
+   ]
+  },
+  {
+   "id": "2130647756310253875",
+   "url": "https://x.com/rosinality/status/2130647756310253875",
+   "author": "rosinality",
+   "name": "Rosinality",
+   "time": "2026-12-09T12:56:25.000Z",
+   "text": "https://\narxiv.org/abs/2611.32057\n\nGEMM-level fine-grained FSDP.",
+   "likes": 109,
+   "reposts": 10,
+   "replies": 2,
+   "views": 5768,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/abs/2611.32057"
+   ]
+  },
+  {
+   "id": "2130621456761721005",
+   "url": "https://x.com/GonnabeNikhil/status/2130621456761721005",
+   "author": "GonnabeNikhil",
+   "name": "Nikhil Mourya",
+   "time": "2026-12-09T11:11:54.000Z",
+   "text": "Must if you are into AI infra : \nhttps://\narxiv.org/pdf/2606.06324",
+   "likes": 147,
+   "reposts": 16,
+   "replies": 0,
+   "views": 12324,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/pdf/2606.06324"
+   ]
+  },
+  {
+   "id": "2130618476280627521",
+   "url": "https://x.com/yoko_materialDX/status/2130618476280627521",
+   "author": "yoko_materialDX",
+   "name": "横山トモヤス｜計算材料科学者",
+   "time": "2026-12-09T11:00:04.000Z",
+   "text": "A paper on predicting electron density from machine learning potentials.\n\nBased on the hypothesis that a general-purpose model trained on vast amounts of data may have internally acquired electron density information it was never explicitly trained on, they repurposed it to",
+   "likes": 110,
+   "reposts": 18,
+   "replies": 0,
+   "views": 6411,
+   "context": "",
+   "quoted": "",
+   "card": "arxiv.org Universal Interatomic Potentials Already Know Electron Density First-principles databases routinely retain compact energies and atomic forces across vast off-equilibrium configurations, wher",
+   "links": []
+  },
+  {
+   "id": "2130695697506996426",
+   "url": "https://x.com/joey00072fp8/status/2130695697506996426",
+   "author": "joey00072fp8",
+   "name": "Joey (e/λ)",
+   "time": "2026-12-09T16:06:55.000Z",
+   "text": "well it took 18 days,\n\ni think there are innovation still left on looping \n(one could looping + engram)\n\n\nhttps://\narxiv.org/pdf/2612.13385",
+   "likes": 106,
+   "reposts": 6,
+   "replies": 1,
+   "views": 5935,
+   "context": "",
+   "quoted": "yoco like CED arch when, you only need to loop encoder, congrats on great release!",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/pdf/2612.13385"
+   ]
+  }
+ ]
+}

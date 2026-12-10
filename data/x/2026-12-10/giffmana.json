@@ -1,0 +1,57 @@
+{
+ "page": "https://x.com/giffmana",
+ "collected_at": "2026-12-10T13:54:06.360Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 8,
+ "posts": [
+  {
+   "id": "2130936610875392376",
+   "url": "https://x.com/giffmana/status/2130936610875392376",
+   "author": "giffmana",
+   "name": "Lucas Beyer (bl16)",
+   "time": "2026-12-10T08:04:13.000Z",
+   "text": "",
+   "likes": 56,
+   "reposts": 2,
+   "replies": 2,
+   "views": 4389,
+   "context": "",
+   "quoted": "Traces of the SigLIP2 vision encoder are in every Qwen generation, including Qwen4! I found that simple linear PCA on the MLP weight matrices shows the vectors organize very similarly, esp. in early layers (same color means same row/col index)",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2130744734415298963",
+   "url": "https://x.com/giffmana/status/2130744734415298963",
+   "author": "giffmana",
+   "name": "Lucas Beyer (bl16)",
+   "time": "2026-12-09T19:21:46.000Z",
+   "text": "Best way to come up with rl envs? Doomscroll tiktok!",
+   "likes": 245,
+   "reposts": 7,
+   "replies": 7,
+   "views": 17565,
+   "context": "",
+   "quoted": "made an rl environment out of it x.com/FreayaKoal/sta…",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2130741336794087725",
+   "url": "https://x.com/giffmana/status/2130741336794087725",
+   "author": "giffmana",
+   "name": "Lucas Beyer (bl16)",
+   "time": "2026-12-09T19:08:16.000Z",
+   "text": "idk you but i prefer this one",
+   "likes": 115,
+   "reposts": 4,
+   "replies": 5,
+   "views": 7229,
+   "context": "",
+   "quoted": "Given scaling laws we continue to see the frontier models advance, and new capabilities “emerge” (e.g. cryptography & cyber). We are effectively at a point where we have two frontiers. Sovereign frontier with dual use capabilities. And a Commercial frontier with broad diffusion x.com/satyanadella/s…",
+   "card": "",
+   "links": []
+  }
+ ]
+}

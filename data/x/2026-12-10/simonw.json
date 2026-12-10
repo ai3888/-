@@ -1,0 +1,63 @@
+{
+ "page": "https://x.com/simonw",
+ "collected_at": "2026-12-10T13:55:24.268Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2130831125681693005",
+   "url": "https://x.com/simonw/status/2130831125681693005",
+   "author": "simonw",
+   "name": "Simon Willison",
+   "time": "2026-12-10T01:05:03.000Z",
+   "text": "Qwen 3.5 4B 和 Qwen 4 35B-A3B 都可以作为本地模型来驱动 Datasette Agent——两者都能很好地处理 SQL，而更大的 35B 甚至还能构建自定义的 JS 仪表板。\n\n视频还介绍了用于运行本地模态的新 datasette-llama-server 插件 \nhttps://\nyoutube.com/watch?v=_cUd4W\n6HMXI\n…",
+   "likes": 186,
+   "reposts": 21,
+   "replies": 144,
+   "views": 20397,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// youtube.com/watch?v=_cUd4W 6HMXI …"
+   ]
+  },
+  {
+   "id": "2130768751650054626",
+   "url": "https://x.com/simonw/status/2130768751650054626",
+   "author": "simonw",
+   "name": "Simon Willison",
+   "time": "2026-12-09T20:57:12.000Z",
+   "text": "The Python Software Foundation's annual fundraiser page has a fun snake avatar builder this year, I made myself as a karaoke snake! Great work by Cristián Maureira-Fredes, Georgi Ker, and Marie Nordin\n\nMake your own (and donate to the PSF!) at \nhttps://\ndonate.python.org",
+   "likes": 34,
+   "reposts": 4,
+   "replies": 18,
+   "views": 10449,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// donate.python.org"
+   ]
+  },
+  {
+   "id": "2130668383368818898",
+   "url": "https://x.com/simonw/status/2130668383368818898",
+   "author": "simonw",
+   "name": "Simon Willison",
+   "time": "2026-12-09T14:18:23.000Z",
+   "text": "",
+   "likes": 36,
+   "reposts": 6,
+   "replies": 16,
+   "views": 12649,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https://pycon.blogspot.com/2026/11/pycon-us-2027-call-for-proposals-now.html…"
+   ]
+  }
+ ]
+}

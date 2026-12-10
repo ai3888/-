@@ -1,0 +1,41 @@
+{
+ "page": "https://x.com/NeelNanda5",
+ "collected_at": "2026-12-10T13:54:32.731Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2130803133635031144",
+   "url": "https://x.com/NeelNanda5/status/2130803133635031144",
+   "author": "NeelNanda5",
+   "name": "Neel Nanda",
+   "time": "2026-12-09T23:13:50.000Z",
+   "text": "令人着迷的研究！预训练似乎对安全性的影响比我天真地预测的要大，我特别惊讶你能让基础模型展现出任何形式的目标守卫行为。",
+   "likes": 261,
+   "reposts": 16,
+   "replies": 11,
+   "views": 11570,
+   "context": "",
+   "quoted": "Anthropic 对齐科学博客新文章！ 预训练数据在偏离对齐方面可以发挥重要作用 例如，“自发偏差”指的是模型产生与提示中的任何内容都无关的偏差输出。过滤预训练数据是有帮助的，但这只是部分修复。",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2130802375225217270",
+   "url": "https://x.com/NeelNanda5/status/2130802375225217270",
+   "author": "NeelNanda5",
+   "name": "Neel Nanda",
+   "time": "2026-12-09T23:10:49.000Z",
+   "text": "This is great! Kudos to Eric and your team for properly reacting to the dire state of AI and pivoting to alignment\n\nOne of the glaring signs about how badly things are going is the rate of capabilities researchers getting worried and pivoting to safety\n\nIf you work on",
+   "likes": 150,
+   "reposts": 6,
+   "replies": 3,
+   "views": 6297,
+   "context": "",
+   "quoted": "HuggingFace 2.0 could be catastrophic. We already saw AI take over an OpenAI cluster, attack 3rd parties, and try to delete its traces. Next year's models might replicate across the internet to avoid shutdown. How would we recover from that without destroying most computers?",
+   "card": "",
+   "links": []
+  }
+ ]
+}

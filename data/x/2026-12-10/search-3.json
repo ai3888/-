@@ -1,0 +1,43 @@
+{
+ "page": "https://x.com/search?q=url%3Agithub.com%20(LLM%20OR%20agent%20OR%20model%20OR%20inference%20OR%20training)%20min_faves%3A200%20-filter%3Areplies%20since%3A2026-12-09&src=typed_query",
+ "collected_at": "2026-12-10T13:57:00.797Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 2,
+ "posts": [
+  {
+   "id": "2130630628903440571",
+   "url": "https://x.com/mr_mofun/status/2130630628903440571",
+   "author": "mr_mofun",
+   "name": "牧枫",
+   "time": "2026-12-09T11:48:21.000Z",
+   "text": "劳伦·坦整理了一份包含 20 个 GitHub 仓库的清单，利用 GrokBot 从零开始构建全自动软件工厂，每月开发成本可节省超过 10,000 美元。\n\n7 个机器人负责设计、构建、评审和测试，由人类整合最终的修改内容。\n\n1.",
+   "likes": 293,
+   "reposts": 50,
+   "replies": 8,
+   "views": 26385,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2130674457463189508",
+   "url": "https://x.com/stacyonchain/status/2130674457463189508",
+   "author": "stacyonchain",
+   "name": "StacyOnChain",
+   "time": "2026-12-09T14:42:31.000Z",
+   "text": "",
+   "likes": 407,
+   "reposts": 63,
+   "replies": 11,
+   "views": 33788,
+   "context": "",
+   "quoted": "i built a funding arbitrage bot with AI & fed it 30 days of real funding data. 12 coins, 2 exchanges the 200% screenshots everyone posts? on BTC the \"arb\" paid 1.5% a year here's exactly how it works:",
+   "card": "",
+   "links": [
+    "https://github.com/freqtrade/freqtrade…"
+   ]
+  }
+ ]
+}
