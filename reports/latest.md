@@ -1,130 +1,130 @@
-# GitHub 项目雷达 · 2026-12-10
+# GitHub 项目雷达 · 2026-12-11
 
-> 搜到 598 个候选 → 过滤后 344 个 → 详细检查 40 个 → 入选 15 个
+> 搜到 596 个候选 → 过滤后 345 个 → 详细检查 40 个 → 入选 15 个
 
 ## 🚀 潜力股（新项目、涨得快）
 
-### [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) · 100 分
+### [shinyobjectz/raea](https://github.com/shinyobjectz/raea) · 97 分
 
-⭐ 17,557（+256/天） · 🍴 2,515 · 👥 32 位贡献者 · 📝 30 天 207 次提交 · Python · Apache-2.0 · 创建 41 天
+⭐ 6,265（+62/天） · 🍴 491 · 👥 13 位贡献者 · 📝 30 天 1445 次提交 · Rust · NOASSERTION · 创建 53 天
 
-> Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。
+> Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.
 
-<sub>来源：近 90 天新项目、Agent Skill</sub>
+<sub>来源：Agent Skill</sub>
 
-### [horizon-rust/horizon](https://github.com/horizon-rust/horizon) · 100 分
+### [kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) · 97 分
 
-⭐ 11,948（+178.3/天，平均） · 🍴 2,320 · 👥 497 位贡献者 · 📝 30 天 12156 次提交 · Rust · NOASSERTION · 创建 67 天
+⭐ 17,102（+237/天） · 🍴 5,644 · 👥 40 位贡献者 · 📝 30 天 218 次提交 · JavaScript · MIT · 创建 56 天
 
-> Minecraft 26.3 rewritten in Rust.
-
-<sub>来源：近 90 天新项目</sub>
-
-### [Minireel/HGhub](https://github.com/Minireel/HGhub) · 99 分
-
-⭐ 13,725（+177/天） · 🍴 9,723 · 👥 14 位贡献者 · 📝 30 天 91 次提交 · Rust · NOASSERTION · 创建 36 天
-
-> Plug-in media player
+> dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。
 
 <sub>来源：近 90 天新项目</sub>
 
-### [qybaihe/bla](https://github.com/qybaihe/bla) · 99 分
+### [larpcity/larp](https://github.com/larpcity/larp) · 95 分
 
-⭐ 8,615（+77/天） · 🍴 1,028 · 👥 17 位贡献者 · 📝 30 天 520 次提交 · TypeScript · MIT · 创建 46 天
+⭐ 15,852（+887/天） · 🍴 2,521 · 👥 203 位贡献者 · 📝 30 天 1455 次提交 · HLSL · GPL-3.0 · 创建 6 天
 
-> 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).
+> LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp
 
 <sub>来源：近 90 天新项目</sub>
 
 ## 👀 值得关注
 
-### [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) · 100 分
+### [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) · 100 分
 
-⭐ 33,731（+112.4/天，平均） · 🍴 5,084 · 👥 517 位贡献者 · 📝 30 天 498 次提交 · Rust · Apache-2.0 · 创建 300 天
+⭐ 30,445（+52.8/天，平均） · 🍴 2,900 · 👥 45 位贡献者 · 📝 30 天 82 次提交 · Java · Apache-2.0 · 创建 577 天
 
-> Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀
+> PDF Parser for AI-ready data. Open-source.
 
-<sub>来源：LLM、自部署</sub>
+<sub>来源：LLM</sub>
 
-### [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) · 99 分
+### [superdesigndev/treg](https://github.com/superdesigndev/treg) · 100 分
 
-⭐ 54,306（+48/天） · 🍴 5,359 · 👥 565 位贡献者 · 📝 30 天 1157 次提交 · TypeScript · AGPL-3.0 · 创建 930 天
+⭐ 10,702（+71/天） · 🍴 1,229 · 👥 42 位贡献者 · 📝 30 天 2749 次提交 · Python · NOASSERTION · 创建 148 天
 
-> Your AI workspace for models, agents, and productivity.
+> OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn
 
-<sub>来源：LLM、AI Agent、Agent Skill、MCP</sub>
+<sub>来源：开发者工具</sub>
 
-### [ruvnet/RuView](https://github.com/ruvnet/RuView) · 99 分
+### [peach-mitao/peach](https://github.com/peach-mitao/peach) · 100 分
 
-⭐ 106,737（+146/天） · 🍴 13,894 · 👥 58 位贡献者 · 📝 30 天 50 次提交 · Rust · MIT · 创建 551 天
+⭐ 15,840（+119/天） · 🍴 1,834 · 👥 40 位贡献者 · 📝 30 天 1560 次提交 · Python · AGPL-3.0 · 创建 113 天
 
-> π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
-
-<sub>来源：MCP</sub>
-
-### [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) · 98 分
-
-⭐ 26,220（+273/天） · 🍴 2,356 · 👥 18 位贡献者 · 📝 30 天 41 次提交 · TypeScript · Apache-2.0 · 创建 143 天
-
-> AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.
-
-<sub>来源：AI Agent、Agent Skill、Claude Skill</sub>
-
-### [pascalorg/editor](https://github.com/pascalorg/editor) · 98 分
-
-⭐ 26,130（+42/天） · 🍴 3,263 · 👥 60 位贡献者 · 📝 30 天 87 次提交 · TypeScript · MIT · 创建 419 天
-
-> Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.
-
-<sub>来源：AI Agent、Agent Skill、MCP</sub>
-
-### [EKKOLearnAI/ekko-studio](https://github.com/EKKOLearnAI/ekko-studio) · 98 分
-
-⭐ 11,928（+40/天） · 🍴 1,482 · 👥 101 位贡献者 · 📝 30 天 138 次提交 · TypeScript · NOASSERTION · 创建 243 天
-
-> Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visual workflows, available on desktop and the web.
+> Peach: Local-first video metadata scraper and media manager.
 
 <sub>来源：自部署</sub>
 
-### [Gentleman-Programming/gentle-ai](https://github.com/Gentleman-Programming/gentle-ai) · 96 分
+### [epoko77-ai/im-not-ai](https://github.com/epoko77-ai/im-not-ai) · 98 分
 
-⭐ 9,911（+35/天） · 🍴 920 · 👥 108 位贡献者 · 📝 30 天 308 次提交 · Go · MIT · 创建 285 天
+⭐ 7,027（+39/天） · 🍴 789 · 👥 33 位贡献者 · 📝 30 天 124 次提交 · Python · MIT · 创建 230 天
 
-> Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Development, curated skills, MCP servers, personas, and optional bounded review. Open source, no agent lock-in.
-
-<sub>来源：开发者工具、Agent Skill</sub>
-
-### [yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) · 95 分
-
-⭐ 15,470（+34/天） · 🍴 1,593 · 👥 57 位贡献者 · 📝 30 天 46 次提交 · Python · MIT · 创建 418 天
-
-> Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection
-
-<sub>来源：Claude Skill</sub>
-
-### [Dokploy/dokploy](https://github.com/Dokploy/dokploy) · 95 分
-
-⭐ 39,003（+35/天） · 🍴 3,252 · 👥 434 位贡献者 · 📝 30 天 439 次提交 · TypeScript · NOASSERTION · 创建 965 天
-
-> Open Source Alternative to Vercel, Netlify and Heroku.
-
-<sub>来源：自部署</sub>
-
-### [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) · 94 分
-
-⭐ 11,189（+69/天） · 🍴 742 · 👥 16 位贡献者 · 📝 30 天 29 次提交 · Python · MIT · 创建 125 天
-
-> Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.
+> AI가 쓴 한글을 사람 글처럼 윤문하는 에이전트 스킬 (Claude Code · Codex CLI · Gemini CLI · GitHub Copilot CLI) — Korean AI-text humanizer: detects and rewrites translationese, mechanical parallelism, awkward AI vocabulary and 80+ other AI tells
 
 <sub>来源：Agent Skill</sub>
 
-### [lyogavin/airllm](https://github.com/lyogavin/airllm) · 94 分
+### [topoteretes/cognee](https://github.com/topoteretes/cognee) · 97 分
 
-⭐ 44,136（+51/天） · 🍴 4,570 · 👥 21 位贡献者 · 📝 30 天 51 次提交 · Jupyter Notebook · Apache-2.0 · 创建 1276 天
+⭐ 33,953（+36/天） · 🍴 3,619 · 👥 340 位贡献者 · 📝 30 天 818 次提交 · Python · Apache-2.0 · 创建 1212 天
 
-> AirLLM 2.8T LLM inference with single 4GB GPU
+> Cognee is the open-source agent memory SDK. Give your AI agents persistent long-term for free
+
+<sub>来源：AI Agent、Agent Skill</sub>
+
+### [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) · 96 分
+
+⭐ 27,422（+227/天） · 🍴 1,542 · 👥 16 位贡献者 · 📝 30 天 120 次提交 · JavaScript · MIT · 创建 238 天
+
+> The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.
+
+<sub>来源：Agent Skill</sub>
+
+### [Ar9av/obsidian-wiki](https://github.com/Ar9av/obsidian-wiki) · 96 分
+
+⭐ 3,935（+34/天） · 🍴 391 · 👥 47 位贡献者 · 📝 30 天 91 次提交 · Python · MIT · 创建 249 天
+
+> Framework for AI agents to build and maintain a digital brain through Obsidian wiki | Memory System for Agents
+
+<sub>来源：Claude Skill</sub>
+
+### [zenstory-ai/oh-story-claudecode](https://github.com/zenstory-ai/oh-story-claudecode) · 94 分
+
+⭐ 9,338（+41/天） · 🍴 1,313 · 👥 11 位贡献者 · 📝 30 天 38 次提交 · JavaScript · MIT · 创建 232 天
+
+> 网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels
+
+<sub>来源：Agent Skill、Claude Skill</sub>
+
+### [google/langextract](https://github.com/google/langextract) · 94 分
+
+⭐ 39,630（+91/天） · 🍴 2,793 · 👥 33 位贡献者 · 📝 30 天 20 次提交 · Python · Apache-2.0 · 创建 520 天
+
+> A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.
 
 <sub>来源：LLM</sub>
+
+### [mem0ai/mem0](https://github.com/mem0ai/mem0) · 93 分
+
+⭐ 70,348（+56/天） · 🍴 8,410 · 👥 412 位贡献者 · 📝 30 天 7 次提交 · Python · Apache-2.0 · 创建 1270 天
+
+> The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.
+
+<sub>来源：LLM、AI Agent</sub>
+
+### [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) · 93 分
+
+⭐ 208,827（+656/天） · 🍴 12,135 · 👥 144 位贡献者 · 📝 30 天 20 次提交 · JavaScript · MIT · 创建 182 天
+
+> Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+
+<sub>来源：LLM、AI Agent、开发者工具、Agent Skill</sub>
+
+### [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) · 93 分
+
+⭐ 40,896（+37/天） · 🍴 3,579 · 👥 74 位贡献者 · 📝 30 天 24 次提交 · TypeScript · Apache-2.0 · 创建 629 天
+
+> Playwright MCP server
+
+<sub>来源：MCP</sub>
 
 ---
 
