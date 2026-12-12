@@ -1,0 +1,59 @@
+{
+ "page": "https://x.com/swyx",
+ "collected_at": "2026-12-12T15:09:52.232Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2131660072971342019",
+   "url": "https://x.com/swyx/status/2131660072971342019",
+   "author": "swyx",
+   "name": "swyx",
+   "time": "2026-12-12T07:59:00.000Z",
+   "text": "anyone building any app with search at all should drop in \n@bramus\n' \nhttps://\nrich-input.netlify.app component immediately.",
+   "likes": 194,
+   "reposts": 7,
+   "replies": 39,
+   "views": 13162,
+   "context": "",
+   "quoted": "@bramus i was very excited about opaquerange but didnt see a browser support range thing on the blogpost! i assume this is covered by your webcomponent? wasnt super clear. obviously care about working on as many browsers as posisble",
+   "card": "",
+   "links": [
+    "https:// rich-input.netlify.app"
+   ]
+  },
+  {
+   "id": "2131516958864724288",
+   "url": "https://x.com/swyx/status/2131516958864724288",
+   "author": "swyx",
+   "name": "swyx",
+   "time": "2026-12-11T22:30:19.000Z",
+   "text": "btw pls leave reviews on apple for your favorite podcasters, theres like 90 reviews between us and the top in our category  and every big spike comes from a review drive",
+   "likes": 37,
+   "reposts": 5,
+   "replies": 22,
+   "views": 7147,
+   "context": "",
+   "quoted": "Podcast hosts: I built something for you. Track your show’s rankings on Apple Podcasts and Spotify, see which shows tend to rank near yours, and how you're doing internationally. Try it here: https:// podcharts.fm I've always wanted some thing like this, and haven't found",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2131522834652692482",
+   "url": "https://x.com/swyx/status/2131522834652692482",
+   "author": "swyx",
+   "name": "swyx",
+   "time": "2026-12-11T22:53:40.000Z",
+   "text": "our ai tracker is here",
+   "likes": 3,
+   "reposts": 0,
+   "replies": 1,
+   "views": 1343,
+   "context": "",
+   "quoted": "",
+   "card": "Best AI podcasts — Latent Space",
+   "links": []
+  }
+ ]
+}

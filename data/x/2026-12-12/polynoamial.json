@@ -1,0 +1,57 @@
+{
+ "page": "https://x.com/polynoamial",
+ "collected_at": "2026-12-12T15:07:26.452Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2131477171898335355",
+   "url": "https://x.com/polynoamial/status/2131477171898335355",
+   "author": "polynoamial",
+   "name": "Noam Brown",
+   "time": "2026-12-11T19:52:13.000Z",
+   "text": "GPT-6.3 on persistent mode can make some truly incredible animations",
+   "likes": 803,
+   "reposts": 34,
+   "replies": 30,
+   "views": 32230,
+   "context": "",
+   "quoted": "Welcome to GPT-6.3 Astra! The first demo I want to show you is a reconstruction of the destroyed Crystal Palace in London. It's one of the most impressive Blender scenes I ever saw a model build and also a good demo for video and audio understanding for animations!",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2131471583139238358",
+   "url": "https://x.com/polynoamial/status/2131471583139238358",
+   "author": "polynoamial",
+   "name": "Noam Brown",
+   "time": "2026-12-11T19:30:00.000Z",
+   "text": "Vibecoded video games are about to get a lot better",
+   "likes": 1538,
+   "reposts": 62,
+   "replies": 27,
+   "views": 89285,
+   "context": "",
+   "quoted": "6.3 Astra recreated the original Sutro Baths in Blender. The bathhouse was destroyed in a fire in 1966 so there's almost no footage of it. But Astra found historic building plans and hundreds of old photos to create this historically accurate scene:",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2131469127340744881",
+   "url": "https://x.com/polynoamial/status/2131469127340744881",
+   "author": "polynoamial",
+   "name": "Noam Brown",
+   "time": "2026-12-11T19:20:15.000Z",
+   "text": "I'm really excited we got persistent mode out! Persistent mode can run for longer, but it leads to better outputs. For the most important problems it's well worth the wait.",
+   "likes": 806,
+   "reposts": 47,
+   "replies": 21,
+   "views": 41318,
+   "context": "",
+   "quoted": "enjoy throw your favourite open maths problem at it ;) https:// openai.com/index/introduc ing-gpt-6-3-astra/ …",
+   "card": "",
+   "links": []
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "page": "https://x.com/danielhanchen",
+ "collected_at": "2026-12-12T15:09:30.205Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 3,
+ "posts": [
+  {
+   "id": "2131400842519749034",
+   "url": "https://x.com/danielhanchen/status/2131400842519749034",
+   "author": "danielhanchen",
+   "name": "Daniel Han",
+   "time": "2026-12-11T14:48:55.000Z",
+   "text": "我们在 Unsloth 上用 SSD 开展了 GGUF 训练工作，通过 CUDAStreams 实现 RAM 的异步卸载，以及多飞行层预取！\n\n我们还通过 Triton 内核支持所有 GGUF 类型，并支持 fullgraph torch.compile、用于 Qwen4 QSA 的 Flex Attention、DeepSeek 的 DSA、打包功能以及更多！",
+   "likes": 229,
+   "reposts": 24,
+   "replies": 25,
+   "views": 9080,
+   "context": "",
+   "quoted": "You can now train your own GGUF model locally! We made Qwen4 training possible on 8GB VRAM. Train with SSD, RAM & engram offloading via Unsloth GUI & Triton kernels. Supports Qwen4, Deepseek, Inkling 1-bit to BF16 GitHub: https:// github.com/unslothai/unsl oth … Guide: https:// unsloth.ai/docs/get-start ed/fine-tuning-llms-guide/gguf-training …",
+   "card": "",
+   "links": []
+  }
+ ]
+}

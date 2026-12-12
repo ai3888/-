@@ -1,0 +1,41 @@
+{
+ "page": "https://x.com/AIatMeta",
+ "collected_at": "2026-12-12T15:06:27.744Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 5,
+ "posts": [
+  {
+   "id": "2131450635992412449",
+   "url": "https://x.com/AIatMeta/status/2131450635992412449",
+   "author": "AIatMeta",
+   "name": "AI at Meta",
+   "time": "2026-12-11T18:06:46.000Z",
+   "text": "人工智能能够解决极其困难的数学问题，却要在数周或数月内难以应对现实生活中的目标。\n\n今天，我们推出 PSIVal——它是我们衡量个人超级智能的北极星，也是用于探索长远视角的 Muse。\n\n大多数智能体基准都针对单一任务进行评估。PSIVal 衡量",
+   "likes": 479,
+   "reposts": 94,
+   "replies": 69,
+   "views": 41196,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2131450637804241271",
+   "url": "https://x.com/AIatMeta/status/2131450637804241271",
+   "author": "AIatMeta",
+   "name": "AI at Meta",
+   "time": "2026-12-11T18:06:47.000Z",
+   "text": "Every scenario runs as events on a shared clock alongside independent simulated people and businesses with their own schedules, channels and partial observability. Even with a 256K-token context window, runs span up to 38 context compactions.\n\nOver months of delegation, how an",
+   "likes": 25,
+   "reposts": 0,
+   "replies": 3,
+   "views": 2945,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

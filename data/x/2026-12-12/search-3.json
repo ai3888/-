@@ -1,0 +1,65 @@
+{
+ "page": "https://x.com/search?q=url%3Agithub.com%20(LLM%20OR%20agent%20OR%20model%20OR%20inference%20OR%20training)%20min_faves%3A200%20-filter%3Areplies%20since%3A2026-12-11&src=typed_query",
+ "collected_at": "2026-12-12T15:11:18.907Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 3,
+ "posts": [
+  {
+   "id": "2131482853779349679",
+   "url": "https://x.com/petergostev/status/2131482853779349679",
+   "author": "petergostev",
+   "name": "Peter Gostev",
+   "time": "2026-12-11T20:14:48.000Z",
+   "text": "我为你创建了 630 个可复用风格，以便你使用 GPT-6.3-Astra 制作 C++视频，探索这些设计，并引导你的代理前往该代码库。\n\n站点： \nhttps://\ncpp-3d-styles.petergostev.chatgpt.site \n\n回放： \nhttps://\ngithub.com/petergpt/cpp-3\nd-styles\n…",
+   "likes": 1005,
+   "reposts": 81,
+   "replies": 17,
+   "views": 52505,
+   "context": "",
+   "quoted": "我使用 GPT-6.3-Astra 用 C++ 制作的电影 x.com/OpenAI/status/…",
+   "card": "",
+   "links": [
+    "https:// cpp-3d-styles.petergostev.chatgpt.site",
+    "https:// github.com/petergpt/cpp-3 d-styles …"
+   ]
+  },
+  {
+   "id": "2131392441144205573",
+   "url": "https://x.com/UnslothAI/status/2131392441144205573",
+   "author": "UnslothAI",
+   "name": "Unsloth AI",
+   "time": "2026-12-11T14:15:31.000Z",
+   "text": "现在你可以在本地训练自己的 GGUF 模型！\n\n我们在 8GB 显存上实现了 Qwen4 的训练。\n\n使用 SSD、RAM 以及通过 Unsloth 图形界面和 Triton 内核进行记忆痕迹卸载。支持 Qwen4、Deepseek、Inkling 1-bit 到 BF16\n\nGitHub： \nhttps://\ngithub.com/unslothai/unsl\noth\n… \n指南： \nhttps://\nunsloth.ai/docs/get-start\ned/fine-tuning-llms-guide/gguf-training\n…",
+   "likes": 4765,
+   "reposts": 735,
+   "replies": 147,
+   "views": 260543,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// github.com/unslothai/unsl oth …",
+    "https:// unsloth.ai/docs/get-start ed/fine-tuning-llms-guide/gguf-training …"
+   ]
+  },
+  {
+   "id": "2131396102368690682",
+   "url": "https://x.com/0xPromptz/status/2131396102368690682",
+   "author": "0xPromptz",
+   "name": "Promptz",
+   "time": "2026-12-11T14:30:04.000Z",
+   "text": "",
+   "likes": 310,
+   "reposts": 39,
+   "replies": 1,
+   "views": 18575,
+   "context": "",
+   "quoted": "Fable 5.2 can animate anything you ask Then your limit runs out halfway through the film Paying for more usage won't fix it, how you work will This is the studio setup I use to get more films from the same plan, every prompt and number inside ↓",
+   "card": "",
+   "links": [
+    "https://github.com/JDhruv14/line-art-animation…"
+   ]
+  }
+ ]
+}

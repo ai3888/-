@@ -1,0 +1,168 @@
+{
+ "page": "https://x.com/search?q=url%3Ahuggingface.co%20min_faves%3A100%20-filter%3Areplies%20since%3A2026-12-11&src=typed_query",
+ "collected_at": "2026-12-12T15:11:07.950Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 9,
+ "posts": [
+  {
+   "id": "2131472925224239364",
+   "url": "https://x.com/wildmindai/status/2131472925224239364",
+   "author": "wildmindai",
+   "name": "Wildminder",
+   "time": "2026-12-11T19:35:20.000Z",
+   "text": "GPT-Live 现在是免费且本地的……\n\n既然你可以免费下载 18GB 的 GGUF 模型，还能获得超逼真的合成人类声音为你轻声呢喃甜言蜜语……那为什么还要每月向 OpenAI 支付 20 美元用于语音聊天呢……\n\n \nhttps://\nhuggingface.co/ego-ai/Gemma-4\n-31B-Persona-Voice-GGUF\n…",
+   "likes": 550,
+   "reposts": 47,
+   "replies": 18,
+   "views": 37256,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/ego-ai/Gemma-4 -31B-Persona-Voice-GGUF …"
+   ]
+  },
+  {
+   "id": "2131389762028093811",
+   "url": "https://x.com/midudev/status/2131389762028093811",
+   "author": "midudev",
+   "name": "Miguel Ángel Durán",
+   "time": "2026-12-11T14:04:53.000Z",
+   "text": "AI 智能体课程。免费，以西班牙语授课，最后还会颁发证书。\n\n来自 Hugging Face。它一步步教你如何构建它们，并涵盖最流行的框架。\n\n \nhttps://\nhuggingface.co/learn/agents-c\nourse/es/unit0/introduction\n…",
+   "likes": 1055,
+   "reposts": 195,
+   "replies": 10,
+   "views": 29986,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/learn/agents-c ourse/es/unit0/introduction …"
+   ]
+  },
+  {
+   "id": "2131327501268115513",
+   "url": "https://x.com/AiWithYou1/status/2131327501268115513",
+   "author": "AiWithYou1",
+   "name": "あいきみ",
+   "time": "2026-12-11T09:57:29.000Z",
+   "text": "我在 Huihui 的未经过审查的 Huihui-Qwen4-35B-A3B-abliterated 模型上进行了额外的日语对话与阅读理解训练。我调整了第 39 层以及输出阶段的权重。\n显然，简体汉字的使用量下降了 91%至 97%。",
+   "likes": 442,
+   "reposts": 32,
+   "replies": 1,
+   "views": 21637,
+   "context": "",
+   "quoted": "",
+   "card": "Aikimi/Huihui-Qwen4-35B-A3B-Abliterated-JP-GGUF · Hugging Face",
+   "links": []
+  },
+  {
+   "id": "2131393980290027523",
+   "url": "https://x.com/calebfahlgren/status/2131393980290027523",
+   "author": "calebfahlgren",
+   "name": "Caleb",
+   "time": "2026-12-11T14:21:38.000Z",
+   "text": "Photogrammetry is so cool.\n\n① Fly a drone in one circle, take 123 photos\n② Train a Gaussian splat with Brush, 50 min on a MacBook\n③ Compress it to a 73 MB SOG file that opens in any browser\n\nFly through it on Hugging Face: \nhttps://\nhuggingface.co/spaces/cfahlgr\nen1/plymouth-3d\n…",
+   "likes": 637,
+   "reposts": 59,
+   "replies": 14,
+   "views": 31856,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/spaces/cfahlgr en1/plymouth-3d …"
+   ]
+  },
+  {
+   "id": "2131451248364904663",
+   "url": "https://x.com/needmorevram/status/2131451248364904663",
+   "author": "needmorevram",
+   "name": "Need More VRAM",
+   "time": "2026-12-11T18:09:12.000Z",
+   "text": "UkisAI just released Swift-Qwen4-35B-A3B!\n\n54.2% fewer median thinking tokens with improved benchmark scores:\n\n• Terminal-Bench 2.1: 70.11% → 77.12%\n• LiveCodeBench: 65.03% → 72.16%\n• AIME 2026: 95.33%\n\nLess thinking, better results.",
+   "likes": 192,
+   "reposts": 20,
+   "replies": 8,
+   "views": 11220,
+   "context": "",
+   "quoted": "",
+   "card": "ukisai/Swift-Qwen4-35B-A3B · Hugging Face",
+   "links": []
+  },
+  {
+   "id": "2131393888128549017",
+   "url": "https://x.com/_akhaliq/status/2131393888128549017",
+   "author": "_akhaliq",
+   "name": "AK",
+   "time": "2026-12-11T14:21:16.000Z",
+   "text": "A Simple World Action Model\n\npaper: \nhttps://\nhuggingface.co/papers/2612.07\n966\n…",
+   "likes": 121,
+   "reposts": 20,
+   "replies": 8,
+   "views": 16825,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/papers/2612.07 966 …"
+   ]
+  },
+  {
+   "id": "2131326639711908079",
+   "url": "https://x.com/wildmindai/status/2131326639711908079",
+   "author": "wildmindai",
+   "name": "Wildminder",
+   "time": "2026-12-11T09:54:03.000Z",
+   "text": "Ideogram-4.6 Fusion LoRA\n\nTools like this are slowly killing Photoshop. Seamlessly blend any object in a single click!\n\n\nhttps://\nhuggingface.co/siraxe/FUSION_\nideogram_4.6\n…",
+   "likes": 543,
+   "reposts": 58,
+   "replies": 7,
+   "views": 22260,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/siraxe/FUSION_ ideogram_4.6 …"
+   ]
+  },
+  {
+   "id": "2131394822049337749",
+   "url": "https://x.com/_akhaliq/status/2131394822049337749",
+   "author": "_akhaliq",
+   "name": "AK",
+   "time": "2026-12-11T14:24:59.000Z",
+   "text": "Code as Pixels\n\nLanguage Model Programs for Better Image Diffusion\n\npaper: \nhttps://\nhuggingface.co/papers/2612.17\n346\n…",
+   "likes": 151,
+   "reposts": 24,
+   "replies": 10,
+   "views": 17055,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/papers/2612.17 346 …"
+   ]
+  },
+  {
+   "id": "2131440931727687916",
+   "url": "https://x.com/_akhaliq/status/2131440931727687916",
+   "author": "_akhaliq",
+   "name": "AK",
+   "time": "2026-12-11T17:28:13.000Z",
+   "text": "ACE-Music-V1-Flash is out on Hugging Face\n\nmodel: \nhttps://\nhuggingface.co/ACE-Music/ACE-\nMusic-V1-Flash\n…\napp: \nhttps://\nhuggingface.co/spaces/ACE-Mus\nic/ACE-Music-V1-Flash\n…",
+   "likes": 143,
+   "reposts": 22,
+   "replies": 10,
+   "views": 16104,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/ACE-Music/ACE- Music-V1-Flash …",
+    "https:// huggingface.co/spaces/ACE-Mus ic/ACE-Music-V1-Flash …"
+   ]
+  }
+ ]
+}

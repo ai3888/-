@@ -1,0 +1,41 @@
+{
+ "page": "https://x.com/rasbt",
+ "collected_at": "2026-12-12T15:08:15.690Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 5,
+ "posts": [
+  {
+   "id": "2131546655342362767",
+   "url": "https://x.com/rasbt/status/2131546655342362767",
+   "author": "rasbt",
+   "name": "Sebastian Raschka",
+   "time": "2026-12-12T00:28:19.000Z",
+   "text": "Nice! Base model releases are rarer than we want them to be. (PS: This one happens to be a looped transformer).\n\nFrom the model card:\n- 24 layers; the middle 12 run 3 times with shared weights (48 layer applications per token)\n- Mixture-of-Experts (MoE), 8 of 128 experts per",
+   "likes": 1318,
+   "reposts": 168,
+   "replies": 46,
+   "views": 47576,
+   "context": "",
+   "quoted": "We’re releasing Inkling 2 Mini Base to enable open research into how model character and alignment are shaped by training. Available on Tinker and @huggingface. https:// thinkingmachines.ai/news/inkling-2 -mini-base/ …",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2131404621071413378",
+   "url": "https://x.com/rasbt/status/2131404621071413378",
+   "author": "rasbt",
+   "name": "Sebastian Raschka",
+   "time": "2026-12-11T15:03:55.000Z",
+   "text": "I’ve been seeing images and hype around Anthropic’s model 7’s that shows a relatively big leap in performance without Chain of Thought (CoT) due to a recurrent looped transformer architecture. Looks impressive, and what we can conclude is that looped transformer designs",
+   "likes": 562,
+   "reposts": 62,
+   "replies": 66,
+   "views": 49539,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

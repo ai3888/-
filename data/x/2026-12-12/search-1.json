@@ -1,0 +1,119 @@
+{
+ "page": "https://x.com/search?q=url%3Aarxiv.org%20min_faves%3A100%20-filter%3Areplies%20since%3A2026-12-11&src=typed_query",
+ "collected_at": "2026-12-12T15:11:00.418Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2131638999575908397",
+   "url": "https://x.com/BachFrancis/status/2131638999575908397",
+   "author": "BachFrancis",
+   "name": "Francis Bach",
+   "time": "2026-12-12T06:35:16.000Z",
+   "text": "If you're at NeurIPS in Paris and still have some energy left, come learn about generalized engression, a new generative modelling method, at noon in room 242. Joint work with Xinwei Shen and Zijian Guo (\nhttps://\narxiv.org/abs/2610.01823).",
+   "likes": 126,
+   "reposts": 10,
+   "replies": 0,
+   "views": 5924,
+   "context": "",
+   "quoted": "",
+   "card": "arxiv.org Generalized Engression Models We consider estimating the conditional distribution of a multivariate outcome given covariates when its coordinates may be continuous, binary, categorical, ordi",
+   "links": [
+    "https:// arxiv.org/abs/2610.01823"
+   ]
+  },
+  {
+   "id": "2131444703530979495",
+   "url": "https://x.com/bowenwen_me/status/2131444703530979495",
+   "author": "bowenwen_me",
+   "name": "Bowen Wen",
+   "time": "2026-12-11T17:43:12.000Z",
+   "text": "Unlocking physical AI that learns from how people handle everyday objects!  Introducing FORM-HOI, the largest exo-centric full-body 4D human-object interaction dataset [1/n]\nWebsite: \nhttps://\nnvidia-isaac.github.io/FORM-HOI/\nPaper: \nhttps://\narxiv.org/abs/2612.15683",
+   "likes": 117,
+   "reposts": 19,
+   "replies": 3,
+   "views": 9309,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// nvidia-isaac.github.io/FORM-HOI/",
+    "https:// arxiv.org/abs/2612.15683"
+   ]
+  },
+  {
+   "id": "2131480249288237413",
+   "url": "https://x.com/sebkrier/status/2131480249288237413",
+   "author": "sebkrier",
+   "name": "Séb Krier",
+   "time": "2026-12-11T20:04:27.000Z",
+   "text": "Delighted that Eric Drexler himself featured my paper on his blog today: \nhttps://\naiprospects.substack.com/p/new-paper-in\ntelligence-as-a-resource\n…\n\nIt's also finally on ArXiv: \nhttps://\narxiv.org/abs/2612.04545\n\nCheck it out if you're tired of all the woo, overfitting to stale metaphors, and both under- and over-anthropomorphizing",
+   "likes": 188,
+   "reposts": 23,
+   "replies": 8,
+   "views": 7506,
+   "context": "",
+   "quoted": "New paper! A lot of AI safety and governance debates still lean on a pre-LLM ontology that sometimes conceptualizes AI as an alien creature or a unitary rational agent. This frame often smuggles in fatalistic assumptions and implicit beliefs that I question throughout the",
+   "card": "",
+   "links": [
+    "https:// aiprospects.substack.com/p/new-paper-in telligence-as-a-resource …",
+    "https:// arxiv.org/abs/2612.04545"
+   ]
+  },
+  {
+   "id": "2131616870612549734",
+   "url": "https://x.com/elenaneira/status/2131616870612549734",
+   "author": "elenaneira",
+   "name": "Elena Neira",
+   "time": "2026-12-12T05:07:20.000Z",
+   "text": "Handovers perform poorly in a study of Starlink Direct-to-Cell (DTC), the service that connects ordinary phones to satellites.\n\nStarlink reconfigures its beams every 15 seconds, and the smartphone-initiated handover procedures don't cope well...\n\nhttps://\narxiv.org/html/2612.0070\n9v1\n…",
+   "likes": 123,
+   "reposts": 21,
+   "replies": 2,
+   "views": 9591,
+   "context": "",
+   "quoted": "$ASTS | Martin Wasserman D2D Research Brief Independent research reveals significant Starlink D2D handover problems. This is arguably one of the most valuable independent technical papers published on Starlink's direct-to-cell network this year. Researchers from the University",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/html/2612.0070 9v1 …"
+   ]
+  },
+  {
+   "id": "2131404525005107302",
+   "url": "https://x.com/pickover/status/2131404525005107302",
+   "author": "pickover",
+   "name": "Cliff Pickover",
+   "time": "2026-12-11T15:03:32.000Z",
+   "text": "Math, physics, reality.\n\nWhich \"God\" decided this would be the best way to setup the universe?\n\nAdapted from: M. G. Raymer, Brian J. Smith, \nhttps://\narxiv.org/abs/quant-ph/0\n604169\n…",
+   "likes": 256,
+   "reposts": 55,
+   "replies": 7,
+   "views": 9369,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/abs/quant-ph/0 604169 …"
+   ]
+  },
+  {
+   "id": "2131419357813301690",
+   "url": "https://x.com/zany_cloud/status/2131419357813301690",
+   "author": "zany_cloud",
+   "name": "Claudio Zeni",
+   "time": "2026-12-11T16:02:29.000Z",
+   "text": "Introducing MatterGen2: a generative model for highly symmetric crystals with up to 100 atoms per unit cell, adaptable to inverse design via iterative fine-tuning.\n\n  \nhttps://\narxiv.org/abs/2612.17224\n1/5",
+   "likes": 275,
+   "reposts": 53,
+   "replies": 14,
+   "views": 16261,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/abs/2612.17224"
+   ]
+  }
+ ]
+}

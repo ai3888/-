@@ -1,0 +1,59 @@
+{
+ "page": "https://x.com/allen_ai",
+ "collected_at": "2026-12-12T15:06:35.019Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2131439881574322401",
+   "url": "https://x.com/allen_ai/status/2131439881574322401",
+   "author": "allen_ai",
+   "name": "Ai2",
+   "time": "2026-12-11T17:24:02.000Z",
+   "text": "A robot can practice picking up objects in simulation, but the images it learns from can look very different from what it sees in the lab. \n\nRobotDLSS, our new model, uses reference photos to make simulated scenes look more realistic. \n\n\nhttps://\ngithub.com/allenai/RobotD\nLSS\n…",
+   "likes": 61,
+   "reposts": 11,
+   "replies": 12,
+   "views": 3977,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// github.com/allenai/RobotD LSS …"
+   ]
+  },
+  {
+   "id": "2131439882652295250",
+   "url": "https://x.com/allen_ai/status/2131439882652295250",
+   "author": "allen_ai",
+   "name": "Ai2",
+   "time": "2026-12-11T17:24:02.000Z",
+   "text": "The robot simulator sets the geometry: where the robot, objects, & camera are positioned. \n\nRobotDLSS uses a few reference photos to render how the scene looks, down to details like the surface of a workspace table.\n\nIt works across different robots & multiple camera views.",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 1,
+   "views": 266,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2131409008506638514",
+   "url": "https://x.com/allen_ai/status/2131409008506638514",
+   "author": "allen_ai",
+   "name": "Ai2",
+   "time": "2026-12-11T15:21:21.000Z",
+   "text": "Missed our Theorizer webinar? The recording is up!\n\nAi2’s Peter Jansen (\n@peterjansen_ai\n) and Rubén Lozano Aguilera show how Theorizer in Asta proposes testable hypotheses from published studies. Leroy Mwanzia (\n@LMwanzia\n) shares how CGIAR uses it.\n\nWatch",
+   "likes": 12,
+   "reposts": 2,
+   "replies": 1,
+   "views": 3366,
+   "context": "",
+   "quoted": "",
+   "card": "Ai2's Theorizer: What new science is hiding in published research?",
+   "links": []
+  }
+ ]
+}
