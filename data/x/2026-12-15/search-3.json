@@ -1,0 +1,85 @@
+{
+ "page": "https://x.com/search?q=url%3Agithub.com%20(LLM%20OR%20agent%20OR%20model%20OR%20inference%20OR%20training)%20min_faves%3A200%20-filter%3Areplies%20since%3A2026-12-14&src=typed_query",
+ "collected_at": "2026-12-15T06:52:19.779Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 4,
+ "posts": [
+  {
+   "id": "2132502133333242105",
+   "url": "https://x.com/stopslopai/status/2132502133333242105",
+   "author": "stopslopai",
+   "name": "stopslopai",
+   "time": "2026-12-14T15:45:03.000Z",
+   "text": "这 20 个仓库能将 GPT 6.3 Astra 打造为顶级动作工作室。将它们输入到你的智能体中：\n\n1. \nhttps://\ngithub.com/flohoeller/aff\nectui\n… \n2. \nhttps://\ngithub.com/openai/codex \n3. \nhttps://\ngithub.com/openai/plugins \n4. \nhttps://\ngithub.com/openai/skills/\ntree/main/skills/.system/imagegen\n… \n5. \nhttps://\ngithub.com/openai/skills/\ntree/main/skills/.curated/hatch-pet\n… \n6. \nhttps://\ngithub.com/openai/plugins\n/tree/main/plugins/remotion\n… \n7. \nhttps://\ngithub.com/openai/plugins\n/tree/main/plugins/hyperframes\n…",
+   "likes": 883,
+   "reposts": 102,
+   "replies": 6,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// github.com/flohoeller/aff ectui …",
+    "https:// github.com/openai/codex",
+    "https:// github.com/openai/plugins",
+    "https:// github.com/openai/skills/ tree/main/skills/.system/imagegen …",
+    "https:// github.com/openai/skills/ tree/main/skills/.curated/hatch-pet …",
+    "https:// github.com/openai/plugins /tree/main/plugins/remotion …",
+    "https:// github.com/openai/plugins /tree/main/plugins/hyperframes …"
+   ]
+  },
+  {
+   "id": "2132424199679656384",
+   "url": "https://x.com/goan999999/status/2132424199679656384",
+   "author": "goan999999",
+   "name": "govin.eth | G哥",
+   "time": "2026-12-14T10:35:22.000Z",
+   "text": "我的天哪！AI 黑客的时代真的到来了！\n\n这些 5 个在 GitHub 上的开源黑客工具合计拥有超过 15 万个星标。将它们与 GPT、Claude 和 Gemini 搭配使用，你便可探索一个由 AI 自动化的安全审计工作流。\n\n01｜mitmproxy（47k 星标）\n网络流量",
+   "likes": 443,
+   "reposts": 66,
+   "replies": 9,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2132614439325270114",
+   "url": "https://x.com/yoppy0123/status/2132614439325270114",
+   "author": "yoppy0123",
+   "name": "吉岡 裕貴",
+   "time": "2026-12-14T23:11:19.000Z",
+   "text": "",
+   "likes": 249,
+   "reposts": 19,
+   "replies": 3,
+   "views": 0,
+   "context": "",
+   "quoted": "AI's increasing ability to reason about code offers new ways to strengthen the world's software. One of the most promising is proof: the ability of AI agents to establish that a formalized safety property holds for every input to a piece of code. This helps close the door on",
+   "card": "",
+   "links": [
+    "https://github.com/facebookresearch/code-proof…"
+   ]
+  },
+  {
+   "id": "2132455498754736417",
+   "url": "https://x.com/I_am_oil_oil/status/2132455498754736417",
+   "author": "I_am_oil_oil",
+   "name": "oil-oil",
+   "time": "2026-12-14T12:39:44.000Z",
+   "text": "The Xiaohongshu traffic-throttling and content-review Skill is now open source: \nhttps://\ngithub.com/oil-oil/xhs-ch\neck\n…. It’s designed for Xiaohongshu AI creators.\n\nIf your posts often get throttled, give it a try. I’ve already revised content from two of my series that had been throttled",
+   "likes": 339,
+   "reposts": 40,
+   "replies": 26,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// github.com/oil-oil/xhs-ch eck …"
+   ]
+  }
+ ]
+}

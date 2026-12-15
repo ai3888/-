@@ -1,0 +1,27 @@
+{
+ "page": "https://x.com/danielhanchen",
+ "collected_at": "2026-12-15T06:50:11.573Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 4,
+ "posts": [
+  {
+   "id": "2132651944087077127",
+   "url": "https://x.com/danielhanchen/status/2132651944087077127",
+   "author": "danielhanchen",
+   "name": "Daniel Han",
+   "time": "2026-12-15T01:40:20.000Z",
+   "text": "DeepSeek-V4.1-Flash-1214 Unsloth quants are here! Engrams from IQ4_NL to BF16 are provided. MXFP8 for now only loads in Unsloth\n\nUD-Q8_K_XL uses fully lossless MXFP8 whilst UD-Q4_K_XL uses Q8_0 (RMSE 0.0055) so mainline llama.cpp can load it\n\nMore details: \nhttps://\nunsloth.ai/docs/models/de\nepseek-v4.1-flash#benchmarks\n…",
+   "likes": 65,
+   "reposts": 9,
+   "replies": 11,
+   "views": 0,
+   "context": "",
+   "quoted": "DeepSeek V4.1-Flash-1214 can now run locally! Run on 64GB+ RAM setups. We made 1-bit retain ~91.2% accuracy while shrinking size from 515GB to 250GB (−54%). Unsloth GGUFs lead on Terminal Bench and DeepSWE. Guide: https:// unsloth.ai/docs/models/de epseek-v4.1-flash … GGUF: https:// huggingface.co/unsloth/DeepSe ek-V4.1-Flash-1214-GGUF …",
+   "card": "",
+   "links": [
+    "https:// unsloth.ai/docs/models/de epseek-v4.1-flash#benchmarks …"
+   ]
+  }
+ ]
+}

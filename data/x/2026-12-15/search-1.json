@@ -1,0 +1,115 @@
+{
+ "page": "https://x.com/search?q=url%3Aarxiv.org%20min_faves%3A100%20-filter%3Areplies%20since%3A2026-12-14&src=typed_query",
+ "collected_at": "2026-12-15T06:51:55.222Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2132541442975543431",
+   "url": "https://x.com/gowthami_s/status/2132541442975543431",
+   "author": "gowthami_s",
+   "name": "Gowthami",
+   "time": "2026-12-14T18:21:15.000Z",
+   "text": "We've completely solved world models.\nA new era, the implicit 3D era, is coming.\nWe will open-source it. \n\nCode and models in early 2027 :)\nPaper:",
+   "likes": 728,
+   "reposts": 43,
+   "replies": 17,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "arxiv.org Atlas: Autoregressive View Synthesis from Reconstruction to Generation Reconstructing and generating 3D worlds are critical problems in computer vision and AI that share the requirement of p",
+   "links": []
+  },
+  {
+   "id": "2132508866159968716",
+   "url": "https://x.com/theo_uscidda/status/2132508866159968716",
+   "author": "theo_uscidda",
+   "name": "Theo Uscidda",
+   "time": "2026-12-14T16:11:48.000Z",
+   "text": "life update: i’ve defended my phd! \n\n manuscript: \nhttps://\narxiv.org/abs/2612.12713\n defense slides: \nhttps://\ntheouscidda6.github.io/phd-defense/#/1\n\na huge thank you to my supervisor, my collaborators, my friends, and everyone who supported me throughout this journey!\n\nexcited for what’s next!",
+   "likes": 134,
+   "reposts": 10,
+   "replies": 9,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/abs/2612.12713",
+    "https:// theouscidda6.github.io/phd-defense/#/1"
+   ]
+  },
+  {
+   "id": "2132405757203431528",
+   "url": "https://x.com/rosinality/status/2132405757203431528",
+   "author": "rosinality",
+   "name": "Rosinality",
+   "time": "2026-12-14T09:22:05.000Z",
+   "text": "https://\narxiv.org/abs/2612.17604\n\nGradient starvation for shallow layers in MoE. This work is also related to \nhttps://\narxiv.org/abs/2612.12933, and insufficient locality of shallow layers.",
+   "likes": 110,
+   "reposts": 17,
+   "replies": 4,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/abs/2612.17604",
+    "https:// arxiv.org/abs/2612.12933"
+   ]
+  },
+  {
+   "id": "2132447985954926795",
+   "url": "https://x.com/chaumian/status/2132447985954926795",
+   "author": "chaumian",
+   "name": "Alon Turing",
+   "time": "2026-12-14T12:09:53.000Z",
+   "text": "Market Making and Informed Trading: Leakage of Information and Adverse Selection",
+   "likes": 270,
+   "reposts": 20,
+   "replies": 4,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "arxiv.org Market Making and Informed Trading: Leakage of Information and... We characterize the equilibrium between an informed trader and a monopolist market maker who cannot distinguish informed ord",
+   "links": []
+  },
+  {
+   "id": "2132626995679039802",
+   "url": "https://x.com/_onionesque/status/2132626995679039802",
+   "author": "_onionesque",
+   "name": "Shubhendu Trivedi",
+   "time": "2026-12-15T00:01:12.000Z",
+   "text": "Looked at some older papers by Dr. Alpöge, such as \nhttps://\narxiv.org/abs/1412.1047 (from 2014) and from around the same time with S. J. Miller. Seems like a crisp and clear writer. What changed?",
+   "likes": 371,
+   "reposts": 7,
+   "replies": 33,
+   "views": 0,
+   "context": "",
+   "quoted": "Sleep in saturday, wake up in shock, ok, get green light, gotta get to Drew, programmatic replacement ensures externalizability asap, like a model run on it will just understand no problem, send. Some oai people knew i was supposed to fly cross country saturday but i skipped The",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/abs/1412.1047"
+   ]
+  },
+  {
+   "id": "2132550511366955433",
+   "url": "https://x.com/kcimc/status/2132550511366955433",
+   "author": "kcimc",
+   "name": "Kyle McDonald",
+   "time": "2026-12-14T18:57:17.000Z",
+   "text": "after eleven years of research, i'm announcing shufflesnap   a practical solution for snapping large point clouds to a grid \nhttps://\narxiv.org/abs/2612.06808",
+   "likes": 315,
+   "reposts": 39,
+   "replies": 13,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/abs/2612.06808"
+   ]
+  }
+ ]
+}

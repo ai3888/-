@@ -1,0 +1,25 @@
+{
+ "page": "https://x.com/_jasonwei",
+ "collected_at": "2026-12-15T06:46:54.235Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 4,
+ "posts": [
+  {
+   "id": "2132542209618755962",
+   "url": "https://x.com/_jasonwei/status/2132542209618755962",
+   "author": "_jasonwei",
+   "name": "Jason Wei",
+   "time": "2026-12-14T18:24:18.000Z",
+   "text": "astra 6.3 achieves new state of the art on coworkerbench",
+   "likes": 150,
+   "reposts": 13,
+   "replies": 5,
+   "views": 0,
+   "context": "",
+   "quoted": "OpenAI GPT-6.3 Astra high outperforms Gemini 4 Neon and Claude Fable 5.2 while being cheaper on CoworkerBench, our most recent benchmark that measures the ability to work in a simulated company environment. Using max reasoning, GPT-6.3 Astra sets a new state of the art of 71.3%.",
+   "card": "",
+   "links": []
+  }
+ ]
+}

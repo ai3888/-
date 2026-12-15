@@ -1,0 +1,92 @@
+{
+ "page": "https://x.com/dotey",
+ "collected_at": "2026-12-15T06:51:40.563Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2132709062257025529",
+   "url": "https://x.com/dotey/status/2132709062257025529",
+   "author": "dotey",
+   "name": "宝玉",
+   "time": "2026-12-15T05:27:18.000Z",
+   "text": "Let me also talk about a performance bug I fixed today. Someone reported that Open Artifacts gets really laggy when there are lots of ArtBoards in Design, but they couldn’t send me the file.\n\nFor a problem like this, you could PUA the model into deleting half the code and making",
+   "likes": 13,
+   "reposts": 0,
+   "replies": 16,
+   "views": 0,
+   "context": "",
+   "quoted": "Although the comment annotation feature I added to Open Artifacts was entirely vibe-coded, I still spent a whole day refining it. 1. The first step was to write a technical plan with Fable (Figure 1), figuring out exactly what it should look like. This process may involve x.com/dotey/status/2…",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2132702740862148776",
+   "url": "https://x.com/dotey/status/2132702740862148776",
+   "author": "dotey",
+   "name": "宝玉",
+   "time": "2026-12-15T05:02:11.000Z",
+   "text": "Although the comment annotation feature I added to Open Artifacts was entirely vibe-coded, I still spent a whole day refining it.\n\n1. The first step was to write a technical plan with Fable (Figure 1), figuring out exactly what it should look like. This process may involve",
+   "likes": 33,
+   "reposts": 4,
+   "replies": 19,
+   "views": 0,
+   "context": "",
+   "quoted": "Added annotation tools to comments on Open Artifacts Now, when writing a comment, you can easily scribble with a pencil, draw boxes, add numbers, write text, and draw arrows. When you send the comment, you can include the screenshot as well. https:// github.com/openartifactsa i/open-artifacts …",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2132697014366515448",
+   "url": "https://x.com/dotey/status/2132697014366515448",
+   "author": "dotey",
+   "name": "宝玉",
+   "time": "2026-12-15T04:39:26.000Z",
+   "text": "This post has lots of GPT-6.3 Astra examples.",
+   "likes": 84,
+   "reposts": 13,
+   "replies": 13,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2132683442626142254",
+   "url": "https://x.com/dotey/status/2132683442626142254",
+   "author": "dotey",
+   "name": "宝玉",
+   "time": "2026-12-15T03:45:30.000Z",
+   "text": "An open-source web game similar to Honor of Kings, developed by GPT 6.3 Astra\n\nProject link: \nhttps://\ngithub.com/kevintngo/star\nglade-astra\n…\nPlay online: \nhttps://\nkevintngo.github.io/starglade-astr\na/\n…\n\nThe question is:\nCan this game be developed in 20 minutes?\nWould you be willing to play this game?",
+   "likes": 76,
+   "reposts": 14,
+   "replies": 47,
+   "views": 0,
+   "context": "",
+   "quoted": "GPT-6.3 Astra + three.js + fal Battle arena game, playable in your browser on desktop and mobile",
+   "card": "",
+   "links": [
+    "https:// github.com/kevintngo/star glade-astra …",
+    "https:// kevintngo.github.io/starglade-astr a/ …"
+   ]
+  },
+  {
+   "id": "2132728127982031196",
+   "url": "https://x.com/dotey/status/2132728127982031196",
+   "author": "dotey",
+   "name": "宝玉",
+   "time": "2026-12-15T06:43:04.000Z",
+   "text": "Thanks for the addition",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "views": 0,
+   "context": "",
+   "quoted": "You can play it, but calling it “open source” isn’t quite accurate: this 5v5 browser game, Starglade, made by GPT-6.3 Astra and shared by Baoyu—I went through the GitHub repo Three takeaways: 1. The repo contains packaged web files. The assets folder holds individual x.com/dotey/status/2…",
+   "card": "",
+   "links": []
+  }
+ ]
+}

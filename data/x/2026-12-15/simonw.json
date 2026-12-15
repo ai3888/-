@@ -1,0 +1,73 @@
+{
+ "page": "https://x.com/simonw",
+ "collected_at": "2026-12-15T06:50:03.987Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 7,
+ "posts": [
+  {
+   "id": "2132631889890713613",
+   "url": "https://x.com/simonw/status/2132631889890713613",
+   "author": "simonw",
+   "name": "Simon Willison",
+   "time": "2026-12-15T00:20:39.000Z",
+   "text": "Datasette 新功能：“提取列”——一种用于重构非规范化表的工具，通过将一个或多个列提取到单独的外键表中来实现\n\n这是演示视频",
+   "likes": 47,
+   "reposts": 7,
+   "replies": 45,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "Refactoring tables in Datasette with \"extract columns\"",
+   "links": []
+  },
+  {
+   "id": "2132480399901364253",
+   "url": "https://x.com/simonw/status/2132480399901364253",
+   "author": "simonw",
+   "name": "Simon Willison",
+   "time": "2026-12-14T14:18:41.000Z",
+   "text": "我猜新的 DeepSeek Flash 就能 3D 铬鹦鹉了，然后",
+   "likes": 274,
+   "reposts": 12,
+   "replies": 104,
+   "views": 0,
+   "context": "",
+   "quoted": "氛围编码，进阶 从简单的构想到完整的项目，V4.1-Flash-1214 又向前迈进了一步。 只需极少的提示和少量参考，如今它就能在 3D 中重现视频中的复杂动态场景。 3/5",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2132277146353860683",
+   "url": "https://x.com/simonw/status/2132277146353860683",
+   "author": "simonw",
+   "name": "Simon Willison",
+   "time": "2026-12-14T00:51:02.000Z",
+   "text": "Today's video covers \"shot-scraper video\" - my CLI tool for creating video demos of web applications based on a storyboard.yml file, a format designed to be easy for agents to write so they can create demos of their work",
+   "likes": 345,
+   "reposts": 40,
+   "replies": 208,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "shot-scraper video, to help agents make videos of their work",
+   "links": []
+  },
+  {
+   "id": "2132277270647824537",
+   "url": "https://x.com/simonw/status/2132277270647824537",
+   "author": "simonw",
+   "name": "Simon Willison",
+   "time": "2026-12-14T00:51:31.000Z",
+   "text": "On YouTube:",
+   "likes": 21,
+   "reposts": 0,
+   "replies": 1,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+   "links": []
+  }
+ ]
+}

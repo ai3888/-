@@ -1,0 +1,76 @@
+{
+ "page": "https://x.com/EpochAIResearch",
+ "collected_at": "2026-12-15T06:50:45.518Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2132617669035876672",
+   "url": "https://x.com/EpochAIResearch/status/2132617669035876672",
+   "author": "EpochAIResearch",
+   "name": "Epoch AI",
+   "time": "2026-12-14T23:24:09.000Z",
+   "text": "在能力指标中使用有缺陷的基准可能会影响对人工智能研发是否正在加速的判断。\n\n为了说明这一点，我们评估了一个“朴素”的 ECI，它所使用的基准质量低于真实的 ECI。它将当今最佳模型 Fable 5.2 的得分定为 168，而不是 172。在……",
+   "likes": 167,
+   "reposts": 15,
+   "replies": 9,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2132617681228742997",
+   "url": "https://x.com/EpochAIResearch/status/2132617681228742997",
+   "author": "EpochAIResearch",
+   "name": "Epoch AI",
+   "time": "2026-12-14T23:24:11.000Z",
+   "text": "Read the full Data Insight and methodology: \nhttps://\nepoch.ai/data-insights/\nnaive-eci-frontier\n…\n\nFor more on how we review benchmark quality: \nhttps://\nepoch.ai/data/benchmark\n-reviews-documentation\n…",
+   "likes": 9,
+   "reposts": 1,
+   "replies": 1,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "Faulty benchmarking could understate frontier AI progress",
+   "links": [
+    "https:// epoch.ai/data-insights/ naive-eci-frontier …",
+    "https:// epoch.ai/data/benchmark -reviews-documentation …"
+   ]
+  },
+  {
+   "id": "2132543678879260974",
+   "url": "https://x.com/EpochAIResearch/status/2132543678879260974",
+   "author": "EpochAIResearch",
+   "name": "Epoch AI",
+   "time": "2026-12-14T18:30:08.000Z",
+   "text": "Timelines for building AI data centers vary widely. SpaceXSI’s Colossus 1 reached 100 MW in only 4 months, while the median large AI data center takes about 7 times longer (~2.5 years) to reach the 100 MW threshold.\n\nThe slowest in our dataset, Start Campus Sines, has been under",
+   "likes": 192,
+   "reposts": 26,
+   "replies": 18,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2132543691483181496",
+   "url": "https://x.com/EpochAIResearch/status/2132543691483181496",
+   "author": "EpochAIResearch",
+   "name": "Epoch AI",
+   "time": "2026-12-14T18:30:11.000Z",
+   "text": "We analyzed 65 AI data centers that started construction in 2022 or later and aim to reach 100 MW of IT power for AI. We estimate 41% reach 100 MW at least a year earlier or later than the median.\n\nAs of December 1, 23 of the 65 sites had not reached 100 MW. Our estimate accounts",
+   "likes": 13,
+   "reposts": 1,
+   "replies": 1,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "Large AI data centers reach 100 MW in a median of 2.5 years, but timelines vary widely",
+   "links": []
+  }
+ ]
+}

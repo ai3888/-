@@ -1,0 +1,43 @@
+{
+ "page": "https://x.com/allen_ai",
+ "collected_at": "2026-12-15T06:46:10.374Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 7,
+ "posts": [
+  {
+   "id": "2132527946036314360",
+   "url": "https://x.com/allen_ai/status/2132527946036314360",
+   "author": "allen_ai",
+   "name": "Ai2",
+   "time": "2026-12-14T17:27:37.000Z",
+   "text": "",
+   "likes": 95,
+   "reposts": 6,
+   "replies": 9,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https://huggingface.co/collections/allenai/olmicro…"
+   ]
+  },
+  {
+   "id": "2132527947504333017",
+   "url": "https://x.com/allen_ai/status/2132527947504333017",
+   "author": "allen_ai",
+   "name": "Ai2",
+   "time": "2026-12-14T17:27:37.000Z",
+   "text": "Mariusz Kurman (\n@mkurman88\n) extended Olmicro 2.7B from 64K to 1M tokens of context, with an FP8 KV-cache patch for vLLM. \n\nBecause only 6 of its 30 layers keep a growing cache, caching 1M tokens takes ~12 GiB—1/5 of an all-attention equivalent.",
+   "likes": 13,
+   "reposts": 0,
+   "replies": 1,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "mkurman/olmicro-2.7b-zorai-1m · Hugging Face",
+   "links": []
+  }
+ ]
+}

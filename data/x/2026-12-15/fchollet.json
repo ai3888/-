@@ -1,0 +1,41 @@
+{
+ "page": "https://x.com/fchollet",
+ "collected_at": "2026-12-15T06:48:26.301Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 10,
+ "posts": [
+  {
+   "id": "2132665097139183942",
+   "url": "https://x.com/fchollet/status/2132665097139183942",
+   "author": "fchollet",
+   "name": "François Chollet",
+   "time": "2026-12-15T02:32:36.000Z",
+   "text": "我们需要再次让 Jensen 能行，所以我们……",
+   "likes": 4,
+   "reposts": 0,
+   "replies": 2,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2132286820729720975",
+   "url": "https://x.com/fchollet/status/2132286820729720975",
+   "author": "fchollet",
+   "name": "François Chollet",
+   "time": "2026-12-14T01:29:28.000Z",
+   "text": "人们往往会将历史时间尺度上的基因种群分化想象成一棵整齐的树，但实际上它是一张格子结构。分开的种群几乎总会在某个时刻重新汇合。",
+   "likes": 142,
+   "reposts": 3,
+   "replies": 13,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

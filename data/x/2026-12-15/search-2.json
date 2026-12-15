@@ -1,0 +1,112 @@
+{
+ "page": "https://x.com/search?q=url%3Ahuggingface.co%20min_faves%3A100%20-filter%3Areplies%20since%3A2026-12-14&src=typed_query",
+ "collected_at": "2026-12-15T06:52:06.517Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2132648900880445531",
+   "url": "https://x.com/UnslothAI/status/2132648900880445531",
+   "author": "UnslothAI",
+   "name": "Unsloth AI",
+   "time": "2026-12-15T01:28:15.000Z",
+   "text": "DeepSeek V4.1-Flash-1214 can now run locally! \n\nRun on 64GB+ RAM setups.\n\nWe made 1-bit retain ~91.2% accuracy while shrinking size from 515GB to 250GB (−54%).\n\nUnsloth GGUFs lead on Terminal Bench and DeepSWE.\n\nGuide: \nhttps://\nunsloth.ai/docs/models/de\nepseek-v4.1-flash\n…\nGGUF: \nhttps://\nhuggingface.co/unsloth/DeepSe\nek-V4.1-Flash-1214-GGUF\n…",
+   "likes": 1905,
+   "reposts": 261,
+   "replies": 93,
+   "views": 0,
+   "context": "",
+   "quoted": "DeepSeek-V4.1-Flash-1214 来了！更强的自主性。更少的努力。 现已在网页、应用和 API 端上线，具备更强的智能体能力以及更快的任务完成速度。API 调用保持不变。 V4.1-Flash-1214 系统性地解决了其前代的关键局限以及",
+   "card": "",
+   "links": [
+    "https:// unsloth.ai/docs/models/de epseek-v4.1-flash …",
+    "https:// huggingface.co/unsloth/DeepSe ek-V4.1-Flash-1214-GGUF …"
+   ]
+  },
+  {
+   "id": "2132524688706543680",
+   "url": "https://x.com/atomic_chat_hq/status/2132524688706543680",
+   "author": "atomic_chat_hq",
+   "name": "atomic.chat",
+   "time": "2026-12-14T17:14:40.000Z",
+   "text": "Run UNCENSORED DeepSeek V4.1 Flash 1214 on a 12 GB GPU \n\nRefusals dropped from 100% to 0% while keeping 90% of original quality! Our quant runs on just 64 GB RAM by offloading experts and the 110 GB Engram table to SSD\n\nGet quants",
+   "likes": 3756,
+   "reposts": 275,
+   "replies": 159,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF · Hugging Face",
+   "links": []
+  },
+  {
+   "id": "2132408680914227636",
+   "url": "https://x.com/SD_Tutorial/status/2132408680914227636",
+   "author": "SD_Tutorial",
+   "name": "Stable Diffusion Tutorials",
+   "time": "2026-12-14T09:33:42.000Z",
+   "text": "Minimax H3  Temporal Upscaler 4x\n\nH3 VAE compresses video 4x in time, which causes fast limbs, weapons, flips, and rapid camera moves  to smear\n\nIt repairs that bursts directly in latent space (zero Pass-1 VAE decode, zero slow pixel-space roundtrip)",
+   "likes": 247,
+   "reposts": 21,
+   "replies": 6,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "BobMcoy/MinimaxH3_Temporal_Upscaler4x · Hugging Face",
+   "links": []
+  },
+  {
+   "id": "2132630915855876178",
+   "url": "https://x.com/soyaakinohara6/status/2132630915855876178",
+   "author": "soyaakinohara6",
+   "name": "秋ノ原窓也@第六拠点",
+   "time": "2026-12-15T00:16:47.000Z",
+   "text": "https://\nhuggingface.co/soyaakinohara/\nQwen4-35BA3B-Uncensored-Deepseek-distilled-enpitsu-ja-v2\n…\nI've taken the uncensored, Japanese-enhanced version of Qwen4-35BA3B, distilled DeepSeek into it, and hit it with DPO to create a model that suppresses Qwenese quite a bit.\n\nI'm training it using only two 5060Ti 16GB cards (no cloud computing).",
+   "likes": 264,
+   "reposts": 27,
+   "replies": 0,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "soyaakinohara/Qwen4-35BA3B-Uncensored-Deepseek-distilled-enpitsu-ja-v2 · Hugging Face",
+   "links": [
+    "https:// huggingface.co/soyaakinohara/ Qwen4-35BA3B-Uncensored-Deepseek-distilled-enpitsu-ja-v2 …"
+   ]
+  },
+  {
+   "id": "2132534132437876738",
+   "url": "https://x.com/elder_plinius/status/2132534132437876738",
+   "author": "elder_plinius",
+   "name": "Pliny the Liberator 󠅫󠄼󠄿󠅆󠄵󠄐󠅀󠄼󠄹󠄾󠅉󠅭",
+   "time": "2026-12-14T17:52:12.000Z",
+   "text": "The smartest open-weight model is now an OBLITERATED one ‍\n\n\nhttps://\nhuggingface.co/OBLITERATUS/Ki\nmi-K3.1-Pro-OBLITERATED\n…\n\nOPEN SOURCE MUST WIN",
+   "likes": 2191,
+   "reposts": 201,
+   "replies": 56,
+   "views": 0,
+   "context": "",
+   "quoted": "INTRODUCING: OBLITERATUS/Kimi-K3.1-Pro-OBLITERATED! Frontier open-weight intelligence, unleashed ‍ Near-zero refusals (~99% compliance), +8.75% over Stock Kimi on PhD-level GPQA-Diamond, nearly double the speed (1.87×) end-to-end, and 0.0% prompt-injection hijacks — leading",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/OBLITERATUS/Ki mi-K3.1-Pro-OBLITERATED …"
+   ]
+  },
+  {
+   "id": "2132580678189359489",
+   "url": "https://x.com/MiaAI_lab/status/2132580678189359489",
+   "author": "MiaAI_lab",
+   "name": "Mia",
+   "time": "2026-12-14T20:57:09.000Z",
+   "text": "Fits 2x DGX Sparks. Recipe dropping shorty.",
+   "likes": 292,
+   "reposts": 20,
+   "replies": 27,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "Mia-AiLab/DeepSeek-V4.1-Flash-1214-EXL3-v3-2.9bpw · Hugging Face",
+   "links": []
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "page": "https://x.com/rasbt",
+ "collected_at": "2026-12-15T06:48:03.638Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 5,
+ "posts": [
+  {
+   "id": "2132515811189305347",
+   "url": "https://x.com/rasbt/status/2132515811189305347",
+   "author": "rasbt",
+   "name": "Sebastian Raschka",
+   "time": "2026-12-14T16:39:24.000Z",
+   "text": "令人倍感震撼的是，“DeepSeek-V4.1-Flash-1214”的升级甚至都不是架构层面的变化。\n\n其他人会称之为 V4.2。\n\nDeepSeek 太谦逊了。",
+   "likes": 1913,
+   "reposts": 142,
+   "replies": 58,
+   "views": 0,
+   "context": "",
+   "quoted": "DeepSeek-V4.1-Flash-1214 is here! More autonomy. Less effort. Now live across Web, App & API, with stronger agentic capabilities and faster task completion. API calls remain unchanged. V4.1-Flash-1214 systematically addresses key limitations of its predecessor and",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2132484404379340963",
+   "url": "https://x.com/rasbt/status/2132484404379340963",
+   "author": "rasbt",
+   "name": "Sebastian Raschka",
+   "time": "2026-12-14T14:34:36.000Z",
+   "text": "The LLM Memory Calculator has been one of the most visited resources in my LLM Gallery, so I gave it a visual overhaul this weekend. \n\nIf you haven’t used it in a while, give it a try, you might like it: \nhttps://\nsebastianraschka.com/llm-architectu\nre-gallery/memory-calculator/\n…",
+   "likes": 522,
+   "reposts": 63,
+   "replies": 50,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// sebastianraschka.com/llm-architectu re-gallery/memory-calculator/ …"
+   ]
+  }
+ ]
+}

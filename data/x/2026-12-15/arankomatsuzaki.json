@@ -1,0 +1,28 @@
+{
+ "page": "https://x.com/arankomatsuzaki",
+ "collected_at": "2026-12-15T06:49:42.585Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 4,
+ "posts": [
+  {
+   "id": "2132520450827973092",
+   "url": "https://x.com/arankomatsuzaki/status/2132520450827973092",
+   "author": "arankomatsuzaki",
+   "name": "Aran Komatsuzaki",
+   "time": "2026-12-14T16:57:50.000Z",
+   "text": "Nace AI presents Drex Max v2\n\n- ranked #2 on the AA Decision Index\n- improved multimodal capability\n- outperforms Opus 5.5 on agentic decision-making\n\nblog: \nhttps://\nnace.ai/blog/drex-max-\nv2\n…\ntry: \nhttps://\nconsole.nace.ai/go/komatsuzaki",
+   "likes": 6,
+   "reposts": 0,
+   "replies": 3,
+   "views": 0,
+   "context": "",
+   "quoted": "In today's updated @ArtificialAnlys Decision Index, Drex Max v2 ranks in the TOP 3 among 19 decision models. → 95% accuracy on tool-calling decisions → +8 points in decision consistency vs v1.2 → 84% accuracy on workplace decision-making → Ranks #2 in complex document",
+   "card": "",
+   "links": [
+    "https:// nace.ai/blog/drex-max- v2 …",
+    "https:// console.nace.ai/go/komatsuzaki"
+   ]
+  }
+ ]
+}
