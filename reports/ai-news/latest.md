@@ -1,6 +1,6 @@
-# AI 日报素材 · 2026-12-19
+# AI 日报素材 · 2026-12-20
 
-> 生成于 2026-12-19 09:38（北京时间）。40/40 个来源抓取成功。本次候选：热议话题 6 个、高热度单条讨论 8 条、新东西 25 条、论文 12 篇。
+> 生成于 2026-12-20 09:24（北京时间）。40/40 个来源抓取成功。本次候选：热议话题 2 个、高热度单条讨论 8 条、新东西 12 条、论文 0 篇。
 
 # 写作说明（给 GPT）
 
@@ -94,207 +94,110 @@
 
 按「出现在几个不同来源」排序，来源越多说明讨论越广。关键词是程序自动找的，可能把不相关的内容归到一起，请自己判断。
 
-#### 1. 关键词：anthropic / claude / wants — 3 个来源：Latent Space（含每天的 AINews：汇总推特、Reddit、Discord 的讨论）、TechCrunch AI、The Verge AI
+#### 1. 关键词：anthropic / safety — 2 个来源：Hacker News、TechCrunch AI
 
-- [［AINews］ Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads](https://latent.space/p/ainews-claude-conjectures/) — 来源：Latent Space（含每天的 AINews：汇总推特、Reddit、Discord 的讨论）（发布于 12-18 11:39）
-  - 简介：In November, we covered Levent Alpöge’s claimed proof of the Riemann Hypothesis with Claude and Lean, and the growing queue of AI-generated proofs for mathematicians to check. Today, Anthropic announc
-- [Anthropic wants to pace AI development. Wall Street is betting on acceleration.](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/) — 来源：TechCrunch AI（发布于 12-19 04:48）
-  - 简介：Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI mode
-- [Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’](https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses) — 来源：The Verge AI（发布于 12-18 21:00）
-  - 简介：Anthropic says its Claude AI agents have generated "tens of thousands" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's "conjectures" out in the real 
+- [Former employees say OpenAI and Anthropic prioritized winning over safety](https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety) — 来源：Hacker News（HN 322 分，206 条评论，发布于 12-19 21:39）
+  - HN 讨论：https://news.ycombinator.com/item?id=50964854
+- [Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/) — 来源：TechCrunch AI（发布于 12-20 04:05）
+  - 简介：Anthropic said, "We expect this approach to be unpopular."
 
-#### 2. 关键词：chatgpt / voice / openai — 3 个来源：TechCrunch AI、The Verge AI、油管 OpenAI
+#### 2. 关键词：gpt-6.3 / astra — 2 个来源：油管 OpenAI、量子位
 
-- [OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/) — 来源：TechCrunch AI（发布于 12-19 00:00）
-  - 简介：This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.
-- [ChatGPT’s Skydive voice control is now on Windows](https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control) — 来源：The Verge AI（发布于 12-19 07:04）
-  - 简介：OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also
-- [Lay down your own greatest hits with ChatGPT Voice.](https://www.youtube.com/watch?v=dsZYoxcd_zQ) — 来源：油管 OpenAI（播放 903，发布于 12-19 03:52）
-- [5 ChatGPT plugins from OpenAI’s one-day hackathon](https://www.youtube.com/watch?v=QPYTYjiotXQ) — 来源：油管 OpenAI（播放 11,580，发布于 12-19 03:00）
-  - 简介：What would you build if your product could live inside ChatGPT? We brought founders and developers together at OpenAI HQ in San Francisco for the Built for ChatGPT Hackathon. By the end of the day, te
-- [Meet Live Video in ChatGPT Voice](https://www.youtube.com/watch?v=WRarB-E3Yyw) — 来源：油管 OpenAI（播放 121,833，发布于 12-19 00:24）
-  - 简介：ChatGPT can now see, listen, and speak all at the same time. With live video in ChatGPT Voice, powered by GPT-Live-1.2, you can show ChatGPT what’s around you, ask questions, and tell it when to chime
-
-#### 3. 关键词：gemini / helium / google — 2 个来源：Hacker News、OpenRouter
-
-- [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) — 来源：Hacker News（HN 613 分，485 条评论，发布于 12-19 00:33）
-  - HN 讨论：https://news.ycombinator.com/item?id=50953587
-- [Gemini Helium](https://docs.cloud.google.com/gemini/platform/models/gemini/helium) — 来源：Hacker News（HN 87 分，20 条评论，发布于 12-19 00:24）
-  - HN 讨论：https://news.ycombinator.com/item?id=50953462
-- [Google: Gemini Helium Latest](https://openrouter.ai/~google/gemini-helium-latest) — 来源：OpenRouter（发布于 12-19 00:45）
-  - 简介：This model always redirects to the latest model in the Gemini Helium family.
-- [Google: Gemini Helium](https://openrouter.ai/google/gemini-helium) — 来源：OpenRouter（发布于 12-19 00:45）
-  - 简介：Gemini Helium is Google’s successor to Gemini Hydrogen. It accepts text, images, audio, PDFs and video and generates text. It supports reasoning, function calling, JSON Schema outputs and Google Searc
-
-#### 4. 关键词：Introducing GPT-Live-1.2 with full-duplex video — 2 个来源：Hacker News、OpenAI
-
-- [Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2) — 来源：Hacker News、OpenAI（HN 400 分，171 条评论，发布于 12-18 16:00）
-  - HN 讨论：https://news.ycombinator.com/item?id=50953208
-  - 简介：GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.
-
-#### 5. 关键词：market / beyond / means — 2 个来源：OpenAI、油管 OpenAI
-
-- [Market beyond your means](https://openai.com/index/market-beyond-your-means) — 来源：OpenAI（发布于 12-18 08:00）
-  - 简介：Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.
-- [ChatGPT for Marketing | Market beyond your means](https://www.youtube.com/watch?v=3ZQbp3FMCyA) — 来源：油管 OpenAI（播放 45,436，发布于 12-19 01:11）
-  - 简介：This was going to be an email. With ChatGPT for Marketing, teams of any size can turn a single idea into an entire campaign. Our new Marketing plugin draws on your customer research and brand guidelin
-
-#### 6. 关键词：cannon-brookes / atlassian / mike — 2 个来源：Latent Space（含每天的 AINews：汇总推特、Reddit、Discord 的讨论）、油管 Latent Space
-
-- [Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes](https://latent.space/p/atlassian/) — 来源：Latent Space（含每天的 AINews：汇总推特、Reddit、Discord 的讨论）（发布于 12-18 23:00）
-  - 简介：Watch the annotated episode on YouTube : 📺 https://youtu.be/5AC_gIAjrtg When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue. A decade late
-- [Would You Send an AI Agent to a Meeting in Your Place? — Atlassian CEO Mike Cannon-Brookes](https://www.youtube.com/watch?v=5AC_gIAjrtg) — 来源：油管 Latent Space（播放 1,802，发布于 12-18 23:00）
-  - 简介：When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue. A decade later and with $7.8B ARR for 2027, the problem remains evergreen: How do you
+- [绷，GPT-6.3 Astra学会汽修了，听声就能修。。。](https://www.qbitai.com/2026/12/518009.html) — 来源：量子位（发布于 12-19 23:56）
+  - 简介：没拍到的东西，也能被AI猜出来了！
+- [GPT-6.3 Astra for Developers](https://www.youtube.com/watch?v=rULRmRt6UT0) — 来源：油管 OpenAI（播放 202,942，发布于 12-20 01:04）
+  - 简介：Romain Huet, Head of Developer Experience at OpenAI, walks you through what’s new in GPT-6.3 Astra and how to use it in Codex and the OpenAI API. See Astra’s frontier coding capabilities in action and
+- [What’s new with GPT-6.3 Astra?](https://www.youtube.com/watch?v=2Lx_Bgd7ILo) — 来源：油管 OpenAI（播放 202,337，发布于 12-19 07:37）
+  - 简介：GPT‑6.3 Astra is now available in ChatGPT, Codex, and the API. It follows your feedback more closely over long conversations, weighs conflicting evidence, and interprets sound and motion in video. GPT
+- [How GPT-6.3 Astra catches bugs across files](https://www.youtube.com/watch?v=-R7LTOhCTrg) — 来源：油管 OpenAI（播放 6,038，发布于 12-19 02:00）
+  - 简介：A seemingly harmless change in one file can break something in another. CodeRabbit co-founder and CEO Harjot Gill shares how GPT-6.3 Astra handled one of the hardest parts of AI code review, spotting 
 
 ### 只在一个地方出现、但很热的讨论（Hacker News，按分数排序）
 
-- [Anthropic's Rattle Language](https://github.com/anthropics/rattle) — 来源：Hacker News（HN 573 分，356 条评论，发布于 12-19 00:15）
-  - HN 讨论：https://news.ycombinator.com/item?id=50953345
-- [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/) — 来源：Hacker News（HN 483 分，175 条评论，发布于 12-18 16:44）
-  - HN 讨论：https://news.ycombinator.com/item?id=50948647
-- [Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup) — 来源：Hacker News（HN 273 分，122 条评论，发布于 12-18 13:30）
-  - HN 讨论：https://news.ycombinator.com/item?id=50947359
-- [Ask HN: What is the point of LICENCE in the AI age?](https://news.ycombinator.com/item?id=50954030) — 来源：Hacker News（HN 145 分，217 条评论，发布于 12-19 00:59）
-  - 简介：If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and le
-- [I resigned from Google today. I ran the AI interpretability team for 3 years](https://twitter.com/NeelNanda5/status/2134011578966216936) — 来源：Hacker News（HN 133 分，214 条评论，发布于 12-19 04:30）
-  - HN 讨论：https://news.ycombinator.com/item?id=50956920
-- [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/) — 来源：Hacker News（HN 217 分，50 条评论，发布于 12-19 07:17）
-  - HN 讨论：https://news.ycombinator.com/item?id=50958822
-- [New Mistral Model](https://twitter.com/MistralAI/status/2133584867233268201) — 来源：Hacker News（HN 135 分，26 条评论，发布于 12-17 23:30）
-  - HN 讨论：https://news.ycombinator.com/item?id=50937281
-- [Major US retailers pull AI chatbot toys after troubling consumer tests](https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc) — 来源：Hacker News（HN 103 分，56 条评论，发布于 12-19 02:16）
-  - HN 讨论：https://news.ycombinator.com/item?id=50955160
+- [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) — 来源：Hacker News（HN 1992 分，702 条评论，发布于 12-19 22:06）
+  - HN 讨论：https://news.ycombinator.com/item?id=50965083
+  - 简介：https://twitter.com/ylecun/status/2134295429923676256
+- [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) — 来源：Hacker News（HN 1664 分，407 条评论，发布于 12-20 00:14）
+  - HN 讨论：https://news.ycombinator.com/item?id=50966598
+- [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research) — 来源：Hacker News（HN 756 分，771 条评论，发布于 12-19 09:45）
+  - HN 讨论：https://news.ycombinator.com/item?id=50960304
+- [Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html) — 来源：Hacker News（HN 353 分，180 条评论，发布于 12-20 06:47）
+  - HN 讨论：https://news.ycombinator.com/item?id=50971112
+- [Cancel Claude and Keep AI Research Open](https://dumpclaude.com/) — 来源：Hacker News（HN 216 分，47 条评论，发布于 12-20 05:29）
+  - HN 讨论：https://news.ycombinator.com/item?id=50970379
+- [It's Time to Declaude](https://twitter.com/ylecun/status/2134295429923676256) — 来源：Hacker News（HN 171 分，5 条评论，发布于 12-20 02:51）
+  - HN 讨论：https://news.ycombinator.com/item?id=50968602
+- [What Should Students of Machine Learning Still Learn?](https://arxiv.org/abs/2612.28743) — 来源：Hacker News（HN 65 分，62 条评论，发布于 12-18 15:55）
+  - HN 讨论：https://news.ycombinator.com/item?id=50948271
+- [Google releases an open-source tool that reduces coding agent token usage](https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner) — 来源：Hacker News（HN 97 分，27 条评论，发布于 12-20 00:58）
+  - HN 讨论：https://news.ycombinator.com/item?id=50967147
 
 ## 素材二：新东西
 
 ### 官方发布
 
-- [Why Europe’s search data sharing mandate puts users’ privacy at risk](https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/) — 来源：Google Research（发布于 12-19 06:05）
-  - 简介：Machine Intelligence
-- [Mathematical proof discovery with Gemini](https://research.google/blog/mathematical-proof-discovery-with-gemini/) — 来源：Google Research（发布于 12-19 03:40）
-  - 简介：Algorithms & Theory
-- [Beyond the bottleneck: Rapid AI prototyping with Model Specializer](https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/) — 来源：Google Research（发布于 12-19 00:53）
-  - 简介：Health & Bioscience
-- [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/) — 来源：Google AI 博客（发布于 12-19 00:00）
-  - 简介：Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.
-- [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) — 来源：OpenAI（发布于 12-18 19:30）
-  - 简介：OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.
-- [Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2) — 来源：Hacker News、OpenAI（HN 400 分，171 条评论，发布于 12-18 16:00）
-  - HN 讨论：https://news.ycombinator.com/item?id=50953208
-  - 简介：GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.
-- [How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui) — 来源：OpenAI（发布于 12-18 16:00）
-  - 简介：Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.
-- [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts) — 来源：Hugging Face 博客（发布于 12-18 13:00）
-- [How a small wealth firm puts ChatGPT, Codex, and dots to work](https://openai.com/business/customer-stories/abundance-wealth-counselors) — 来源：OpenAI（发布于 12-18 08:00）
-  - 简介：Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.
-- [Qodo reviews code 1.5x as fast with 50% fewer tokens](https://openai.com/business/customer-stories/qodo) — 来源：OpenAI（发布于 12-18 08:00）
-  - 简介：GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.
+今天没有。
 
 ### 新上线的模型（OpenRouter）
 
-- [Google: Gemini Helium Latest](https://openrouter.ai/~google/gemini-helium-latest) — 上线于 12-19，上下文 1,048,576 token，每百万 token 输入 $1.5、输出 $7.5
-  - 简介：This model always redirects to the latest model in the Gemini Helium family.
-- [Google: Gemini Helium](https://openrouter.ai/google/gemini-helium) — 上线于 12-19，上下文 1,048,576 token，每百万 token 输入 $1.5、输出 $7.5
-  - 简介：Gemini Helium is Google’s successor to Gemini Hydrogen. It accepts text, images, audio, PDFs and video and generates text. It supports reasoning, function calling, JSON Schema outputs and Google Search.
-- [Nex AGI: Nex-IC](https://openrouter.ai/nex-agi/nex-ic) — 上线于 12-17，上下文 262,144 token，每百万 token 输入 $0.6、输出 $2.4
-  - 简介：Nex-IC is a multimodal agentic model from Nex-AGI, built on [DeepSeek-V4.1-Flash-1017](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017) for the semiconductor industry. Engineered to drive circuit simulators and EDA tools in long-horizon workflows, it supports analog circuit...
+- [Prime Intellect: INTELLECT-4](https://openrouter.ai/prime-intellect/intellect-4) — 上线于 12-19，上下文 1,048,576 token，每百万 token 输入 $0.1、输出 $0.4
+  - 简介：INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by writing...
+- [Meta: Muse Glimmer 1.5](https://openrouter.ai/meta/muse-glimmer-1.5) — 上线于 12-19，上下文 1,048,576 token，每百万 token 输入 $0.3、输出 $1.2
+  - 简介：Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU. Compared with...
 
-### 开源项目和 Skill（GitHub 项目雷达 2026-12-19，已按涨星速度等打过分）
+### 开源项目和 Skill（GitHub 项目雷达 2026-12-20，已按涨星速度等打过分）
 
-- [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) — ⭐ 65,379（每天 +115.0 星） · 创建 62 天 · Python · NOASSERTION · 1472 位贡献者 · 雷达评分 100（潜力股）
-  - 简介：Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
-- [unslothai/unsloth](https://github.com/unslothai/unsloth) — ⭐ 84,628（每天 +127.0 星） · 创建 1115 天 · Python · Apache-2.0 · 581 位贡献者 · 雷达评分 99（值得关注）
-  - 简介：Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
-- [sgl-project/sglang](https://github.com/sgl-project/sglang) — ⭐ 40,003（每天 +47.0 星） · 创建 1075 天 · Python · Apache-2.0 · 2542 位贡献者 · 雷达评分 99（值得关注）
-  - 简介：SGLang is a high-performance serving framework for large language models and multimodal models.
-- [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) — ⭐ 23,071（每天 +99.0 星） · 创建 590 天 · TypeScript · MIT · 203 位贡献者 · 雷达评分 99（值得关注）
-  - 简介：AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
-- [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) — ⭐ 28,611（每天 +44.0 星） · 创建 1330 天 · TypeScript · MIT · 470 位贡献者 · 雷达评分 99（值得关注）
-  - 简介：Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration. Used by OpenAI and Anthropic.
-- [aaif-goose/goose](https://github.com/aaif-goose/goose) — ⭐ 57,868（每天 +41.0 星） · 创建 847 天 · Rust · Apache-2.0 · 740 位贡献者 · 雷达评分 98（值得关注）
-  - 简介：an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM
-- [appwrite/appwrite](https://github.com/appwrite/appwrite) — ⭐ 59,056（每天 +42.0 星） · 创建 2811 天 · TypeScript · BSD-3-Clause · 579 位贡献者 · 雷达评分 98（值得关注）
-  - 简介：The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more
-- [langfuse/langfuse](https://github.com/langfuse/langfuse) — ⭐ 38,803（每天 +37.0 星） · 创建 1310 天 · TypeScript · NOASSERTION · 255 位贡献者 · 雷达评分 97（值得关注）
-  - 简介：🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.
-- [mksglu/context-mode](https://github.com/mksglu/context-mode) — ⭐ 42,523（每天 +378.0 星） · 创建 298 天 · JavaScript · NOASSERTION · 109 位贡献者 · 雷达评分 97（值得关注）
-  - 简介：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
-- [MemPalace/mempalace](https://github.com/MemPalace/mempalace) — ⭐ 61,022（每天 +34.0 星） · 创建 258 天 · Python · MIT · 199 位贡献者 · 雷达评分 96（值得关注）
-  - 简介：The best-benchmarked open-source AI memory system. And it's free.
+- [wangzan101/Mika](https://github.com/wangzan101/Mika) — ⭐ 11,777（每天 +70.0 星） · 创建 51 天 · Kotlin · Apache-2.0 · 106 位贡献者 · 雷达评分 100（潜力股）
+  - 简介：An on-device AI agent for Android that operates apps and the web to get things done for you.
+- [1jehuang/jcode](https://github.com/1jehuang/jcode) — ⭐ 22,786（每天 +101.0 星） · 创建 348 天 · Rust · MIT · 66 位贡献者 · 雷达评分 100（值得关注）
+  - 简介：High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
+- [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) — ⭐ 17,617（每天 +167.0 星） · 创建 33 天 · Rust · MIT · 145 位贡献者 · 雷达评分 99（潜力股）
+  - 简介：Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.
+- [rtk-ai/rtk](https://github.com/rtk-ai/rtk) — ⭐ 90,416（每天 +104.0 星） · 创建 331 天 · Rust · Apache-2.0 · 234 位贡献者 · 雷达评分 97（值得关注）
+  - 简介：CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
+- [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) — ⭐ 48,395（每天 +37.0 星） · 创建 1407 天 · TypeScript · MIT · 433 位贡献者 · 雷达评分 97（值得关注）
+  - 简介：The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secur
+- [stablyai/orca](https://github.com/stablyai/orca) — ⭐ 196,761（每天 +2222.0 星） · 创建 277 天 · TypeScript · MIT · 1210 位贡献者 · 雷达评分 97（值得关注）
+  - 简介：Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
+- [scenario-labs/skills](https://github.com/scenario-labs/skills) — ⭐ 5,195（每天 +40.0 星） · 创建 129 天 · Python · MIT · 17 位贡献者 · 雷达评分 97（值得关注）
+  - 简介：Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.
+- [farion1231/cc-switch](https://github.com/farion1231/cc-switch) — ⭐ 162,596（每天 +203.0 星） · 创建 502 天 · Rust · MIT · 443 位贡献者 · 雷达评分 97（值得关注）
+  - 简介：A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io
+- [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee) — ⭐ 37,670（每天 +179.0 星） · 创建 81 天 · C# · MIT · 101 位贡献者 · 雷达评分 97（潜力股）
+  - 简介：Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..
+- [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) — ⭐ 34,826（每天 +37.0 星） · 创建 840 天 · C++ · MIT · 191 位贡献者 · 雷达评分 96（值得关注）
+  - 简介：An MCP-based chatbot | 一个基于MCP的聊天机器人
 
 ### 新工具（Show HN：作者自己发出来的新项目）
 
-- [Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)](https://github.com/V3sr/chonk.cpp) — 来源：Hacker News（HN 204 分，75 条评论，发布于 12-19 03:57）
-  - HN 讨论：https://news.ycombinator.com/item?id=50956530
-- [Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows](https://lukstei.com/dsh-plugins/) — 来源：Hacker News（HN 79 分，15 条评论，发布于 12-18 06:30）
-  - HN 讨论：https://news.ycombinator.com/item?id=50943885
+今天没有。
 
 ## 素材三：论文（HF 每日论文，社区投票精选，按点赞数排序）
 
-- [AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks](https://huggingface.co/papers/2612.23279) — 来源：HF 每日论文（337 人点赞，3 条评论，发布于 12-18 08:00）
-  - 代码：https://github.com/lab260ai/AASIST4
-  - 简介：Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a po
-- [ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments](https://huggingface.co/papers/2612.28817) — 来源：HF 每日论文（69 人点赞，1 条评论，发布于 12-18 08:00）
-  - 代码：https://github.com/Tulirous/ARC-AGI-3D
-  - 简介：How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High
-- [ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices](https://huggingface.co/papers/2612.29160) — 来源：HF 每日论文（61 人点赞，1 条评论，发布于 12-18 08:00）
-  - 代码：https://github.com/DAGroup-PKU/ESPA
-  - 简介：Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources conventionally allocated for large-model inference. With systematic co-optimization o
-- [WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence](https://huggingface.co/papers/2612.29238) — 来源：HF 每日论文（56 人点赞，1 条评论，发布于 12-18 08:00）
-  - 代码：https://github.com/OpenEnvision/WorldAtlas
-  - 简介：World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects a consistent world. We present WorldAtlas, a unified benchmark with 5,000 core i
-- [Recurva: Explicit Recursive Self-Improvement via Nested Loops](https://huggingface.co/papers/2612.29132) — 来源：HF 每日论文（47 人点赞，1 条评论，发布于 12-18 08:00）
-  - 代码：https://github.com/LARK-AI-Lab/Recurva
-  - 简介：Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization can mask poor generalization. We introduce Recurva, an infrastructure for designi
-- [COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks](https://huggingface.co/papers/2612.27404) — 来源：HF 每日论文（47 人点赞，2 条评论，发布于 12-18 08:00）
-  - 代码：https://github.com/worv-ai/COOK-E
-  - 简介：Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the ability of current embodied policies to collaborate with humans in practice remains unclear. We introduc
-- [PEAR-Go: Learning to Use Robots Efficiently](https://huggingface.co/papers/2612.29072) — 来源：HF 每日论文（40 人点赞，2 条评论，发布于 12-18 08:00）
-  - 代码：https://github.com/czg1225/PEAR-Go
-  - 简介：Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both limitations, we propose PEAR-Go, an efficient post-training method that improves RUA capabil
-- [Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction](https://huggingface.co/papers/2612.29005) — 来源：HF 每日论文（38 人点赞，1 条评论，发布于 12-18 08:00）
-  - 代码：https://github.com/CoderChen01/agentic-behavioral-perception
-  - 简介：In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic interaction. We introduce Agentic Behavioral Perception, framing behavioral observation as active, context-grounded investigation over full dyadic streams. We build DyadKit, a multimodal extraction and query engine for dyadic
-- [AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?](https://huggingface.co/papers/2612.29408) — 来源：HF 每日论文（38 人点赞，2 条评论，发布于 12-18 08:00）
-  - 代码：https://github.com/mbzuai-oryx/autocv-bench
-  - 简介：Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget. We evaluate 
-- [RoboForcing: Streaming Action-Conditioned World Models across Embodiments](https://huggingface.co/papers/2612.28590) — 来源：HF 每日论文（21 人点赞，2 条评论，发布于 12-18 08:00）
-  - 代码：https://github.com/UNIA0735/roboforcing-code
-  - 简介：Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as policy learning, evaluation, and planning, these models need to learn from diverse sources of physical interactions, faithfully follow commanded actions, and efficiently generate future observations. However, learning from diverse sources is challenging due to differences in their action spaces and camera configurations. We propose RoboForcing, a s
-- [FEAL: The First Exam for Agentic Laboratories](https://huggingface.co/papers/2612.25628) — 来源：HF 每日论文（20 人点赞，2 条评论，发布于 12-18 08:00）
-  - 简介：AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To evaluate how reliably and safely agents can conduct laboratory experiments on thei
-- [SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos](https://huggingface.co/papers/2612.26210) — 来源：HF 每日论文（19 人点赞，2 条评论，发布于 12-18 08:00）
-  - 代码：https://github.com/Visionary-Laboratory/SceneCompiler
-  - 简介：Answering spatial questions from monocular video requires inferring 3D relationships from a sequence of partial 2D views. The evidence for a question is scattered across time and viewpoints, so a model must identify the relevant observations and relate them in a common reference frame. Processing the entire video to gather this evidence consumes a large token budget, even though many frames add little new spatial information. We propose SceneCompiler, a training-free framework that answers spati
+今天没有。
 
 ## 附：博客和 Newsletter 的其他新文章
 
-- [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/) — 来源：TechCrunch AI（发布于 12-19 07:43）
-  - 简介：Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scar
-- [FTC and DOJ say that reverse acquihires need to go through antitrust review](https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust) — 来源：The Verge AI（发布于 12-19 06:37）
-  - 简介：Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in th
-- [EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/) — 来源：TechCrunch AI（发布于 12-19 06:19）
-  - 简介：The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.
-- [The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology](https://latent.space/p/databricks-unity-ontology/) — 来源：Latent Space（含每天的 AINews：汇总推特、Reddit、Discord 的讨论）（发布于 12-19 01:59）
-  - 简介：This week Databricks announced the open-sourcing of Unity Ontology, a context layer for data that was previously known as Genie Ontology. This follows
-- [创造奇迹！腾势Z量产电车纽北圈速第一](https://www.qbitai.com/2026/12/517984.html) — 来源：量子位（发布于 12-18 22:40）
-  - 简介：腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一
-- [刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创](https://www.qbitai.com/2026/12/517972.html) — 来源：量子位（发布于 12-18 21:33）
-  - 简介：大Bench理论是对的
-- [两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞](https://www.qbitai.com/2026/12/517873.html) — 来源：量子位（发布于 12-18 17:38）
-- [对话陈安妮：搞破产了都要做仿生Agent](https://www.qbitai.com/2026/12/517876.html) — 来源：量子位（发布于 12-18 17:38）
-  - 简介：Livo要做仿生大脑。
-- [谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权](https://www.qbitai.com/2026/12/517864.html) — 来源：量子位（发布于 12-18 17:32）
-  - 简介：还是算力的问题
-- [Meta’s massive AI data center is putting Congress’ new permitting law to the test](https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law) — 来源：The Verge AI（发布于 12-18 10:01）
-  - 简介：To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious examp
-- [L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费](https://www.qbitai.com/2026/12/517852.html) — 来源：量子位（发布于 12-18 08:55）
-  - 简介：还能兼容92号汽油
-- [Signal’s Meredith Whittaker warns AI could end private messaging within two years](https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption) — 来源：The Verge AI（发布于 12-17 23:00）
-  - 简介：Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredi
-- [Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’](https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/) — 来源：TechCrunch AI（发布于 12-17 22:30）
-  - 简介：Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed bl
-- [Who’s responsible for what an AI agent does with your money? No one’s sure](https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law) — 来源：The Verge AI（发布于 12-17 21:30）
-  - 简介：Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give 
-- [推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API](https://www.qbitai.com/2026/12/517829.html) — 来源：量子位（发布于 12-17 19:50）
-  - 简介：跨本体跨任务零样本泛化
+- [FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/) — 来源：TechCrunch AI（发布于 12-20 04:43）
+  - 简介：An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his col
+- [清华数学系退学转码做3A，他带着1个亿逐梦游戏圈](https://www.qbitai.com/2026/12/518011.html) — 来源：量子位（发布于 12-19 23:59）
+  - 简介：想成为死前发财的游戏界梵高。
+- [The year AI got better, and the backlash got worse](https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review) — 来源：The Verge AI（发布于 12-19 23:00）
+  - 简介：Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And
+- [Anthropic’s guardrails against open science will rapidly increase AI risk](https://www.interconnects.ai/p/anthropics-guardrails-against-open) — 来源：Interconnects（发布于 12-19 22:24）
+  - 简介：Yesterday, Anthropic Co-Founder and Responsible Scaling Officer Sam McCandlish posted an update, expanding on their safeguards on AI research . This i
+- [Of course AI can’t make GTA VI](https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games) — 来源：The Verge AI（发布于 12-19 22:00）
+  - 简介：The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which ha
+- [Our favorite Installer things of 2026](https://www.theverge.com/tech/1059462/best-things-installer-2026) — 来源：The Verge AI（发布于 12-19 21:00）
+  - 简介：Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also
+- [Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap](https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4) — 来源：Ahead of AI（发布于 12-19 20:51）
+  - 简介：In between my longer Ahead of AI articles, I often post shorter write-ups on Substack Notes and other platforms discussing or sharing relatively timel
+- [A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元](https://www.qbitai.com/2026/12/517999.html) — 来源：量子位（发布于 12-19 15:39）
+- [［AINews］ Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod](https://latent.space/p/ainews-gpt-live-1-2/) — 来源：Latent Space（含每天的 AINews：汇总推特、Reddit、Discord 的讨论）（发布于 12-19 14:17）
+  - 简介：Four days ago, we covered Skydive's move from screenshots to continuous screen video and audio for computer use. Competitor models all shipped in the 
+- [AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027](https://www.qbitai.com/2026/12/517993.html) — 来源：量子位（发布于 12-19 08:48）
+  - 简介：从预测结构到设计功能，生命科学迎来关键跃迁
+- [菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明](https://www.qbitai.com/2026/12/517995.html) — 来源：量子位（发布于 12-19 08:44）
+  - 简介：未来数学论文的价值更多体现在叙事上
+- [刚刚，谷歌发布新一代Gemini：为并行开发而生](https://www.qbitai.com/2026/12/517989.html) — 来源：量子位（发布于 12-19 08:38）
+  - 简介：编程成本暴降30%
