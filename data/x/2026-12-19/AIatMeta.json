@@ -1,0 +1,25 @@
+{
+ "page": "https://x.com/AIatMeta",
+ "collected_at": "2026-12-19T13:34:12.901Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2134035004175028414",
+   "url": "https://x.com/AIatMeta/status/2134035004175028414",
+   "author": "AIatMeta",
+   "name": "AI at Meta",
+   "time": "2026-12-18T21:16:08.000Z",
+   "text": "Today we’re releasing Muse Glimmer 1.5, our 30B open-weights model that delivers best-in-class agentic and coding performance. You can run it locally on a supported Mac or PC with a single consumer GPU.\n\nMuse Glimmer 1.5 is built on the same efficient architecture of Muse Glimmer",
+   "likes": 13126,
+   "reposts": 2149,
+   "replies": 534,
+   "views": 0,
+   "context": "Pinned",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

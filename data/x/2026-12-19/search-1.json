@@ -1,0 +1,27 @@
+{
+ "page": "https://x.com/search?q=url%3Aarxiv.org%20min_faves%3A100%20-filter%3Areplies%20since%3A2026-12-18&src=typed_query",
+ "collected_at": "2026-12-20T13:08:55.786Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2134197350797349175",
+   "url": "https://x.com/erwincoumans/status/2134197350797349175",
+   "author": "erwincoumans",
+   "name": "Erwin Coumans",
+   "time": "2026-12-19T08:01:14.000Z",
+   "text": "Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics\n\nhttps://\narxiv.org/abs/2612.29337\nBullet 4 and Metamorphysics will be available in a few days. Until then [1/2]",
+   "likes": 440,
+   "reposts": 47,
+   "replies": 19,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "arxiv.org Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics Metamorphysics (MMP) is a GPU physics engine for real-to-sim modeling, policy training in simulation and sim-to-real transfer.",
+   "links": [
+    "https:// arxiv.org/abs/2612.29337"
+   ]
+  }
+ ]
+}

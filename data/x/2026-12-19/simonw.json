@@ -1,0 +1,57 @@
+{
+ "page": "https://x.com/simonw",
+ "collected_at": "2026-12-19T13:37:54.399Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2134067269777203419",
+   "url": "https://x.com/simonw/status/2134067269777203419",
+   "author": "simonw",
+   "name": "Simon Willison",
+   "time": "2026-12-18T23:24:20.000Z",
+   "text": "Two new plugins for today's Datasette video - datasette-import-from-url lets you import CSV/JSON from a URL to create a table, and datasette-open-data-search provides search over government open data portals to find URLs to import!",
+   "likes": 44,
+   "reposts": 3,
+   "replies": 53,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "Search open data portals and import data into Datasette",
+   "links": []
+  },
+  {
+   "id": "2134046787157827963",
+   "url": "https://x.com/simonw/status/2134046787157827963",
+   "author": "simonw",
+   "name": "Simon Willison",
+   "time": "2026-12-18T22:02:57.000Z",
+   "text": "Friendly reminder that today is the deadline for submitting your proposals for talks, workshops, and posters for PyCon US 2027 (May 12-18, in Long Beach, California)",
+   "likes": 45,
+   "reposts": 5,
+   "replies": 5,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "Proposal Guidelines",
+   "links": []
+  },
+  {
+   "id": "2134067549440708722",
+   "url": "https://x.com/simonw/status/2134067549440708722",
+   "author": "simonw",
+   "name": "Simon Willison",
+   "time": "2026-12-18T23:25:27.000Z",
+   "text": "... oops, it's tomorrow, not today!\n\nAt least I got the day wrong in a way that gives you an extra day to get them in",
+   "likes": 8,
+   "reposts": 0,
+   "replies": 1,
+   "views": 0,
+   "context": "",
+   "quoted": "Tomorrow, right? \"December 19, 2026 — Call For Proposals Closes\"",
+   "card": "",
+   "links": []
+  }
+ ]
+}

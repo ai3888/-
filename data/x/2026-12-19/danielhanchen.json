@@ -1,0 +1,25 @@
+{
+ "page": "https://x.com/danielhanchen",
+ "collected_at": "2026-12-19T13:38:01.375Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 4,
+ "posts": [
+  {
+   "id": "2134072111715229783",
+   "url": "https://x.com/danielhanchen/status/2134072111715229783",
+   "author": "danielhanchen",
+   "name": "Daniel Han",
+   "time": "2026-12-18T23:43:35.000Z",
+   "text": "We made some Unsloth quants for Muse Glimmer 1.5 - UD-Q4_K_XL is a 99.9% lossless conversion of INT4 QAT & NVFP4 is exact minus embds\n\nINT4 stores (q + offset)*s with F16 scales & offsets. llama.cpp's Q4_K stores d*sc*q - (dmin*m) & () isn't precise, so we had to argmin search it",
+   "likes": 321,
+   "reposts": 19,
+   "replies": 13,
+   "views": 0,
+   "context": "",
+   "quoted": "Meta Muse Glimmer 1.5 can now run locally on 17GB RAM! At only 30B parameters, Muse Glimmer 1.5 is the strongest model under 95B, scoring 34.9 on Terminal-Bench 4.1. Run and train faster via Unsloth. GGUF: https:// huggingface.co/unsloth/Muse-G limmer-1.5-30B-GGUF … Guide: https:// unsloth.ai/docs/models/mu se-glimmer …",
+   "card": "",
+   "links": []
+  }
+ ]
+}

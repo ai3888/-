@@ -1,0 +1,77 @@
+{
+ "page": "https://x.com/GoogleResearch",
+ "collected_at": "2026-12-19T13:33:57.870Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 5,
+ "posts": [
+  {
+   "id": "2134052984535548066",
+   "url": "https://x.com/GoogleResearch/status/2134052984535548066",
+   "author": "GoogleResearch",
+   "name": "Google Research",
+   "time": "2026-12-18T22:27:34.000Z",
+   "text": "Our evaluation of the European Commission’s search data sharing mandate shows severe privacy risks for millions in Europe. Safe data sharing requires established, peer-reviewed frameworks tested as AI evolves—we encourage the research community to engage:",
+   "likes": 350,
+   "reposts": 73,
+   "replies": 11,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "research.google Why Europe’s search data sharing mandate puts users’ privacy at risk",
+   "links": []
+  },
+  {
+   "id": "2134028782784922029",
+   "url": "https://x.com/GoogleResearch/status/2134028782784922029",
+   "author": "GoogleResearch",
+   "name": "Google Research",
+   "time": "2026-12-18T20:51:24.000Z",
+   "text": "As AI plays a growing role in mathematical research—increasingly contributing to open problems across the field—we share several recent milestones across number theory, algorithmic economics, game theory, learning theory, combinatorics, and complexity: \nhttps://\ngoo.gle/4lExzbB",
+   "likes": 535,
+   "reposts": 70,
+   "replies": 16,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// goo.gle/4lExzbB"
+   ]
+  },
+  {
+   "id": "2133971515557458158",
+   "url": "https://x.com/GoogleResearch/status/2133971515557458158",
+   "author": "GoogleResearch",
+   "name": "Google Research",
+   "time": "2026-12-18T17:03:51.000Z",
+   "text": "Introducing Model Specializer, an experimental autonomous agent system that helps domain experts customize foundation models. Read the blog to see how it improved performance in 76% of runs across core benchmarks. More: \nhttps://\ngoo.gle/4D7NvZT",
+   "likes": 1541,
+   "reposts": 152,
+   "replies": 25,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// goo.gle/4D7NvZT"
+   ]
+  },
+  {
+   "id": "2133961564793590098",
+   "url": "https://x.com/GoogleResearch/status/2133961564793590098",
+   "author": "GoogleResearch",
+   "name": "Google Research",
+   "time": "2026-12-18T16:24:18.000Z",
+   "text": "As research output accelerates, verification is one of science's biggest bottlenecks.\n\nIn this episode of the Google Research Podcast, \n@sineadbovell\n & researcher Rajesh Jayaram break down Deep Review — a model harness built to catch math errors, logical gaps & hidden issues",
+   "likes": 94,
+   "reposts": 14,
+   "replies": 2,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

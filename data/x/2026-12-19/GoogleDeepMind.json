@@ -1,0 +1,41 @@
+{
+ "page": "https://x.com/GoogleDeepMind",
+ "collected_at": "2026-12-19T13:33:48.616Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2133963958016999919",
+   "url": "https://x.com/GoogleDeepMind/status/2133963958016999919",
+   "author": "GoogleDeepMind",
+   "name": "Google DeepMind",
+   "time": "2026-12-18T16:33:49.000Z",
+   "text": "We’re dropping Gemini Helium.\n\nBuilt for speed and efficiency, it brings best-in-class intelligence across coding, reasoning, and complex workflows.",
+   "likes": 13901,
+   "reposts": 2022,
+   "replies": 490,
+   "views": 0,
+   "context": "Pinned",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2134045838598893973",
+   "url": "https://x.com/GoogleDeepMind/status/2134045838598893973",
+   "author": "GoogleDeepMind",
+   "name": "Google DeepMind",
+   "time": "2026-12-18T21:59:11.000Z",
+   "text": "The pelican has a QA team now.\n\n25 Gemini Helium subagents in Google \n@Antigravity\n played this game and flagged bugs for Gemini Neon to fix.",
+   "likes": 757,
+   "reposts": 93,
+   "replies": 138,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

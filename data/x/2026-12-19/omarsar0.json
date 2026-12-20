@@ -1,0 +1,73 @@
+{
+ "page": "https://x.com/omarsar0",
+ "collected_at": "2026-12-19T13:37:47.265Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2133937010389700647",
+   "url": "https://x.com/omarsar0/status/2133937010389700647",
+   "author": "omarsar0",
+   "name": "elvis",
+   "time": "2026-12-18T14:46:44.000Z",
+   "text": "",
+   "likes": 77,
+   "reposts": 16,
+   "replies": 14,
+   "views": 0,
+   "context": "Pinned",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2133977987771199878",
+   "url": "https://x.com/omarsar0/status/2133977987771199878",
+   "author": "omarsar0",
+   "name": "elvis",
+   "time": "2026-12-18T17:29:34.000Z",
+   "text": "Naive agent swarms can make strong models worse.\n\nCool release by \n@capydotai\n on agent swarms, along with an interesting report.\n\nThey find that coordination is a bottleneck. They fix it with structured coordination and good verifiers.",
+   "likes": 35,
+   "reposts": 8,
+   "replies": 17,
+   "views": 0,
+   "context": "",
+   "quoted": "One coding agent can't audit hundreds of open-source repos and prove 1000 real vulnerabilities with working exploits. To pull that off, we rebuilt the coding harness for true multiplayer agent swarms, and we're releasing it today: Capy Swarms • 400x faster shared state than",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2133944381535387959",
+   "url": "https://x.com/omarsar0/status/2133944381535387959",
+   "author": "omarsar0",
+   "name": "elvis",
+   "time": "2026-12-18T15:16:01.000Z",
+   "text": "Recommended paper from Cambridge and Google.\n\n(bookmark it)\n\nThere is still a huge debate about whether to use a single-agent vs. multi-agent system. This is a fascinating research question.\n\nThis work finds that with equal test-time compute on Sonnet 5 and Gemini 3.8 Flash, an",
+   "likes": 129,
+   "reposts": 27,
+   "replies": 45,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2133938421370392947",
+   "url": "https://x.com/omarsar0/status/2133938421370392947",
+   "author": "omarsar0",
+   "name": "elvis",
+   "time": "2026-12-18T14:52:20.000Z",
+   "text": "When you work with agents on long-horizon problems, memory can go stale very easily. I wrote a bit about a solution you can use to address this.",
+   "likes": 65,
+   "reposts": 3,
+   "replies": 17,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

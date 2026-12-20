@@ -1,0 +1,43 @@
+{
+ "page": "https://x.com/search?q=url%3Ahuggingface.co%20min_faves%3A100%20-filter%3Areplies%20since%3A2026-12-18&src=typed_query",
+ "collected_at": "2026-12-20T13:09:04.498Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 9,
+ "posts": [
+  {
+   "id": "2134296192712597899",
+   "url": "https://x.com/linbai489068/status/2134296192712597899",
+   "author": "linbai489068",
+   "name": "iOS软件限免",
+   "time": "2026-12-19T14:34:00.000Z",
+   "text": "Holy shit! Muse's local version is here!!\n\nOver 50,000 people have already downloaded it. No censorship, no restrictions—it answers any question without refusing",
+   "likes": 593,
+   "reposts": 99,
+   "replies": 32,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF · Hugging Face",
+   "links": []
+  },
+  {
+   "id": "2134404964839567413",
+   "url": "https://x.com/MiaAI_lab/status/2134404964839567413",
+   "author": "MiaAI_lab",
+   "name": "Mia",
+   "time": "2026-12-19T21:46:13.000Z",
+   "text": "Two of my DeepSeek V4.1 Flash 1214 quants are in the top trending in the model's Quantizations page on HuggingFace.\n\n\nhttps://\nhuggingface.co/models?other=b\nase_model:quantized:deepseek-ai%2FDeepSeek-V4.1-Flash-1214&sort=trending\n…",
+   "likes": 266,
+   "reposts": 11,
+   "replies": 22,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/models?other=b ase_model:quantized:deepseek-ai%2FDeepSeek-V4.1-Flash-1214&sort=trending …"
+   ]
+  }
+ ]
+}

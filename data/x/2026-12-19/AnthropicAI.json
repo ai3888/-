@@ -1,0 +1,41 @@
+{
+ "page": "https://x.com/AnthropicAI",
+ "collected_at": "2026-12-19T13:33:33.176Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2133985631860846733",
+   "url": "https://x.com/AnthropicAI/status/2133985631860846733",
+   "author": "AnthropicAI",
+   "name": "Anthropic",
+   "time": "2026-12-18T17:59:56.000Z",
+   "text": "We’ve updated FlashProve, our prototype for provable inference—a tool to help verify that a model provider is running the model it says it is. It’s up to 30x more efficient, can prove that safeguards were applied, and can keep model architecture private.",
+   "likes": 4738,
+   "reposts": 588,
+   "replies": 421,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "Progress on FlashProve: New features and improved efficiency",
+   "links": []
+  },
+  {
+   "id": "2133985633127514548",
+   "url": "https://x.com/AnthropicAI/status/2133985633127514548",
+   "author": "AnthropicAI",
+   "name": "Anthropic",
+   "time": "2026-12-18T17:59:57.000Z",
+   "text": "Find the open-source research prototype here:",
+   "likes": 392,
+   "reposts": 20,
+   "replies": 23,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "GitHub - anthropics/FlashProve: A research prototype for zero-knowledge proofs of AI inference. Not...",
+   "links": []
+  }
+ ]
+}

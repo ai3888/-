@@ -1,0 +1,59 @@
+{
+ "page": "https://x.com/dotey",
+ "collected_at": "2026-12-20T13:08:48.698Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 7,
+ "posts": [
+  {
+   "id": "2134531631582941345",
+   "url": "https://x.com/dotey/status/2134531631582941345",
+   "author": "dotey",
+   "name": "宝玉",
+   "time": "2026-12-20T06:09:33.000Z",
+   "text": "Looking at the comparison between this C++ 3D video and Sora’s official promotional video from back then, it’s already very close. If we can eventually produce high-quality videos through code without having to gamble on random results, that could unlock many video production use",
+   "likes": 98,
+   "reposts": 24,
+   "replies": 111,
+   "views": 0,
+   "context": "",
+   "quoted": "They tried to kill it but we brought it back - with Astra 6.3 & C++ we now have Sora at home",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2134211770386407852",
+   "url": "https://x.com/dotey/status/2134211770386407852",
+   "author": "dotey",
+   "name": "宝玉",
+   "time": "2026-12-19T08:58:32.000Z",
+   "text": "The smarter models get, the longer tasks take. This article from Claude Devs explains how we need to adjust the way we work with models as they get smarter.\n\nThe most fundamental change is to stop relying on prompts. You no longer need to add lots of instructions like “must…” or",
+   "likes": 286,
+   "reposts": 66,
+   "replies": 149,
+   "views": 0,
+   "context": "",
+   "quoted": "As the models get better and sessions run much longer, the way we work with them in Claude Code changes too. We've written a deep dive on what that looks like in practice, and how to set up your repo so you can trust the work you get back. https:// claude.dev/blog/rethinkin g-claude-code-best-practices/ …",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2134194673623224419",
+   "url": "https://x.com/dotey/status/2134194673623224419",
+   "author": "dotey",
+   "name": "宝玉",
+   "time": "2026-12-19T07:50:36.000Z",
+   "text": "I had GPT 6.3 Astra analyze this video and build a Cutroom prototype. Demo link: \nhttps://\nopenartifacts.net/a/llilpd7lcn1w\nnl88gdl2\n…\n\nOpenAI has made Cutroom, its in-house collaborative video editing tool, public internally. Watching the full demo, its design is very different from the common “one person",
+   "likes": 105,
+   "reposts": 16,
+   "replies": 56,
+   "views": 0,
+   "context": "",
+   "quoted": "I'm excited to finally talk about Cutroom, the internal tool I built for my team at OpenAI to automate video editing. We have a very cool video feedback loop that gets reviews back to the original editor session via my dot. Check out this video that explains how it works!",
+   "card": "",
+   "links": [
+    "https:// openartifacts.net/a/llilpd7lcn1w nl88gdl2 …"
+   ]
+  }
+ ]
+}
