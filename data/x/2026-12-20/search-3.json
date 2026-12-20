@@ -1,0 +1,127 @@
+{
+ "page": "https://x.com/search?q=url%3Agithub.com%20(LLM%20OR%20agent%20OR%20model%20OR%20inference%20OR%20training)%20min_faves%3A200%20-filter%3Areplies%20since%3A2026-12-19&src=typed_query",
+ "collected_at": "2026-12-20T13:39:25.953Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2134268463031955750",
+   "url": "https://x.com/0x_meden/status/2134268463031955750",
+   "author": "0x_meden",
+   "name": "Martin",
+   "time": "2026-12-19T12:43:49.000Z",
+   "text": "14 repos that make your AI agent way better at robotics:\n\n1. \nhttps://\ngithub.com/robotmcp/ros-m\ncp-server\n…\n2. \nhttps://\ngithub.com/arpitg1304/rob\notics-agent-skills\n…\n3. \nhttps://\ngithub.com/BerkeleyAutoma\ntion/Berkeley-Agentic-Robotics-Toolkit\n…\n4. \nhttps://\ngithub.com/huggingface/le\nrobot\n…\n5. \nhttps://\ngithub.com/google-deepmin\nd/mujoco\n…\n6. \nhttps://\ngithub.com/google-deepmin\nd/mujoco_menagerie\n…\n7. \nhttps://\ngithub.com/Genesis-Embodi\ned-AI/genesis-world\n…\n8. \nhttps://\ngithub.com/isaac-sim/Isaa\ncLab\n…\n9.",
+   "likes": 958,
+   "reposts": 125,
+   "replies": 14,
+   "views": 0,
+   "context": "",
+   "quoted": "z 1. 6-axis arm 2. 7-axis arm 3. SCARA 4. cartesian gantry 5. cylindrical arm 6. polar arm 7. palletizing arm 8. delta robot 9. stewart platform 10. five-bar arm 11. cable robot 12. surgical arm 13. continuum arm 14. dual-arm robot 15. mobile manipulator save this for later x.com/0x_meden/statu…",
+   "card": "",
+   "links": [
+    "https:// github.com/robotmcp/ros-m cp-server …",
+    "https:// github.com/arpitg1304/rob otics-agent-skills …",
+    "https:// github.com/BerkeleyAutoma tion/Berkeley-Agentic-Robotics-Toolkit …",
+    "https:// github.com/huggingface/le robot …",
+    "https:// github.com/google-deepmin d/mujoco …",
+    "https:// github.com/google-deepmin d/mujoco_menagerie …",
+    "https:// github.com/Genesis-Embodi ed-AI/genesis-world …",
+    "https:// github.com/isaac-sim/Isaa cLab …"
+   ]
+  },
+  {
+   "id": "2134425469118452122",
+   "url": "https://x.com/Ethanm876/status/2134425469118452122",
+   "author": "Ethanm876",
+   "name": "Ethan",
+   "time": "2026-12-19T23:07:42.000Z",
+   "text": "14 repos that teach your AI agent motion \n\n1. \nhttps://\ngithub.com/flohoeller/aff…\n2. \nhttps://\ngithub.com/airbnb/lottie-…\n3. \nhttps://\ngithub.com/motion-canvas/…\n4. \nhttps://\ngithub.com/juliangarnier/…\n5. \nhttps://\ngithub.com/mattdesl/gifenc\n6. \nhttps://\ngithub.com/remotion-dev/s…\n7. \nhttps://\ngithub.com/konvajs/konva\n8. \nhttps://\ngithub.com/franciscop/ola\n9.",
+   "likes": 292,
+   "reposts": 37,
+   "replies": 10,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// github.com/flohoeller/aff",
+    "https:// github.com/airbnb/lottie-",
+    "https:// github.com/motion-canvas/",
+    "https:// github.com/juliangarnier/",
+    "https:// github.com/mattdesl/gifenc",
+    "https:// github.com/remotion-dev/s",
+    "https:// github.com/konvajs/konva",
+    "https:// github.com/franciscop/ola"
+   ]
+  },
+  {
+   "id": "2134576540105224539",
+   "url": "https://x.com/hgg1668/status/2134576540105224539",
+   "author": "hgg1668",
+   "name": "陈跑跑",
+   "time": "2026-12-20T09:08:00.000Z",
+   "text": "Muse just got another massive boost from the official team! \n\nThis time, the official Skill team stepped in: OpenAI open-sourced all 12 free Skills in one go.\n\n ① skill-creator｜Build your own skills  \nWhatever skill you’re missing, just have it learn on the fly and whip one",
+   "likes": 247,
+   "reposts": 20,
+   "replies": 33,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "GitHub - openai/skills: Skills Catalog for Codex",
+   "links": []
+  },
+  {
+   "id": "2134363546725032447",
+   "url": "https://x.com/Folke/status/2134363546725032447",
+   "author": "Folke",
+   "name": "Folke Lemaitre",
+   "time": "2026-12-19T19:01:38.000Z",
+   "text": "Finally ready to share zaly, my new coding agent. Instantly resume huge sessions, TypeScript plugins, beautiful native terminal UI, MCP code mode, and so much more. Check it out!  \nhttps://\ngithub.com/folke/zaly #zaly #beta",
+   "likes": 351,
+   "reposts": 25,
+   "replies": 21,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// github.com/folke/zaly"
+   ]
+  },
+  {
+   "id": "2134291575798718647",
+   "url": "https://x.com/hervenivon/status/2134291575798718647",
+   "author": "hervenivon",
+   "name": "Hervé Nivon",
+   "time": "2026-12-19T14:15:39.000Z",
+   "text": "We just open-sourced an entire 3D studio.\n\nThis GitHub repo gives your coding agent 6 departments and 184 skills.\n\n\nhttps://\ngithub.com/scenario-labs/\nskills\n…\n\n 3D OS\n│\n├  Animation\n│ ├  Rigging Any Character\n│ └  Motion From a Video\n│\n├  Art\n│ ├  Previs and Storyboards\n│ └",
+   "likes": 622,
+   "reposts": 85,
+   "replies": 9,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// github.com/scenario-labs/ skills …"
+   ]
+  },
+  {
+   "id": "2134244854364610635",
+   "url": "https://x.com/Miduowa/status/2134244854364610635",
+   "author": "Miduowa",
+   "name": "Midudu˚",
+   "time": "2026-12-19T11:10:00.000Z",
+   "text": "Holy shit!!! Turns out Muse can learn on its own, review its own performance, and evolve on its own!!!\n\nI rounded up 6 hidden-gem GitHub projects that can make Muse smarter the more you use it. Babes, save this post!!!\n\n ① find-skills｜Find skills on its own\nIf it’s missing",
+   "likes": 446,
+   "reposts": 42,
+   "replies": 44,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "skills/skills/find-skills at main · vercel-labs/skills",
+   "links": []
+  }
+ ]
+}

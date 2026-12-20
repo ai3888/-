@@ -1,0 +1,41 @@
+{
+ "page": "https://x.com/fchollet",
+ "collected_at": "2026-12-20T13:33:16.465Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 9,
+ "posts": [
+  {
+   "id": "2134357743981191201",
+   "url": "https://x.com/fchollet/status/2134357743981191201",
+   "author": "fchollet",
+   "name": "François Chollet",
+   "time": "2026-12-19T18:38:35.000Z",
+   "text": "Russia is waging a war of aggression against Europe (no need to call it \"hybrid\", it's a war). Russia is truly the cancer of the world",
+   "likes": 691,
+   "reposts": 74,
+   "replies": 110,
+   "views": 0,
+   "context": "",
+   "quoted": "Another critical node in France’s (and Europe’s) defence supply chain is burning this morning. Safran Landing Systems in Molsheim — a major Seveso high-risk site that builds and maintains the landing gear for France’s Rafales fleet, A400M, A330 tankers and other aircraft is",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2134320626232123636",
+   "url": "https://x.com/fchollet/status/2134320626232123636",
+   "author": "fchollet",
+   "name": "François Chollet",
+   "time": "2026-12-19T16:11:05.000Z",
+   "text": "Anthropic was built on JAX (for a long time they were the #1 JAX user by compute spend), on the Transformer architecture, on a decade of open publishing. Don't forget that the frontier stands on the shoulders of giants.",
+   "likes": 6007,
+   "reposts": 536,
+   "replies": 140,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

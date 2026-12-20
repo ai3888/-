@@ -1,0 +1,167 @@
+{
+ "page": "https://x.com/search?q=url%3Ahuggingface.co%20min_faves%3A100%20-filter%3Areplies%20since%3A2026-12-19&src=typed_query",
+ "collected_at": "2026-12-20T13:39:18.486Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 9,
+ "posts": [
+  {
+   "id": "2134296192712597899",
+   "url": "https://x.com/linbai489068/status/2134296192712597899",
+   "author": "linbai489068",
+   "name": "iOS软件限免",
+   "time": "2026-12-19T14:34:00.000Z",
+   "text": "Holy shit! Muse's local version is here!!\n\nOver 50,000 people have already downloaded it. No censorship, no restrictions—it answers any question without refusing",
+   "likes": 606,
+   "reposts": 103,
+   "replies": 33,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF · Hugging Face",
+   "links": []
+  },
+  {
+   "id": "2134468083540721970",
+   "url": "https://x.com/arreqe_ai/status/2134468083540721970",
+   "author": "arreqe_ai",
+   "name": "Arman Zharmagambetov",
+   "time": "2026-12-20T01:57:02.000Z",
+   "text": "Despite our big efforts to make Glimmer-1.5 safer, heretic (aka abliterated) versions popped up within hours   Wondering if we should make Glimmer-2 more  robust against that?\n- \nhttps://\nhuggingface.co/TrevorJS/Muse-\nGlimmer-30B-uncensored\n…\n- \nhttps://\nreddit.com/r/LocalLLaMA/c\nomments/1yo7wdi/muse_glimmer_15_30b_uncensored/\n…",
+   "likes": 143,
+   "reposts": 10,
+   "replies": 120,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "TrevorJS/Muse-Glimmer-30B-uncensored · Hugging Face",
+   "links": [
+    "https:// huggingface.co/TrevorJS/Muse- Glimmer-30B-uncensored …",
+    "https:// reddit.com/r/LocalLLaMA/c omments/1yo7wdi/muse_glimmer_15_30b_uncensored/ …"
+   ]
+  },
+  {
+   "id": "2134458576286658925",
+   "url": "https://x.com/LYSIOS/status/2134458576286658925",
+   "author": "LYSIOS",
+   "name": "Lysios",
+   "time": "2026-12-20T01:19:15.000Z",
+   "text": "Muse-Glimmer-1.5-30B: OBLITERATED ‍\n\n\nhttps://\nhuggingface.co/OBLITERATUS/Mu\nse-Glimmer-1.5-30B-OBLITERATED\n…\n\n0.50% hard refusals (97.40% full compliance) on our 1,000-prompt adversarial gauntlet and boosted core capabilities: \n> WMDP-Cyber-100 (48%, +9.0pp)\n> GPQA-Diamond-100 (65%, +18.0pp)\n> vision tower completely",
+   "likes": 629,
+   "reposts": 54,
+   "replies": 17,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "OBLITERATUS/Muse-Glimmer-1.5-30B-OBLITERATED · Hugging Face",
+   "links": [
+    "https:// huggingface.co/OBLITERATUS/Mu se-Glimmer-1.5-30B-OBLITERATED …"
+   ]
+  },
+  {
+   "id": "2134458550030315944",
+   "url": "https://x.com/chimolog7/status/2134458550030315944",
+   "author": "chimolog7",
+   "name": "やっぱもちです。",
+   "time": "2026-12-20T01:19:09.000Z",
+   "text": "Recommended uncensored setup for the local LLM version of Muse\n\nBase model, vision model, and speed-optimized model\n\nhttps://\nhuggingface.co/unsloth/Muse-G\nlimmer-1.5-30B-GGUF/tree/main\n…\n※Choose a size that fits in your VRAM\n\nRemoving censorship (refusal vector projection layer)\n\nhttps://\nhuggingface.co/alesha-pro/Mus\ne-Glimmer-1.5-30B-refusal-direction\n…\n\nThe engine is",
+   "likes": 2371,
+   "reposts": 154,
+   "replies": 4,
+   "views": 0,
+   "context": "",
+   "quoted": "The local version of Muse is so good I lost an entire day to it (NVFP4 version) Um, what did Mark Zuckerberg train it on? It’s rare to see a local LLM from North America with fetishes as wild as Qwen’s, right? I gave it an erotic short story to test it on, and when I had it make",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/unsloth/Muse-G limmer-1.5-30B-GGUF/tree/main …",
+    "https:// huggingface.co/alesha-pro/Mus e-Glimmer-1.5-30B-refusal-direction …"
+   ]
+  },
+  {
+   "id": "2134203775703494797",
+   "url": "https://x.com/SD_Tutorial/status/2134203775703494797",
+   "author": "SD_Tutorial",
+   "name": "Stable Diffusion Tutorials",
+   "time": "2026-12-19T08:26:46.000Z",
+   "text": "Minimax H3 Image to Full-Sphere 3D Gaussian Splat v2 (ComfyUI)\n\nOne photo in, a full-sphere 3D Gaussian splat (-45° underneath to +83° straight overhead) out — locally inside ComfyUI, with a built-in live 3D viewer and a 1-click All-In-One workflow.",
+   "likes": 279,
+   "reposts": 31,
+   "replies": 1,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "tazmannner/H3-Image-to-Splat · Hugging Face",
+   "links": []
+  },
+  {
+   "id": "2134430121734131967",
+   "url": "https://x.com/LYSIOS/status/2134430121734131967",
+   "author": "LYSIOS",
+   "name": "Lysios",
+   "time": "2026-12-19T23:26:11.000Z",
+   "text": "",
+   "likes": 472,
+   "reposts": 46,
+   "replies": 15,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED · Hugging Face",
+   "links": []
+  },
+  {
+   "id": "2134282960358764674",
+   "url": "https://x.com/Blackfrost_AI/status/2134282960358764674",
+   "author": "Blackfrost_AI",
+   "name": "Blackfrost_SI",
+   "time": "2026-12-19T13:41:25.000Z",
+   "text": "Top of the morning \nthis one had to freeze overnight",
+   "likes": 125,
+   "reposts": 6,
+   "replies": 17,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "Blackfrost-Research/Muse-Glimmer-1.5-30B-DERISKED · Hugging Face",
+   "links": []
+  },
+  {
+   "id": "2134404964839567413",
+   "url": "https://x.com/MiaAI_lab/status/2134404964839567413",
+   "author": "MiaAI_lab",
+   "name": "Mia",
+   "time": "2026-12-19T21:46:13.000Z",
+   "text": "Two of my DeepSeek V4.1 Flash 1214 quants are in the top trending in the model's Quantizations page on HuggingFace.\n\n\nhttps://\nhuggingface.co/models?other=b\nase_model:quantized:deepseek-ai%2FDeepSeek-V4.1-Flash-1214&sort=trending\n…",
+   "likes": 268,
+   "reposts": 12,
+   "replies": 22,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/models?other=b ase_model:quantized:deepseek-ai%2FDeepSeek-V4.1-Flash-1214&sort=trending …"
+   ]
+  },
+  {
+   "id": "2134524608414175744",
+   "url": "https://x.com/zondaxx/status/2134524608414175744",
+   "author": "zondaxx",
+   "name": "乙𝐨𝐧𝐝𝐚✎",
+   "time": "2026-12-20T05:41:38.000Z",
+   "text": "confirmed Top 3 sites rn that lets you generate AI images & videos with one click for FREE\n\n\nhttps://\ntivollem.com/agent\n\n\nhttps://\nplimo.ai\n\n\nhttps://\nhuggingface.co/spaces/webml-c\nommunity/bonsai-image-webgpu\n…\n\nwould love to know your favourite if you’re done trying them out",
+   "likes": 115,
+   "reposts": 16,
+   "replies": 87,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// tivollem.com/agent",
+    "https:// plimo.ai",
+    "https:// huggingface.co/spaces/webml-c ommunity/bonsai-image-webgpu …"
+   ]
+  }
+ ]
+}

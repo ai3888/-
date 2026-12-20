@@ -1,0 +1,97 @@
+{
+ "page": "https://x.com/search?q=url%3Aarxiv.org%20min_faves%3A100%20-filter%3Areplies%20since%3A2026-12-19&src=typed_query",
+ "collected_at": "2026-12-20T13:39:10.895Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 5,
+ "posts": [
+  {
+   "id": "2134197350797349175",
+   "url": "https://x.com/erwincoumans/status/2134197350797349175",
+   "author": "erwincoumans",
+   "name": "Erwin Coumans",
+   "time": "2026-12-19T08:01:14.000Z",
+   "text": "Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics\n\nhttps://\narxiv.org/abs/2612.29337\nBullet 4 and Metamorphysics will be available in a few days. Until then [1/2]",
+   "likes": 442,
+   "reposts": 47,
+   "replies": 19,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "arxiv.org Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics Metamorphysics (MMP) is a GPU physics engine for real-to-sim modeling, policy training in simulation and sim-to-real transfer.",
+   "links": [
+    "https:// arxiv.org/abs/2612.29337"
+   ]
+  },
+  {
+   "id": "2134320974652997768",
+   "url": "https://x.com/LiuZiyin10/status/2134320974652997768",
+   "author": "LiuZiyin10",
+   "name": "Liu Ziyin",
+   "time": "2026-12-19T16:12:28.000Z",
+   "text": "In a recent neurips 2026 paper, we proved that the learning dynamics of a broad class of learning algorithms can be universally characterized as transitions between different topological phases, just like physical matter.",
+   "likes": 448,
+   "reposts": 65,
+   "replies": 9,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "arxiv.org Topological Invariance and Breakdown in Learning We prove that for a broad class of permutation-equivariant learning rules (including SGD, Adam, and others), the training process induces a b",
+   "links": []
+  },
+  {
+   "id": "2134410843601465669",
+   "url": "https://x.com/FrnkNlsn/status/2134410843601465669",
+   "author": "FrnkNlsn",
+   "name": "Frank Nielsen",
+   "time": "2026-12-19T22:09:35.000Z",
+   "text": "Highly recommended!\n\n\"Painful intelligence: What AI can tell us about human suffering\"\n\n\nhttps://\narxiv.org/abs/2205.15409",
+   "likes": 171,
+   "reposts": 40,
+   "replies": 1,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/abs/2205.15409"
+   ]
+  },
+  {
+   "id": "2134286377714131036",
+   "url": "https://x.com/Riazi_Cafe_en/status/2134286377714131036",
+   "author": "Riazi_Cafe_en",
+   "name": "Math Cafe",
+   "time": "2026-12-19T13:55:00.000Z",
+   "text": "\"Alice's Adventures in a Differentiable Wonderland\" by Simone Scardapane\n\nA primer on designing neural networks: automatic differentiation, convolutions, transformers, graph layers and modern recurrent models, with PyTorch and JAX.\n\narXiv: \nhttps://\narxiv.org/abs/2404.17625",
+   "likes": 277,
+   "reposts": 42,
+   "replies": 0,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/abs/2404.17625"
+   ]
+  },
+  {
+   "id": "2134326948629545006",
+   "url": "https://x.com/girlb0ssk/status/2134326948629545006",
+   "author": "girlb0ssk",
+   "name": "brooke",
+   "time": "2026-12-19T16:36:13.000Z",
+   "text": "no cube planets conclusively discovered yet but there are cube stars \nhttps://\narxiv.org/pdf/2303.16915\nv1\n…",
+   "likes": 231,
+   "reposts": 11,
+   "replies": 6,
+   "views": 0,
+   "context": "",
+   "quoted": "Going to start feeding Claude all kinds of stupid astronomy ideas so when Claude Conjecture Astronomy comes out it’s all stuff like “what if there’s a cube planet?”",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/pdf/2303.16915 v1 …"
+   ]
+  }
+ ]
+}

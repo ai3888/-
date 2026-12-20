@@ -1,0 +1,57 @@
+{
+ "page": "https://x.com/omarsar0",
+ "collected_at": "2026-12-20T13:39:44.013Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 5,
+ "posts": [
+  {
+   "id": "2134298730689917225",
+   "url": "https://x.com/omarsar0/status/2134298730689917225",
+   "author": "omarsar0",
+   "name": "elvis",
+   "time": "2026-12-19T14:44:05.000Z",
+   "text": "The more time passes, the more obvious it becomes that open-source AI is about liberty and safety.   \n\nWe must protect that. And avoid a world where we are forced to use technology aligned with the beliefs of any single company.    \n\nThis affects me directly as an independent AI",
+   "likes": 131,
+   "reposts": 21,
+   "replies": 22,
+   "views": 0,
+   "context": "Pinned",
+   "quoted": "We’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2134456725516226766",
+   "url": "https://x.com/omarsar0/status/2134456725516226766",
+   "author": "omarsar0",
+   "name": "elvis",
+   "time": "2026-12-20T01:11:54.000Z",
+   "text": "At this rate, Claude will just become a bunch of opinionated classifiers. \n\nWho the heck wants to use that kind of AI? LLMs became popular for a reason (i.e., more freedom to produce desirable, personalized, and varied outputs).\n\nAs everything we build becomes more agentic and",
+   "likes": 206,
+   "reposts": 15,
+   "replies": 29,
+   "views": 0,
+   "context": "",
+   "quoted": "We’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2134461433341739415",
+   "url": "https://x.com/omarsar0/status/2134461433341739415",
+   "author": "omarsar0",
+   "name": "elvis",
+   "time": "2026-12-20T01:30:36.000Z",
+   "text": "It's a wrap for me. I have no use for this subscription anymore.",
+   "likes": 43,
+   "reposts": 5,
+   "replies": 3,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}
