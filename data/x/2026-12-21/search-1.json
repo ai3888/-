@@ -1,0 +1,128 @@
+{
+ "page": "https://x.com/search?q=url%3Aarxiv.org%20min_faves%3A100%20-filter%3Areplies%20since%3A2026-12-20&src=typed_query",
+ "collected_at": "2026-12-21T13:36:54.917Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 7,
+ "posts": [
+  {
+   "id": "2134910149210882181",
+   "url": "https://x.com/pascalkwanten/status/2134910149210882181",
+   "author": "pascalkwanten",
+   "name": "∇ₖPascal ∇ₚKw∀nt∃n (∛) (Πασκάλ)",
+   "time": "2026-12-21T07:13:38.000Z",
+   "text": "Arithmetic Tensor Geometry and the Cost of Sharing Information",
+   "likes": 155,
+   "reposts": 26,
+   "replies": 2,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "arxiv.org Arithmetic Tensor Geometry and the Cost of Sharing Information At the corners of a unit equilateral triangle, three people share information over pairwise wires. Sharing one bit among all th",
+   "links": []
+  },
+  {
+   "id": "2134907398292660629",
+   "url": "https://x.com/ThomasVanRiet2/status/2134907398292660629",
+   "author": "ThomasVanRiet2",
+   "name": "Thomas Van Riet",
+   "time": "2026-12-21T07:02:43.000Z",
+   "text": "Houston,  we have a problem",
+   "likes": 494,
+   "reposts": 84,
+   "replies": 19,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "arxiv.org A Frontier de Sitter model in M theory We present an explicit de Sitter model in M theory developed with a frontier OpenAI model. It incorporates key contributions to the human literature fr",
+   "links": []
+  },
+  {
+   "id": "2134902728568774739",
+   "url": "https://x.com/arthurmensch/status/2134902728568774739",
+   "author": "arthurmensch",
+   "name": "Arthur Mensch",
+   "time": "2026-12-21T06:44:09.000Z",
+   "text": "Not a great way for paying back what you learned from others \nhttps://\narxiv.org/abs/2203.15556\n\nWe'll breed cats against your god #lechat #DeClaude",
+   "likes": 9436,
+   "reposts": 1143,
+   "replies": 199,
+   "views": 0,
+   "context": "",
+   "quoted": "We’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/abs/2203.15556"
+   ]
+  },
+  {
+   "id": "2134844510790369562",
+   "url": "https://x.com/Hi_Mrinal/status/2134844510790369562",
+   "author": "Hi_Mrinal",
+   "name": "Mrinal",
+   "time": "2026-12-21T02:52:49.000Z",
+   "text": "a database paper to read and implement \n\n\nhttps://\narxiv.org/pdf/2005.13762",
+   "likes": 202,
+   "reposts": 9,
+   "replies": 3,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/pdf/2005.13762"
+   ]
+  },
+  {
+   "id": "2134881447098057030",
+   "url": "https://x.com/PaoloPMath/status/2134881447098057030",
+   "author": "PaoloPMath",
+   "name": "Paolo Perrone",
+   "time": "2026-12-21T05:19:35.000Z",
+   "text": "A \"category\" is just a monad in matrices, what's the problem?",
+   "likes": 281,
+   "reposts": 53,
+   "replies": 8,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "arxiv.org Category theory meets linear algebra: a generalization of enrichment A category enriched in a monoidal category V with compatible coproducts can be described as a monad in the bicategory of ",
+   "links": []
+  },
+  {
+   "id": "2134716475734946303",
+   "url": "https://x.com/m_jackermeier/status/2134716475734946303",
+   "author": "m_jackermeier",
+   "name": "Mathias Jackermeier",
+   "time": "2026-12-20T18:24:03.000Z",
+   "text": "Excited to share that Jaxolotl has been accepted to #ICLR2027!\n\nWe achieve up to 220x speedups for training generalist RL agents in JAX \n\nThat's 13.4 hours of training reduced to just 3.7 minutes :)\n\n \nhttps://\njaxolotl-rl.github.io\n \nhttps://\narxiv.org/pdf/2609.38065\n\n1/5",
+   "likes": 161,
+   "reposts": 16,
+   "replies": 2,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// jaxolotl-rl.github.io",
+    "https:// arxiv.org/pdf/2609.38065"
+   ]
+  },
+  {
+   "id": "2134651031602782238",
+   "url": "https://x.com/zlatko_minev/status/2134651031602782238",
+   "author": "zlatko_minev",
+   "name": "Zlatko Minev",
+   "time": "2026-12-20T14:04:00.000Z",
+   "text": "What must a real problem look like for a quantum speedup to apply? Colleagues across NVIDIA, Google Quantum AI, Microsoft and academia catalogue 24 candidates and their conditions.",
+   "likes": 108,
+   "reposts": 25,
+   "replies": 5,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "arxiv.org The Compendium of Super-Quadratic Computational Quantum Advantages This compendium presents a structured collection of computational problems with credible prospects for realizing meaningful",
+   "links": []
+  }
+ ]
+}

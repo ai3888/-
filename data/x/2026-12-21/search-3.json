@@ -1,0 +1,152 @@
+{
+ "page": "https://x.com/search?q=url%3Agithub.com%20(LLM%20OR%20agent%20OR%20model%20OR%20inference%20OR%20training)%20min_faves%3A200%20-filter%3Areplies%20since%3A2026-12-20&src=typed_query",
+ "collected_at": "2026-12-21T13:37:10.726Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 8,
+ "posts": [
+  {
+   "id": "2134919522390102051",
+   "url": "https://x.com/sanidhyatwt/status/2134919522390102051",
+   "author": "sanidhyatwt",
+   "name": "Sanidhya",
+   "time": "2026-12-21T07:50:53.000Z",
+   "text": "best place to learn agent evals right now\n\nwish i'd found this sooner",
+   "likes": 335,
+   "reposts": 28,
+   "replies": 3,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "GitHub - benchflow-ai/awesome-evals: A curated, non-BS library of the best resources for building...",
+   "links": []
+  },
+  {
+   "id": "2134576768778645728",
+   "url": "https://x.com/hsianghui/status/2134576768778645728",
+   "author": "hsianghui",
+   "name": "HsiangHui",
+   "time": "2026-12-20T09:08:54.000Z",
+   "text": "microsoft/agent-governance-toolkit (MIT) puts policy enforcement, zero-trust identity, sandboxing and tamper-evident audit logs around AI agents. YAML/OPA/Cedar policies; SDKs for Python, TypeScript, .NET, Go, Rust; plugins for Claude Code and Codex.",
+   "likes": 656,
+   "reposts": 108,
+   "replies": 31,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "GitHub - microsoft/agent-governance-toolkit: AI Agent Governance Toolkit — Policy enforcement,...",
+   "links": []
+  },
+  {
+   "id": "2134757357926453276",
+   "url": "https://x.com/slash1sol/status/2134757357926453276",
+   "author": "slash1sol",
+   "name": "slash1s",
+   "time": "2026-12-20T21:06:30.000Z",
+   "text": "Holy f*ck, Meta just open-sourced a model that decodes any video..\n\n\nhttps://\ngithub.com/meta-models/mu\nse-inference\n…\n\nIt runs on your own Mac with the weights on your disk and nothing uploaded. Sorry Astra...",
+   "likes": 1122,
+   "reposts": 54,
+   "replies": 23,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// github.com/meta-models/mu se-inference …"
+   ]
+  },
+  {
+   "id": "2134782265939075219",
+   "url": "https://x.com/deegolol/status/2134782265939075219",
+   "author": "deegolol",
+   "name": "deego",
+   "time": "2026-12-20T22:45:29.000Z",
+   "text": "Meet Echo, a free and open source Skydive alternative for Windows.\n\nOther clones send screenshots to an AI every step: slow and burns tokens. Echo watches your screen live with its own real-time video model on your GPU.\n\n\nhttps://\ngithub.com/deegolol/echo\n\nhttps://\nhuggingface.co/deegoo/echo-vi\nsion-1\n…\n\n1/3",
+   "likes": 676,
+   "reposts": 68,
+   "replies": 42,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// github.com/deegolol/echo",
+    "https:// huggingface.co/deegoo/echo-vi sion-1 …"
+   ]
+  },
+  {
+   "id": "2134590141788279198",
+   "url": "https://x.com/0xrux/status/2134590141788279198",
+   "author": "0xrux",
+   "name": "RUX",
+   "time": "2026-12-20T10:02:03.000Z",
+   "text": "These 19 GitHub repositories turn GPT 6.3 Astra into a high-end motion design studio. Give them to your AI agent:\n\n1. \nhttps://\ngithub.com/flohoeller/aff…\n2. \nhttps://\ngithub.com/openai/codex\n3. \nhttps://\ngithub.com/openai/plugins\n4. \nhttps://\ngithub.com/openai/skills/…\n5. \nhttps://\ngithub.com/openai/skills/…\n6.",
+   "likes": 523,
+   "reposts": 78,
+   "replies": 9,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// github.com/flohoeller/aff",
+    "https:// github.com/openai/codex",
+    "https:// github.com/openai/plugins",
+    "https:// github.com/openai/skills/",
+    "https:// github.com/openai/skills/"
+   ]
+  },
+  {
+   "id": "2134664307006656791",
+   "url": "https://x.com/C0d3Cr4zy/status/2134664307006656791",
+   "author": "C0d3Cr4zy",
+   "name": "Joas Antonio",
+   "time": "2026-12-20T14:56:45.000Z",
+   "text": "Offensive AI Agent Prompts",
+   "likes": 223,
+   "reposts": 42,
+   "replies": 0,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "GitHub - JoasASantos/Offensive-AI-Agent-Prompts: Prompts for performing tests on your Kali Linux...",
+   "links": []
+  },
+  {
+   "id": "2134878246651244852",
+   "url": "https://x.com/Saboo_Shubham_/status/2134878246651244852",
+   "author": "Saboo_Shubham_",
+   "name": "Shubham Saboo",
+   "time": "2026-12-21T05:06:52.000Z",
+   "text": "wtf...Google Cloud just ran 1 MILLION AI agent sandboxes in under 28s on a single GKE cluster with ZERO failures. \n\nAnd made the env 100% open-source for you to run them at scale. \n\nGItHub Repo: \nhttps://\ngithub.com/gke-labs/env-rl",
+   "likes": 945,
+   "reposts": 110,
+   "replies": 86,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// github.com/gke-labs/env-rl"
+   ]
+  },
+  {
+   "id": "2134699206484824428",
+   "url": "https://x.com/0x_rody/status/2134699206484824428",
+   "author": "0x_rody",
+   "name": "rody",
+   "time": "2026-12-20T17:15:26.000Z",
+   "text": "this is f*cking unreal - 6 GitHub repos just lowered the barrier to 3d animation\n\ngive Grok these tools and start building your own 3D studio in one evening\n\n01 / Blender MCP → hands blender over to Grok, you just describe what you want\n\nhttps://\ngithub.com/ahujasid/mcp-f\nor-blender\n…\n\n02 / TripoSG →",
+   "likes": 803,
+   "reposts": 70,
+   "replies": 16,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// github.com/ahujasid/mcp-f or-blender …"
+   ]
+  }
+ ]
+}

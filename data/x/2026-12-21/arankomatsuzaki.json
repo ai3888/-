@@ -1,0 +1,25 @@
+{
+ "page": "https://x.com/arankomatsuzaki",
+ "collected_at": "2026-12-21T13:34:30.243Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 4,
+ "posts": [
+  {
+   "id": "2134710426009252289",
+   "url": "https://x.com/arankomatsuzaki/status/2134710426009252289",
+   "author": "arankomatsuzaki",
+   "name": "Aran Komatsuzaki",
+   "time": "2026-12-20T18:00:01.000Z",
+   "text": "Learning manipulation from human video needs metric 3D hand and head motion, not 2D overlays that break on occlusion or moving cameras.\n\nIf this beats stereo baselines from a single camera, everyday mono video becomes much more useful for robot learning.",
+   "likes": 96,
+   "reposts": 7,
+   "replies": 7,
+   "views": 0,
+   "context": "",
+   "quoted": "Introducing HubWorld, our frontier world perception model. Without stereo triangulation, monocular cameras have historically struggled with metric 3D reconstruction. Today, that limit no longer exists",
+   "card": "",
+   "links": []
+  }
+ ]
+}

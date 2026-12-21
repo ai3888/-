@@ -1,0 +1,41 @@
+{
+ "page": "https://x.com/ArtificialAnlys",
+ "collected_at": "2026-12-21T13:35:56.048Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 5,
+ "posts": [
+  {
+   "id": "2134831656473407538",
+   "url": "https://x.com/ArtificialAnlys/status/2134831656473407538",
+   "author": "ArtificialAnlys",
+   "name": "Artificial Analysis",
+   "time": "2026-12-21T02:01:44.000Z",
+   "text": "ByteDance Seed's Seed TTS 3.0 ranks #3 on the Artificial Analysis Controlled Voice Arena in English, and #1 in four of the nine other languages we test\n\nFor now, its API is only available in certain regions.\n\n➤ English: #3, statistically level with QwenAudio4-TTS-Preview and",
+   "likes": 108,
+   "reposts": 25,
+   "replies": 29,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2134831658918649861",
+   "url": "https://x.com/ArtificialAnlys/status/2134831658918649861",
+   "author": "ArtificialAnlys",
+   "name": "Artificial Analysis",
+   "time": "2026-12-21T02:01:45.000Z",
+   "text": "We tested Seed TTS 3.0 in nine other languages, with a separate Elo score for each:\n\n➤ #1 in Mandarin, a clear lead over Eleven v4\n\n➤ #1 in Portuguese and German, statistically level with Eleven v4\n\n➤ #1 in Arabic, statistically level with Eleven v4 Turbo\n\n➤ #2 in Spanish and",
+   "likes": 11,
+   "reposts": 3,
+   "replies": 2,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}
