@@ -1,128 +1,128 @@
-# GitHub 项目雷达 · 2026-12-22
+# GitHub 项目雷达 · 2026-12-23
 
-> 搜到 592 个候选 → 过滤后 339 个 → 详细检查 40 个 → 入选 15 个
+> 搜到 590 个候选 → 过滤后 336 个 → 详细检查 40 个 → 入选 15 个
 
 ## 🚀 潜力股（新项目、涨得快）
 
-### [Ray-lea/Argus](https://github.com/Ray-lea/Argus) · 95 分
+### [n8n-io/nod](https://github.com/n8n-io/nod) · 100 分
 
-⭐ 31,331（+2098/天） · 🍴 1,042 · 👥 44 位贡献者 · 📝 30 天 987 次提交 · Rust · AGPL-3.0 · 创建 70 天
+⭐ 7,930（+48/天） · 🍴 1,190 · 👥 63 位贡献者 · 📝 30 天 659 次提交 · TypeScript · Apache-2.0 · 创建 88 天
 
-> 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
+> Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.
 
 <sub>来源：近 90 天新项目</sub>
 
-### [RMvdesi/obsidian-prism](https://github.com/RMvdesi/obsidian-prism) · 92 分
+### [amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness) · 95 分
 
-⭐ 6,092（+68/天） · 🍴 290 · 👥 7 位贡献者 · 📝 30 天 912 次提交 · JavaScript · GPL-3.0 · 创建 35 天
+⭐ 18,929（+145/天） · 🍴 2,201 · 👥 73 位贡献者 · 📝 30 天 185 次提交 · TypeScript · AGPL-3.0 · 创建 67 天
 
-> Modular optical UI, Borealis theme DLC gallery, 30 on-demand channels, 11 locales, 512K vial & Codex workflow suite for Antigravity (GPL-3.0)
+> Agent harness for learning difficult things.
 
-<sub>来源：开发者工具</sub>
+<sub>来源：近 90 天新项目</sub>
+
+### [DozenTwelve/Papermorph](https://github.com/DozenTwelve/Papermorph) · 93 分
+
+⭐ 3,384（+32/天） · 🍴 442 · 👥 9 位贡献者 · 📝 30 天 130 次提交 · JavaScript · MIT · 创建 81 天
+
+> An AI skill that turns books into animated, narrated, interactive web experiences
+
+<sub>来源：Claude Skill</sub>
+
+### [PopostAI/popost](https://github.com/PopostAI/popost) · 91 分
+
+⭐ 8,940（+767/天） · 🍴 569 · 👥 3 位贡献者 · 📝 30 天 507 次提交 · TypeScript · NOASSERTION · 创建 33 天
+
+> Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.
+
+<sub>来源：近 90 天新项目、Agent Skill</sub>
 
 ## 👀 值得关注
 
-### [Tencent/LoopForge](https://github.com/Tencent/LoopForge) · 100 分
+### [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) · 99 分
 
-⭐ 7,022（+49/天） · 🍴 992 · 👥 26 位贡献者 · 📝 30 天 276 次提交 · Go · NOASSERTION · 创建 146 天
+⭐ 51,708（+45/天） · 🍴 9,518 · 👥 3631 位贡献者 · 📝 30 天 21967 次提交 · C++ · Apache-2.0 · 创建 3855 天
 
-> Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.
-
-<sub>来源：开发者工具</sub>
-
-### [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) · 99 分
-
-⭐ 33,701（+45/天） · 🍴 3,277 · 👥 347 位贡献者 · 📝 30 天 243 次提交 · JavaScript · Apache-2.0 · 创建 282 天
-
-> Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
-
-<sub>来源：AI Agent、开发者工具、MCP</sub>
-
-### [yikart/AiToEarn](https://github.com/yikart/AiToEarn) · 98 分
-
-⭐ 30,814（+163/天） · 🍴 5,272 · 👥 30 位贡献者 · 📝 30 天 38 次提交 · TypeScript · MIT · 创建 665 天
-
-> Let's use AI to Earn!
-
-<sub>来源：Agent Skill、MCP</sub>
-
-### [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) · 97 分
-
-⭐ 95,799（+40/天） · 🍴 8,983 · 👥 1178 位贡献者 · 📝 30 天 71 次提交 · JavaScript · MIT · 创建 1998 天
-
-> A fancy self-hosted monitoring tool
+> ClickHouse® is a real-time analytics database management system
 
 <sub>来源：自部署</sub>
 
-### [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) · 96 分
+### [streamlit/streamlit](https://github.com/streamlit/streamlit) · 98 分
 
-⭐ 50,247（+37/天） · 🍴 4,178 · 👥 270 位贡献者 · 📝 30 天 851 次提交 · C · MIT · 创建 300 天
+⭐ 46,918（+44/天） · 🍴 4,506 · 👥 341 位贡献者 · 📝 30 天 260 次提交 · Python · Apache-2.0 · 创建 2678 天
 
-> Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.
+> Streamlit — The agent-native framework for data apps and dashboards.
 
-<sub>来源：开发者工具、MCP</sub>
+<sub>来源：开发者工具</sub>
 
-### [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) · 96 分
+### [lobehub/lobehub](https://github.com/lobehub/lobehub) · 98 分
 
-⭐ 46,778（+32/天） · 🍴 5,054 · 👥 283 位贡献者 · 📝 30 天 104 次提交 · TypeScript · MIT · 创建 2462 天
+⭐ 86,860（+41/天） · 🍴 16,482 · 👥 369 位贡献者 · 📝 30 天 1387 次提交 · TypeScript · NOASSERTION · 创建 1311 天
 
-> A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!
+> 🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.
 
-<sub>来源：自部署、Agent Skill</sub>
+<sub>来源：MCP</sub>
 
-### [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) · 95 分
+### [mlflow/mlflow](https://github.com/mlflow/mlflow) · 98 分
 
-⭐ 83,812（+164/天） · 🍴 27,427 · 👥 124 位贡献者 · 📝 30 天 119 次提交 · Jupyter Notebook · MIT · 创建 753 天
+⭐ 29,374（+40/天） · 🍴 6,792 · 👥 1321 位贡献者 · 📝 30 天 740 次提交 · Python · Apache-2.0 · 创建 3122 天
 
-> 18 Lessons to Get Started Building AI Agents
+> The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.
+
+<sub>来源：自部署</sub>
+
+### [go-gitea/gitea](https://github.com/go-gitea/gitea) · 97 分
+
+⭐ 59,789（+36/天） · 🍴 7,564 · 👥 1971 位贡献者 · 📝 30 天 304 次提交 · Go · MIT · 创建 3704 天
+
+> Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD
+
+<sub>来源：自部署</sub>
+
+### [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) · 96 分
+
+⭐ 49,566（+44/天） · 🍴 3,567 · 👥 467 位贡献者 · 📝 30 天 171 次提交 · Python · GPL-3.0 · 创建 1774 天
+
+> A community-supported supercharged document management system: scan, index and archive all your documents
+
+<sub>来源：LLM</sub>
+
+### [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app) · 95 分
+
+⭐ 25,046（+65/天） · 🍴 4,583 · 👥 9 位贡献者 · 📝 30 天 35 次提交 · TypeScript · MIT · 创建 327 天
+
+> 短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboarding, image and video generation. Self-hosted and extensible, with a canvas-based approach similar to LibTV and TapNow.
 
 <sub>来源：AI Agent</sub>
 
-### [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) · 95 分
+### [Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill) · 95 分
 
-⭐ 50,382（+69/天） · 🍴 5,392 · 👥 50 位贡献者 · 📝 30 天 198 次提交 · Python · Apache-2.0 · 创建 396 天
+⭐ 11,441（+78/天） · 🍴 791 · 👥 27 位贡献者 · 📝 30 天 28 次提交 · Python · NOASSERTION · 创建 294 天
 
-> Official, Anthropic-managed directory of high quality Claude Code Plugins.
+> Agent skill that turns natural language, code, Terraform/K8s, Docker Compose, CI pipelines, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL into editable, tested draw.io architecture diagrams: incremental sync, multi-view projection, drift and PR diffs, CI architecture tests, git-history timelapse, whiteboard derasterize, HTML/PPTX/Mermaid exports.
 
-<sub>来源：MCP</sub>
+<sub>来源：Agent Skill</sub>
 
-### [bojieli/ai-agent-book](https://github.com/bojieli/ai-agent-book) · 95 分
+### [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) · 95 分
 
-⭐ 61,904（+72/天） · 🍴 7,322 · 👥 137 位贡献者 · 📝 30 天 103 次提交 · Python · Apache-2.0 · 创建 469 天
+⭐ 150,370（+175/天） · 🍴 24,311 · 👥 221 位贡献者 · 📝 30 天 93 次提交 · Python · MIT · 创建 1016 天
 
-> 《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码
+> 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.
 
-<sub>来源：LLM、MCP</sub>
+<sub>来源：LLM</sub>
 
-### [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) · 95 分
+### [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) · 94 分
 
-⭐ 69,484（+29/天） · 🍴 7,902 · 👥 331 位贡献者 · 📝 30 天 184 次提交 · JavaScript · MIT · 创建 1297 天
+⭐ 110,196（+31/天） · 🍴 15,201 · 👥 709 位贡献者 · 📝 30 天 47 次提交 · TypeScript · Apache-2.0 · 创建 614 天
 
-> Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience
+> An open-source AI agent that brings the power of Gemini directly into your terminal.
 
-<sub>来源：LLM、AI Agent</sub>
+<sub>来源：AI Agent</sub>
 
-### [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) · 94 分
+### [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) · 94 分
 
-⭐ 122,769（+275/天） · 🍴 11,154 · 👥 57 位贡献者 · 📝 30 天 11 次提交 · Python · MIT · 创建 301 天
+⭐ 41,283（+28/天） · 🍴 5,954 · 👥 508 位贡献者 · 📝 30 天 2298 次提交 · Python · MIT · 创建 811 天
 
-> Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
-
-<sub>来源：MCP</sub>
-
-### [zenstory-ai/oh-story](https://github.com/zenstory-ai/oh-story) · 94 分
-
-⭐ 9,647（+39.7/天，平均） · 🍴 1,342 · 👥 11 位贡献者 · 📝 30 天 39 次提交 · JavaScript · MIT · 创建 243 天
-
-> 网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels
-
-<sub>来源：Agent Skill、Claude Skill</sub>
-
-### [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) · 93 分
-
-⭐ 126,999（+102/天） · 🍴 24,227 · 👥 24 位贡献者 · 📝 30 天 6 次提交 · TypeScript · Apache-2.0 · 创建 723 天
-
-> TradingAgents: Towards Agentic Finance Research
+> [EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation
 
 <sub>来源：LLM</sub>
 
