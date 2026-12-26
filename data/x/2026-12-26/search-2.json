@@ -1,0 +1,150 @@
+{
+ "page": "https://x.com/search?q=url%3Ahuggingface.co%20min_faves%3A100%20-filter%3Areplies%20since%3A2026-12-25&src=typed_query",
+ "collected_at": "2026-12-26T13:37:55.102Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 8,
+ "posts": [
+  {
+   "id": "2136524279609233825",
+   "url": "https://x.com/adhik_Joshi/status/2136524279609233825",
+   "author": "adhik_Joshi",
+   "name": "Adhik Joshi",
+   "time": "2026-12-25T18:07:37.000Z",
+   "text": "https://\n\n\n启动 Looped MiniMax H3\n\n \nhuggingface.co/ModelsLab/Mini\nMax-H3-Looped\n…",
+   "likes": 201,
+   "reposts": 13,
+   "replies": 3,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "启动 Looped MiniMax H3 huggingface.co/ModelsLab/Mini Max-H3-Looped …"
+   ]
+  },
+  {
+   "id": "2136582625846534616",
+   "url": "https://x.com/wildmindai/status/2136582625846534616",
+   "author": "wildmindai",
+   "name": "Wildminder",
+   "time": "2026-12-25T21:59:28.000Z",
+   "text": "",
+   "likes": 136,
+   "reposts": 15,
+   "replies": 2,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https://huggingface.co/ModelsLab/MiniMax-H3-Looped…"
+   ]
+  },
+  {
+   "id": "2136455225162830325",
+   "url": "https://x.com/cloneofsimo/status/2136455225162830325",
+   "author": "cloneofsimo",
+   "name": "Simo Ryu",
+   "time": "2026-12-25T13:33:13.000Z",
+   "text": "",
+   "likes": 1695,
+   "reposts": 69,
+   "replies": 69,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https://huggingface.co/fal/AuraFlow"
+   ]
+  },
+  {
+   "id": "2136404795703648591",
+   "url": "https://x.com/malibayram20/status/2136404795703648591",
+   "author": "malibayram20",
+   "name": "M. Ali Bayram",
+   "time": "2026-12-25T10:12:50.000Z",
+   "text": "We designed it for Turkish. Now we're taking it global.\n\nMAGİBU Melez 34.3B: a novel Mamba-3/attention architecture, text + image understanding focused on Turkish and English, open weights.\n\nTry it: \nhttps://\nchat.magibu.ai\nModel: \nhttps://\nhuggingface.co/alibayram/magi\nbu-melez\n…\n\n#MAGİBU #Melez #LLM",
+   "likes": 392,
+   "reposts": 42,
+   "replies": 41,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "alibayram/magibu-melez · Hugging Face",
+   "links": [
+    "https:// chat.magibu.ai",
+    "https:// huggingface.co/alibayram/magi bu-melez …"
+   ]
+  },
+  {
+   "id": "2136508708993601940",
+   "url": "https://x.com/diamai_/status/2136508708993601940",
+   "author": "diamai_",
+   "name": "Diam",
+   "time": "2026-12-25T17:05:45.000Z",
+   "text": "an uncensored deepseek just beat claude opus 5.6 at coding, and it's 22x cheaper\n\nthe guys who made it had two words for the occasion, \"f*ck anthropic\"\n\nfree weights, grab them before they're gone",
+   "likes": 162,
+   "reposts": 10,
+   "replies": 10,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored · Hugging Face",
+   "links": []
+  },
+  {
+   "id": "2136438190542352682",
+   "url": "https://x.com/ItsmeAjayKV/status/2136438190542352682",
+   "author": "ItsmeAjayKV",
+   "name": "AJ",
+   "time": "2026-12-25T12:25:32.000Z",
+   "text": "@AntLingAGI\n Ling 3.3 Flash is here. \n\nChad move for releasing weights on day one! \n\nSame parameter size as Ling-3.2-flash,\n\n- 560B total parameters\n- 25B active per token.\n- Multimodal with text, image, and video inputs\n- 1M-token context window \n\n\nhttps://\nhuggingface.co/inclusionAI/Li\nng-3.3-flash\n…",
+   "likes": 264,
+   "reposts": 19,
+   "replies": 9,
+   "views": 0,
+   "context": "",
+   "quoted": "Great to see Ling-3.2-flash now available on Fluence Inference! Thanks to @fluence_project for making our native multimodal model more accessible to developers worldwide. Give it a try and show us what you build! x.com/fluence_projec…",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/inclusionAI/Li ng-3.3-flash …"
+   ]
+  },
+  {
+   "id": "2136506513988685832",
+   "url": "https://x.com/rafaelcaricio/status/2136506513988685832",
+   "author": "rafaelcaricio",
+   "name": "rafaelcaricio",
+   "time": "2026-12-25T16:57:01.000Z",
+   "text": "New ultra-realistic eyes version published.\n\nYou can look and play with it yourself at \nhttps://\nhuggingface.co/spaces/rafaelc\naricio/portrait-acting-studio\n…",
+   "likes": 561,
+   "reposts": 42,
+   "replies": 21,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/spaces/rafaelc aricio/portrait-acting-studio …"
+   ]
+  },
+  {
+   "id": "2136489173318242379",
+   "url": "https://x.com/itsawful911/status/2136489173318242379",
+   "author": "itsawful911",
+   "name": "awful",
+   "time": "2026-12-25T15:48:07.000Z",
+   "text": "30B parameters. Uncensored. Abliterated. Ready to run locally. \n\nMeet Muse-Glimmer-1.5-30B-Uncensored-Abliterated.\n\nGGUF support means you can run it with llama.cpp.\n\nAlready crossed 229K downloads.\n\nOpen-source AI keeps getting wilder.",
+   "likes": 102,
+   "reposts": 9,
+   "replies": 7,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "aimlapi/Muse-Glimmer-1.5-30B-Uncensored-Abliterated · Hugging Face",
+   "links": []
+  }
+ ]
+}

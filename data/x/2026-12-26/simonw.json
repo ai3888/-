@@ -1,0 +1,79 @@
+{
+ "page": "https://x.com/simonw",
+ "collected_at": "2026-12-26T13:35:49.911Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 7,
+ "posts": [
+  {
+   "id": "2136492031333867839",
+   "url": "https://x.com/simonw/status/2136492031333867839",
+   "author": "simonw",
+   "name": "Simon Willison",
+   "time": "2026-12-25T15:59:29.000Z",
+   "text": "在今年 Datasette Advent 日历的最后视频中，以下是我为 Datasette 构建并发布新插件的过程 \nhttps://\ndatasette.io/videos/day-25-\nbuilding-datasette-plugins\n…",
+   "likes": 68,
+   "reposts": 7,
+   "replies": 87,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// datasette.io/videos/day-25- building-datasette-plugins …"
+   ]
+  },
+  {
+   "id": "2136493138969833876",
+   "url": "https://x.com/simonw/status/2136493138969833876",
+   "author": "simonw",
+   "name": "Simon Willison",
+   "time": "2026-12-25T16:03:53.000Z",
+   "text": "https://\n这是全部 25 个视频的完整合集 \ndatasette.io/advent#2026",
+   "likes": 21,
+   "reposts": 2,
+   "replies": 6,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "这是全部 25 个视频的完整合集 datasette.io/advent#2026"
+   ]
+  },
+  {
+   "id": "2136490269990396083",
+   "url": "https://x.com/simonw/status/2136490269990396083",
+   "author": "simonw",
+   "name": "Simon Willison",
+   "time": "2026-12-25T15:52:29.000Z",
+   "text": "",
+   "likes": 178,
+   "reposts": 14,
+   "replies": 125,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https://static.simonwillison.net/static/2026/pelican-carols/index.html…"
+   ]
+  },
+  {
+   "id": "2136402992245182583",
+   "url": "https://x.com/simonw/status/2136402992245182583",
+   "author": "simonw",
+   "name": "Simon Willison",
+   "time": "2026-12-25T10:05:40.000Z",
+   "text": "哈，这是我第一次身处一个后配给场景里。",
+   "likes": 308,
+   "reposts": 13,
+   "replies": 50,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}
