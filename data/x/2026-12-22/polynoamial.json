@@ -1,0 +1,41 @@
+{
+ "page": "https://x.com/polynoamial",
+ "collected_at": "2026-12-22T13:32:38.496Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2135017304492564807",
+   "url": "https://x.com/polynoamial/status/2135017304492564807",
+   "author": "polynoamial",
+   "name": "Noam Brown",
+   "time": "2026-12-21T14:19:26.000Z",
+   "text": "I spent 6 years of my PhD researching how to make superhuman poker bots. GPT-Ada, the model in the \n@OpenAI\n Voyager program, made a better one in a weekend. Along the way, it figured out how to make a research idea work that I’d pretty much written off.\n\nFor the past year, making",
+   "likes": 8405,
+   "reposts": 1057,
+   "replies": 304,
+   "views": 0,
+   "context": "",
+   "quoted": "I vibecoded an open-source poker river solver over the holiday break. The code is 100% written by Codex, and I also made a version with Claude Code to compare. Overall these tools allowed me to iterate much faster in a domain I know well. But I also felt I couldn't fully trust",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2135077208733417910",
+   "url": "https://x.com/polynoamial/status/2135077208733417910",
+   "author": "polynoamial",
+   "name": "Noam Brown",
+   "time": "2026-12-21T18:17:29.000Z",
+   "text": "More on the Voyager program and GPT-Ada here:",
+   "likes": 95,
+   "reposts": 4,
+   "replies": 4,
+   "views": 0,
+   "context": "",
+   "quoted": "We are extending the frontier of AI beyond our lab with a new program, OpenAI Voyager, giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results. The first model in this program is",
+   "card": "",
+   "links": []
+  }
+ ]
+}

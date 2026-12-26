@@ -1,0 +1,41 @@
+{
+ "page": "https://x.com/swyx",
+ "collected_at": "2026-12-22T13:34:59.291Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2135134970553528709",
+   "url": "https://x.com/swyx/status/2135134970553528709",
+   "author": "swyx",
+   "name": "swyx",
+   "time": "2026-12-21T22:07:00.000Z",
+   "text": "christmas come early! \n\nopus 5.6 was previously codenamed model 6, and its notable that model 7 is not that far off from it (internal is not thaaat stronger than public models)\n\nsonnet however, is well below trend and pareto dominated within opus' cost range. TLDR sonnet is the",
+   "likes": 217,
+   "reposts": 20,
+   "replies": 83,
+   "views": 0,
+   "context": "",
+   "quoted": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2135089834607911418",
+   "url": "https://x.com/swyx/status/2135089834607911418",
+   "author": "swyx",
+   "name": "swyx",
+   "time": "2026-12-21T19:07:39.000Z",
+   "text": "this is over $1000 per github star and ~$4m per engineer",
+   "likes": 1661,
+   "reposts": 58,
+   "replies": 70,
+   "views": 0,
+   "context": "",
+   "quoted": "Today, micro1 is announcing we have entered into an agreement to acquire OpenHands, an open-source platform for building and running AI agents. The deal is valued at more than $100 million, including retention packages. We’re welcoming @rbren_dev, co-founder and CEO, @gneubig,",
+   "card": "",
+   "links": []
+  }
+ ]
+}

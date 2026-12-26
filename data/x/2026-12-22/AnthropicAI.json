@@ -1,0 +1,73 @@
+{
+ "page": "https://x.com/AnthropicAI",
+ "collected_at": "2026-12-22T13:31:09.721Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2135163825662177436",
+   "url": "https://x.com/AnthropicAI/status/2135163825662177436",
+   "author": "AnthropicAI",
+   "name": "Anthropic",
+   "time": "2026-12-22T00:01:40.000Z",
+   "text": "我们最近在人工智能自我改进领域试行了限速措施。为期 14 天，新的内部前沿模型可用于安全及其他工作，但不能用于构建更强大的模型。\n\n我们正在分享我们所学到的内容，以向其他实验室和政策制定者提供信息。",
+   "likes": 3409,
+   "reposts": 542,
+   "replies": 516,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "Piloting a speed limit on AI self-improvement",
+   "links": []
+  },
+  {
+   "id": "2135163826941436372",
+   "url": "https://x.com/AnthropicAI/status/2135163826941436372",
+   "author": "AnthropicAI",
+   "name": "Anthropic",
+   "time": "2026-12-22T00:01:40.000Z",
+   "text": "我们的目标是防止人工智能以比人类能够理解和控制它更快的速度自我改进。\n\n这需要细致的测量和公开透明度，因此我们也在发布更新数据，说明 AI 正在如何改变 Anthropic 的研究。",
+   "likes": 424,
+   "reposts": 55,
+   "replies": 55,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "How AI is changing AI research",
+   "links": []
+  },
+  {
+   "id": "2135097431272693850",
+   "url": "https://x.com/AnthropicAI/status/2135097431272693850",
+   "author": "AnthropicAI",
+   "name": "Anthropic",
+   "time": "2026-12-21T19:37:50.000Z",
+   "text": "Claude Opus 5.6 和 Sonnet 5.6 已经上线：",
+   "likes": 18588,
+   "reposts": 1777,
+   "replies": 911,
+   "views": 0,
+   "context": "",
+   "quoted": "隆重推出 Claude Opus 5.6 和 Claude Sonnet 5.6，这是两款在编码、分析与设计方面更为智能的模型，并在高风险领域具备强大的防护措施。",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2135070130212159638",
+   "url": "https://x.com/AnthropicAI/status/2135070130212159638",
+   "author": "AnthropicAI",
+   "name": "Anthropic",
+   "time": "2026-12-21T17:49:21.000Z",
+   "text": "We’re publishing technical overviews of how we train our models to be aligned, and how we evaluate the effectiveness of our alignment methods.\n\nRead more here:",
+   "likes": 3706,
+   "reposts": 543,
+   "replies": 667,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "Sharing our current approach to aligning Claude",
+   "links": []
+  }
+ ]
+}

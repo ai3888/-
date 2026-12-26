@@ -1,0 +1,150 @@
+{
+ "page": "https://x.com/search?q=url%3Ahuggingface.co%20min_faves%3A100%20-filter%3Areplies%20since%3A2026-12-21&src=typed_query",
+ "collected_at": "2026-12-22T13:36:14.180Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 8,
+ "posts": [
+  {
+   "id": "2135020776625775007",
+   "url": "https://x.com/lvwerra/status/2135020776625775007",
+   "author": "lvwerra",
+   "name": "Leandro von Werra",
+   "time": "2026-12-21T14:33:14.000Z",
+   "text": "达里奥不希望你拥有的那本书。\n\n与其设置壁垒，不如去教育下一代工程师和研究人员，让他们理解大语言模型的工作原理，而不是把这项技术托付给他人。\n\n博客（免费）： \nhttps://\nhuggingface.co/spaces/Hugging\nFaceTB/smol-training-playbook\n… \n打印： \nhttps://\nlulu.com/shop/loubna-be\nn-allal-and-lewis-tunstall-and-nouamane-tazi-and-elie-bakouch/the-smol-training-playbook-standard-color/paperback/product-v8egpp5.html\n…",
+   "likes": 3103,
+   "reposts": 390,
+   "replies": 59,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/spaces/Hugging FaceTB/smol-training-playbook …",
+    "https:// lulu.com/shop/loubna-be n-allal-and-lewis-tunstall-and-nouamane-tazi-and-elie-bakouch/the-smol-training-playboo"
+   ]
+  },
+  {
+   "id": "2135108484035121560",
+   "url": "https://x.com/nb4ld/status/2135108484035121560",
+   "author": "nb4ld",
+   "name": "Nicolas Baldeck",
+   "time": "2026-12-21T20:21:45.000Z",
+   "text": "他们可以烧毁图书馆。\n他们无法取消知识。\n\n享受安娜的档案索引：",
+   "likes": 3541,
+   "reposts": 422,
+   "replies": 35,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "maurienne-ai/annas_archive_index_2026-02-08_parquet · Datasets at Hugging Face",
+   "links": []
+  },
+  {
+   "id": "2134926046730580392",
+   "url": "https://x.com/SD_Tutorial/status/2134926046730580392",
+   "author": "SD_Tutorial",
+   "name": "Stable Diffusion Tutorials",
+   "time": "2026-12-21T08:16:49.000Z",
+   "text": "最小最大 H3 奇点 V3 + 10ErosMax 参考版 VA\n\nPRISM 光谱去噪、极地测地融合两个非 Turbo 的 H3 ref2va 模型，经清晰剪枝后适配标准 ComfyUI 20.1B rank-8 AdaLN 格式，并打包了 BF16 以及原版 ComfyUI INT8 ConvRot 权重。",
+   "likes": 174,
+   "reposts": 9,
+   "replies": 3,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "OliviaRossi/Minimax-H3-SingularityV3-x-10ErosMax-Ref2VA · Hugging Face",
+   "links": []
+  },
+  {
+   "id": "2135266500386996421",
+   "url": "https://x.com/balaena01/status/2135266500386996421",
+   "author": "balaena01",
+   "name": "Kujirachan/くじら",
+   "time": "2026-12-22T06:49:39.000Z",
+   "text": "I also uploaded an uncensored version of NemoChonk-Nano for Strata.\nThis is what you wanted, Niko!! \n@coldniko\n \n\n\nhttps://\nhuggingface.co/Kujirachan/Nem\noChonk-Nano-95B-A7B-Preview-CHiPS-Abliterated-Strata\n…",
+   "likes": 215,
+   "reposts": 13,
+   "replies": 1,
+   "views": 0,
+   "context": "",
+   "quoted": "I've uploaded an uncensored version of NemoChonk-Nano-95B-A7B-Preview. 62 tensor edits achieved a 0% refusal rate and a 78% response rate! Uncensored using Unsloth's GGUF as the base It took about 24 hours to get to this uncensored version. Maybe because it's an MoE, there are",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/Kujirachan/Nem oChonk-Nano-95B-A7B-Preview-CHiPS-Abliterated-Strata …"
+   ]
+  },
+  {
+   "id": "2134963564863484232",
+   "url": "https://x.com/PrecyartG/status/2134963564863484232",
+   "author": "PrecyartG",
+   "name": "Precyblazer",
+   "time": "2026-12-21T10:45:54.000Z",
+   "text": "want to run ai models on your own laptop?\n\nollama lets you download and run open models locally, no subscription needed\n\n\nhttps://\nollama.com\n\nthen browse the open models on hugging face\n\nhttps://\nhuggingface.co/models\n\nbookmark it for later",
+   "likes": 143,
+   "reposts": 12,
+   "replies": 14,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// ollama.com",
+    "https:// huggingface.co/models"
+   ]
+  },
+  {
+   "id": "2135176717774074326",
+   "url": "https://x.com/crazyMLguy/status/2135176717774074326",
+   "author": "crazyMLguy",
+   "name": "Crazy ML",
+   "time": "2026-12-22T00:52:53.000Z",
+   "text": "Someone built a text-to-speech model smaller than 1MB.\n\nIt's called Chotu-TTS.\n\n• 792K parameters\n• 8 different voices\n• 5ms to first audio\n• 96x real-time on a single CPU core\n• Apache 2.0\n\nEach voice takes just 896 bytes.\n\n\nhttps://\nhuggingface.co/KingNish/Chotu\n-TTS-v0.3\n…",
+   "likes": 437,
+   "reposts": 41,
+   "replies": 11,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/KingNish/Chotu -TTS-v0.3 …"
+   ]
+  },
+  {
+   "id": "2135260601425531269",
+   "url": "https://x.com/lhqaq111/status/2135260601425531269",
+   "author": "lhqaq111",
+   "name": "LHQAQ",
+   "time": "2026-12-22T06:26:13.000Z",
+   "text": "Google’s GNM project is really well done. It extracts head movements and facial expressions from the original footage, then makes the blue 3D head model match the face shape in the reference image. I hooked it up to ComfyUI and ran two versions using MiniMax H3’s Face Motion",
+   "likes": 337,
+   "reposts": 24,
+   "replies": 7,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2135234994155204988",
+   "url": "https://x.com/wquguru/status/2135234994155204988",
+   "author": "wquguru",
+   "name": "WquGuru",
+   "time": "2026-12-22T04:44:28.000Z",
+   "text": "A local version of Duolingo that perfectly outperforms all apps of this kind in real-time performance. Here are the local models used\n\n1. ASR speech-to-text: \nhttps://\nhuggingface.co/mlx-community/\nwhisper-large-v3-turbo\n…\n2. Phoneme and intonation assessment: \nhttps://\nhuggingface.co/facebook/wav2v\nec2-lv-60-espeak-cv-ft\n…\n3. Spoken-language tutor LLM:",
+   "likes": 117,
+   "reposts": 21,
+   "replies": 13,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/mlx-community/ whisper-large-v3-turbo …",
+    "https:// huggingface.co/facebook/wav2v ec2-lv-60-espeak-cv-ft …"
+   ]
+  }
+ ]
+}

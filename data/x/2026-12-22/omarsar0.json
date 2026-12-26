@@ -1,0 +1,41 @@
+{
+ "page": "https://x.com/omarsar0",
+ "collected_at": "2026-12-22T13:34:25.083Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 5,
+ "posts": [
+  {
+   "id": "2135146587110146133",
+   "url": "https://x.com/omarsar0/status/2135146587110146133",
+   "author": "omarsar0",
+   "name": "elvis",
+   "time": "2026-12-21T22:53:10.000Z",
+   "text": "我们正在进入网络安全的新时代！\n\n很高兴终于能分享我参与过的最令人兴奋的评估项目之一。\n\nCyberWarBench 旨在衡量 AI 攻击者和防御者各自独立时的行为，以及彼此之间的互动表现。\n\n攻击者行动迅速且高效。",
+   "likes": 185,
+   "reposts": 49,
+   "replies": 22,
+   "views": 0,
+   "context": "固定",
+   "quoted": "隆重介绍 CyberWarBench！ 一项新的基准测试，用于衡量人工智能代理在独立情境与对抗性情境下，对现实企业网络进行渗透与防御的能力。 在一次模拟攻击中，DeepSeek 仅以 0.23 美元就攻破了多个系统。",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2135028777868730520",
+   "url": "https://x.com/omarsar0/status/2135028777868730520",
+   "author": "omarsar0",
+   "name": "elvis",
+   "time": "2026-12-21T15:05:02.000Z",
+   "text": "Salesforce AI Research 关于智能体群落的重磅论文。\n\n（收藏它）\n\n而且，这是最有趣的 AI 研究课题之一，即智能体群与协同。\n\n他们发现，群体中的代理在不到 9%的任务中会互相验证彼此的工作。他们撰写相互竞争的内容",
+   "likes": 255,
+   "reposts": 53,
+   "replies": 73,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

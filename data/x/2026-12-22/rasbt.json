@@ -1,0 +1,25 @@
+{
+ "page": "https://x.com/rasbt",
+ "collected_at": "2026-12-22T13:33:27.126Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 7,
+ "posts": [
+  {
+   "id": "2135017659691344368",
+   "url": "https://x.com/rasbt/status/2135017659691344368",
+   "author": "rasbt",
+   "name": "Sebastian Raschka",
+   "time": "2026-12-21T14:20:51.000Z",
+   "text": "Since many of you pointed this out (thanks!), a little update...\nSo I ran the experiments w/o speculative decoding. Using the DFlash-2 module for speculative decoding gives Glimmer a ~2.4x to 3.7x speed-up.\n1/3",
+   "likes": 14,
+   "reposts": 0,
+   "replies": 11,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

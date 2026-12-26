@@ -1,0 +1,57 @@
+{
+ "page": "https://x.com/OpenAI",
+ "collected_at": "2026-12-22T13:31:00.614Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2135014448427565210",
+   "url": "https://x.com/OpenAI/status/2135014448427565210",
+   "author": "OpenAI",
+   "name": "OpenAI",
+   "time": "2026-12-21T14:08:05.000Z",
+   "text": "我们正在通过一项新项目——OpenAI Voyager，将人工智能的边界拓展至我们的实验室之外，让企业和研究人员能够获取人工智能能力方面的最新重大突破，从而解决长期存在的问题并实现此前不可能实现的结果。\n\n本项目的第一个模型是",
+   "likes": 52984,
+   "reposts": 10599,
+   "replies": 2694,
+   "views": 0,
+   "context": "固定",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2135114759423078503",
+   "url": "https://x.com/OpenAI/status/2135114759423078503",
+   "author": "OpenAI",
+   "name": "OpenAI",
+   "time": "2026-12-21T20:46:41.000Z",
+   "text": "隆重介绍 GPT-6.2 Cyber——我们用于寻找漏洞、编写补丁以及在发布前对这些修复方案进行红队测试的最佳模型。\n\n与维护人员合作时，我们也了解到，对于每个人来说，使用前沿模型来快速修复漏洞，并尽快发现及报告这些漏洞，都至关重要。",
+   "likes": 10105,
+   "reposts": 1289,
+   "replies": 638,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2135114762719764548",
+   "url": "https://x.com/OpenAI/status/2135114762719764548",
+   "author": "OpenAI",
+   "name": "OpenAI",
+   "time": "2026-12-21T20:46:42.000Z",
+   "text": "我们构建了 Binary ExploitBench，以考察安全补丁能揭示出多少漏洞。仅基于修复前后的二进制文件，GPT-6.2 Cyber 几乎在所有情况下都开发出了有效的攻击利用程序。\n\n在 RemoteExploitBench 上，GPT-6.2 Cyber 完成所有授权的红队任务速度比",
+   "likes": 550,
+   "reposts": 31,
+   "replies": 41,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "page": "https://x.com/giffmana",
+ "collected_at": "2026-12-22T13:33:02.073Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 5,
+ "posts": [
+  {
+   "id": "2135123453321629742",
+   "url": "https://x.com/giffmana/status/2135123453321629742",
+   "author": "giffmana",
+   "name": "Lucas Beyer (bl16)",
+   "time": "2026-12-21T21:21:14.000Z",
+   "text": "嘿，看那个发布视频……我和我妻子这周末真的是用 Muse 来规划滑雪之旅的。她平时不太喜欢科技类东西，但这次可很喜欢这个！",
+   "likes": 37,
+   "reposts": 0,
+   "replies": 6,
+   "views": 0,
+   "context": "",
+   "quoted": "MUSE 发布预警 我们还将推出 Muse 共享空间！ 与朋友们在共享空间里协作，让所有你不想处理的烦人规划细节变得更容易处理。",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2135116149067063391",
+   "url": "https://x.com/giffmana/status/2135116149067063391",
+   "author": "giffmana",
+   "name": "Lucas Beyer (bl16)",
+   "time": "2026-12-21T20:52:13.000Z",
+   "text": "I'm confused. At first i thought the voyager thing is to give \"trusted partners\" (kyc) access to newest models sooner, maybe because of safety regulations or sth.\n\nBut given the below, that's not it. So why not serve these models to all customers? Are they too expensive? If so",
+   "likes": 598,
+   "reposts": 13,
+   "replies": 63,
+   "views": 0,
+   "context": "",
+   "quoted": "GPT-Ada has gone through our full suite of safety, security, and alignment testing, including with third parties, and comes with built-in safeguards like all of our broadly available models. https:// deploymentsafety.openai.com/gpt-ada",
+   "card": "",
+   "links": []
+  }
+ ]
+}

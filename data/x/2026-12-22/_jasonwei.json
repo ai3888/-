@@ -1,0 +1,59 @@
+{
+ "page": "https://x.com/_jasonwei",
+ "collected_at": "2026-12-22T13:32:30.661Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 7,
+ "posts": [
+  {
+   "id": "2135097114980167951",
+   "url": "https://x.com/_jasonwei/status/2135097114980167951",
+   "author": "_jasonwei",
+   "name": "Jason Wei",
+   "time": "2026-12-21T19:36:35.000Z",
+   "text": "GPT-6.3 Astra 在 OWE-Bench 上取得了 85%的新最先进水平，该指标用于衡量完成长视界工程任务的能力。它为此使用了惊人的 7.96 亿标记（对我们来说这是一次成本极高的运行哈哈）",
+   "likes": 162,
+   "reposts": 19,
+   "replies": 8,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2135097117534515201",
+   "url": "https://x.com/_jasonwei/status/2135097117534515201",
+   "author": "_jasonwei",
+   "name": "Jason Wei",
+   "time": "2026-12-21T19:36:35.000Z",
+   "text": "As an example, in one of the 3D CAD reconstruction tasks, GPT-6.3 reconstructs them almost perfectly while other models struggle. More on OWE-Bench: \nhttps://\nopenworldengineer.mercor.com",
+   "likes": 15,
+   "reposts": 3,
+   "replies": 0,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// openworldengineer.mercor.com"
+   ]
+  },
+  {
+   "id": "2135074930140328152",
+   "url": "https://x.com/_jasonwei/status/2135074930140328152",
+   "author": "_jasonwei",
+   "name": "Jason Wei",
+   "time": "2026-12-21T18:08:25.000Z",
+   "text": "intruiging read on whether AI can start a cognitive virus",
+   "likes": 36,
+   "reposts": 4,
+   "replies": 3,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}
