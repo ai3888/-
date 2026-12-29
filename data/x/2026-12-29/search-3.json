@@ -1,0 +1,46 @@
+{
+ "page": "https://x.com/search?q=url%3Agithub.com%20(LLM%20OR%20agent%20OR%20model%20OR%20inference%20OR%20training)%20min_faves%3A200%20-filter%3Areplies%20since%3A2026-12-28&src=typed_query",
+ "collected_at": "2026-12-29T13:36:22.810Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 2,
+ "posts": [
+  {
+   "id": "2137499395138416991",
+   "url": "https://x.com/kobaHUB/status/2137499395138416991",
+   "author": "kobaHUB",
+   "name": "koba",
+   "time": "2026-12-28T10:42:23.000Z",
+   "text": "我求你，在下次使用 GPT-6.3 Astra 之前就安装这些。\n\nOpenAI 的插件仓库中有 571 个技能文件\n这 35 个是我本周发现的最棒且最有用的。\n\n安全\n01 先检查一项技能 → \nhttps://\ngithub.com/openai/plugins\n/tree/main/plugins/codex-security/skills/check-skills\n… \n02 修复有风险的包 → \nhttps://\ngithub.com/openai/plugins\n/tree/main/plugins/codex-security/skills/resolve-dependency-alert\n… \n03",
+   "likes": 685,
+   "reposts": 78,
+   "replies": 44,
+   "views": 0,
+   "context": "",
+   "quoted": "5 分钟内完成你的 GPT-6.3 Astra 配置。 150+ 免费工具。复制粘贴配置。零废话。",
+   "card": "",
+   "links": [
+    "https:// github.com/openai/plugins /tree/main/plugins/codex-security/skills/check-skills …",
+    "https:// github.com/openai/plugins /tree/main/plugins/codex-security/skills/resolve-dependency-alert …"
+   ]
+  },
+  {
+   "id": "2137467290027176407",
+   "url": "https://x.com/dyfwsammy/status/2137467290027176407",
+   "author": "dyfwsammy",
+   "name": "S",
+   "time": "2026-12-28T08:34:48.000Z",
+   "text": "I’M BEGGING YOU TO DROP THIS INTO CLAUDE CODE BEFORE BED.\n\nIt could completely change the way you work.\n\n25 FREE GitHub repositories that make Claude Code even more powerful ↓\n\n01. Claude Code — Agentic coding assistant\n\nhttps://\ngithub.com/anthropics/cla\nude-code\n…\n\n02. Skills — Official skill",
+   "likes": 274,
+   "reposts": 32,
+   "replies": 9,
+   "views": 0,
+   "context": "",
+   "quoted": "office, design, code, security, agents. 100 skills straight from the companies that build the tools. pick one tonight. thank me tomorrow.",
+   "card": "",
+   "links": [
+    "https:// github.com/anthropics/cla ude-code …"
+   ]
+  }
+ ]
+}

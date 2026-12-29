@@ -1,0 +1,41 @@
+{
+ "page": "https://x.com/giffmana",
+ "collected_at": "2026-12-29T13:33:06.894Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 5,
+ "posts": [
+  {
+   "id": "2137641340485935464",
+   "url": "https://x.com/giffmana/status/2137641340485935464",
+   "author": "giffmana",
+   "name": "Lucas Beyer (bl16)",
+   "time": "2026-12-28T20:06:25.000Z",
+   "text": "那种疯狂的张力：既要每天更新一切以避免被近期大量的 CVE 漏洞利用，又不去更新任何内容以避免被供应链攻击利用。",
+   "likes": 505,
+   "reposts": 37,
+   "replies": 25,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2137478893355368956",
+   "url": "https://x.com/giffmana/status/2137478893355368956",
+   "author": "giffmana",
+   "name": "Lucas Beyer (bl16)",
+   "time": "2026-12-28T09:20:55.000Z",
+   "text": "就是这个。这绝对是我作为审稿人在所有顶级会议上提出的、最常见的批评意见。如果论文里没有明确说明，图表通常就能非常清楚地表明这一点。\n\n还有一件事，在我们使用 ImageNet 的时候，常常让我们错失了第 1 名的名次，原因就是没有在测试集上做选择。",
+   "likes": 422,
+   "reposts": 18,
+   "replies": 20,
+   "views": 0,
+   "context": "",
+   "quoted": "A common error was the test set leaking.",
+   "card": "",
+   "links": []
+  }
+ ]
+}

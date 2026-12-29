@@ -1,0 +1,152 @@
+{
+ "page": "https://x.com/search?q=url%3Ahuggingface.co%20min_faves%3A100%20-filter%3Areplies%20since%3A2026-12-28&src=typed_query",
+ "collected_at": "2026-12-29T13:36:10.416Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 8,
+ "posts": [
+  {
+   "id": "2137660355673489411",
+   "url": "https://x.com/texoni_ai/status/2137660355673489411",
+   "author": "texoni_ai",
+   "name": "Texoni",
+   "time": "2026-12-28T21:21:59.000Z",
+   "text": "如果你运行 MiniMax H3 用于 NSFW 内容，这就是为你准备的。\n\n \nhttps://\nhuggingface.co/euro63000/mes-\nloras-minimax-H3\n… \n\n稍后感谢我",
+   "likes": 232,
+   "reposts": 9,
+   "replies": 0,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "euro63000/mes-loras-minimax-H3 · Hugging Face",
+   "links": [
+    "https:// huggingface.co/euro63000/mes- loras-minimax-H3 …"
+   ]
+  },
+  {
+   "id": "2137472767003943020",
+   "url": "https://x.com/oracomputing/status/2137472767003943020",
+   "author": "oracomputing",
+   "name": "Ora Computing",
+   "time": "2026-12-28T08:56:34.000Z",
+   "text": "我们的 Muse-Glimmer-1.5-30B 2.5bpw 量化模型处于本地大语言模型排行榜的帕累托前沿。\n\n它的得分是 73.1 分，可适配 13.5GB 的显存。所有得分更高的模型至少需要 20GB。\n\n排行榜： \nhttps://\nhuggingface.co/spaces/OpenEva\nls/local-llm-leaderboard\n… \n模型： \nhttps://\nhuggingface.co/oracomputing/M\nuse-Glimmer-1.5-30B-Ora-GGUF\n…",
+   "likes": 276,
+   "reposts": 19,
+   "replies": 23,
+   "views": 0,
+   "context": "",
+   "quoted": "本地 LLM 排行榜的新更新 Muse Glimmer 1.5 Ora by @oracomputing：3.1bpw 量化版本（10.7 GB）在本地 AI 智能指数上位列第 7 位（75.65），仅高于 Muse 1.5 Q8_0，后者规模仅为前者三分之一。即便是 2.5bpw 版本（8.9 GB）也跻身前 15 名 NemoChonk-Nano",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/spaces/OpenEva ls/local-llm-leaderboard …",
+    "https:// huggingface.co/oracomputing/M use-Glimmer-1.5-30B-Ora-GGUF …"
+   ]
+  },
+  {
+   "id": "2137579376325886436",
+   "url": "https://x.com/SandAI_HQ/status/2137579376325886436",
+   "author": "SandAI_HQ",
+   "name": "Sand.ai",
+   "time": "2026-12-28T16:00:12.000Z",
+   "text": "",
+   "likes": 3405,
+   "reposts": 773,
+   "replies": 205,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https://github.com/SandAI-org/MAGI-2…",
+    "https://huggingface.co/sand-ai/MAGI-2"
+   ]
+  },
+  {
+   "id": "2137572385423606208",
+   "url": "https://x.com/UnslothAI/status/2137572385423606208",
+   "author": "UnslothAI",
+   "name": "Unsloth AI",
+   "time": "2026-12-28T15:32:25.000Z",
+   "text": "Today, we're releasing the strongest Qwen4 GGUFs!\nIntroducing Unsloth Dynamic v3.5\n\nOur Qwen4 35B GGUFs top Terminal Bench 4.1, DeepSWE & more benchmarks. Thinking length is also closest to full model\n\nRun on 16GB RAM.\n\nGGUF: \nhttps://\nhuggingface.co/unsloth/Qwen4-\n35B-A3B-GGUF\n…\nBlog: \nhttps://\nunsloth.ai/docs/basics/dy\nnamic-3.0-ggufs/unsloth-dynamic-3.5-ggufs\n…",
+   "likes": 4049,
+   "reposts": 464,
+   "replies": 170,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/unsloth/Qwen4- 35B-A3B-GGUF …",
+    "https:// unsloth.ai/docs/basics/dy namic-3.0-ggufs/unsloth-dynamic-3.5-ggufs …"
+   ]
+  },
+  {
+   "id": "2137588104144032124",
+   "url": "https://x.com/SD_Tutorial/status/2137588104144032124",
+   "author": "SD_Tutorial",
+   "name": "Stable Diffusion Tutorials",
+   "time": "2026-12-28T16:34:53.000Z",
+   "text": "Minimax H3 Vanish Anything LORA\n\nOne sentence. No mask. \n\nA LoRA for MiniMax H3 that removes what you name from a video: people, animals, objects, ropes, smoke, dust, sparks, snow, bubbles and more.",
+   "likes": 141,
+   "reposts": 16,
+   "replies": 1,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "subash/H3-Vanish-Anything · Hugging Face",
+   "links": []
+  },
+  {
+   "id": "2137699154826834018",
+   "url": "https://x.com/egolabsai/status/2137699154826834018",
+   "author": "egolabsai",
+   "name": "ego",
+   "time": "2026-12-28T23:56:09.000Z",
+   "text": "10 million downloads in 2 weeks, our voice model is loved by the open source community.",
+   "likes": 112,
+   "reposts": 9,
+   "replies": 2,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "ego-ai/Gemma-4-31B-Persona-Voice-GGUF · Hugging Face",
+   "links": []
+  },
+  {
+   "id": "2137520806909673636",
+   "url": "https://x.com/XunzhuoLiu/status/2137520806909673636",
+   "author": "XunzhuoLiu",
+   "name": "Xunzhuo",
+   "time": "2026-12-28T12:07:28.000Z",
+   "text": "Introducing MOBIUS-1 Flash: a Loop Transformer built to decide.\n\n• 9B, open weights, 70 ms per decision\n• 93.1% on Decision Bench, above Claude Sonnet 5, GPT-5.6 Luna\n• Input: Text, images, video, PDF\n• Six plug-in extensions\n\n\nhttps://\nhuggingface.co/vllm-sr/mobius\n-1-flash\n…\n\n#Jev  #OpenSource",
+   "likes": 1050,
+   "reposts": 92,
+   "replies": 43,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/vllm-sr/mobius -1-flash …"
+   ]
+  },
+  {
+   "id": "2137527467778908464",
+   "url": "https://x.com/sayaka_aiart/status/2137527467778908464",
+   "author": "sayaka_aiart",
+   "name": "絵愛さやか",
+   "time": "2026-12-28T12:33:56.000Z",
+   "text": "I distilled Google's GMR v4 face model into one small enough to run in real time on a CPU.\n\nImage or video in, 3D face out: expression, head shape, pose and gaze.\n\n• 38 MB instead of 1.87 GB\n• ~30 fps on a Ryzen 9 9900X, no GPU\n• ONNX, Apache 2.0\n\n\nhttps://\nhuggingface.co/sayakaaiart/gn\nm-v4-lite\n…",
+   "likes": 382,
+   "reposts": 27,
+   "replies": 14,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/sayakaaiart/gn m-v4-lite …"
+   ]
+  }
+ ]
+}

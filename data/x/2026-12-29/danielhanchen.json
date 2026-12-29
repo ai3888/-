@@ -1,0 +1,25 @@
+{
+ "page": "https://x.com/danielhanchen",
+ "collected_at": "2026-12-29T13:34:36.429Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 4,
+ "posts": [
+  {
+   "id": "2137578441918853318",
+   "url": "https://x.com/danielhanchen/status/2137578441918853318",
+   "author": "danielhanchen",
+   "name": "Daniel Han",
+   "time": "2026-12-28T15:56:29.000Z",
+   "text": "We made new UD3.5 quants for Qwen4-35B! We worked on making them work well for agentic workloads - we ran TB4.1 at 1M context & UD3.5 thinks 10-20% shorter vs others, whilst retaining more accuracy.\n\nWe also found time limits for benchmarking to be very biased, as token/s, CPU",
+   "likes": 253,
+   "reposts": 28,
+   "replies": 29,
+   "views": 0,
+   "context": "",
+   "quoted": "Today, we're releasing the strongest Qwen4 GGUFs! Introducing Unsloth Dynamic v3.5 Our Qwen4 35B GGUFs top Terminal Bench 4.1, DeepSWE & more benchmarks. Thinking length is also closest to full model Run on 16GB RAM. GGUF: https:// huggingface.co/unsloth/Qwen4- 35B-A3B-GGUF … Blog: https:// unsloth.ai/docs/basics/dy namic-3.0-ggufs/unsloth-dynamic-3.5-ggufs …",
+   "card": "",
+   "links": []
+  }
+ ]
+}

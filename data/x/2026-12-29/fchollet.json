@@ -1,0 +1,57 @@
+{
+ "page": "https://x.com/fchollet",
+ "collected_at": "2026-12-29T13:33:42.593Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 11,
+ "posts": [
+  {
+   "id": "2137696806482186391",
+   "url": "https://x.com/fchollet/status/2137696806482186391",
+   "author": "fchollet",
+   "name": "François Chollet",
+   "time": "2026-12-28T23:46:49.000Z",
+   "text": "符号式人工智能（比如来自 70 年代或 80 年代）之于符号学习，就如同手动设置线性回归参数之于深度学习。",
+   "likes": 352,
+   "reposts": 21,
+   "replies": 45,
+   "views": 0,
+   "context": "",
+   "quoted": "自 Discman 时代以来，象征式 AI“即将回归”。不过还是要尊重这份承诺。",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2137689281598775704",
+   "url": "https://x.com/fchollet/status/2137689281598775704",
+   "author": "fchollet",
+   "name": "François Chollet",
+   "time": "2026-12-28T23:16:55.000Z",
+   "text": "在适当的时候，深度学习（以及一般而言所有基于梯度的参数学习）将会走向衰落，符号学习将取而代之。作为副产品，人工智能将变得比以往多多个数量级地更具备数据效率和计算效率。符号学习就是最优的人工智能。",
+   "likes": 2238,
+   "reposts": 250,
+   "replies": 270,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2137647296213029115",
+   "url": "https://x.com/fchollet/status/2137647296213029115",
+   "author": "fchollet",
+   "name": "François Chollet",
+   "time": "2026-12-28T20:30:05.000Z",
+   "text": "显然是在 EDGA 上提交你的年度确认……",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 1,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

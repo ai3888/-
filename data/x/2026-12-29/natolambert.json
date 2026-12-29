@@ -1,0 +1,73 @@
+{
+ "page": "https://x.com/natolambert",
+ "collected_at": "2026-12-29T13:33:21.567Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 10,
+ "posts": [
+  {
+   "id": "2137667548116029577",
+   "url": "https://x.com/natolambert/status/2137667548116029577",
+   "author": "natolambert",
+   "name": "Nathan Lambert",
+   "time": "2026-12-28T21:50:34.000Z",
+   "text": "正在处理一个非常大的模型。非常智能。肯定是 SOTA。4000 个参数。",
+   "likes": 254,
+   "reposts": 3,
+   "replies": 10,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2137557746203709581",
+   "url": "https://x.com/natolambert/status/2137557746203709581",
+   "author": "natolambert",
+   "name": "Nathan Lambert",
+   "time": "2026-12-28T14:34:15.000Z",
+   "text": "完全用 Gemini Neon、Antigravity 和 Perplexity Computer 来替代我的 Claude 使用，整个过程非常顺畅。",
+   "likes": 1379,
+   "reposts": 49,
+   "replies": 58,
+   "views": 0,
+   "context": "",
+   "quoted": "Running an experiment: I won't use Claude(or any Anthropic product) for the next week. I want to see if I miss it at all. (This is in response to a series of developer-hostile moves by Ant: spyware shipped on Claude Desktop, unnecessarily strict \"security\" guardrails on Opus",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2137528999114916153",
+   "url": "https://x.com/natolambert/status/2137528999114916153",
+   "author": "natolambert",
+   "name": "Nathan Lambert",
+   "time": "2026-12-28T12:40:01.000Z",
+   "text": "It’s incredible how Anthropic is successfully designing and shipping so many “safety” products that very different communities can all agree it’s hostile to their goals in the holiday period and leave Claude.",
+   "likes": 1083,
+   "reposts": 61,
+   "replies": 5,
+   "views": 0,
+   "context": "",
+   "quoted": "Ant shipped a decrypted, uninspectable binary in Claude Desktop. This binary, upon decrypting (the key sent from Ant servers) turned into a spyware, collecting device information and sending to Ant. All of this in secret. This crosses a line. I’ve uninstalled Claude Desktop. x.com/addyosmani/sta…",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2137533614124634599",
+   "url": "https://x.com/natolambert/status/2137533614124634599",
+   "author": "natolambert",
+   "name": "Nathan Lambert",
+   "time": "2026-12-28T12:58:21.000Z",
+   "text": "Hopefully they can listen to the feedback, it’s an incredible group of people and company. There are just reasons this keeps happening",
+   "likes": 19,
+   "reposts": 1,
+   "replies": 1,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "page": "https://x.com/rasbt",
+ "collected_at": "2026-12-29T13:33:29.648Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 4,
+ "posts": [
+  {
+   "id": "2137562319932498005",
+   "url": "https://x.com/rasbt/status/2137562319932498005",
+   "author": "rasbt",
+   "name": "Sebastian Raschka",
+   "time": "2026-12-28T14:52:25.000Z",
+   "text": "Analyzing all the open-weight LLM releases, GQA is still the most popular attention choice.\n\n1. GQA: The default choice for smaller LLMs and still popular among large frontier models, including those from newer players.\n\n2. MLA: Increasingly the preferred choice for the largest",
+   "likes": 1018,
+   "reposts": 145,
+   "replies": 108,
+   "views": 0,
+   "context": "",
+   "quoted": "What a year! 102 open-weight LLM releases in 2026. (More on this soon.)",
+   "card": "",
+   "links": []
+  }
+ ]
+}

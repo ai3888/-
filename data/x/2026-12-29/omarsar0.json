@@ -1,0 +1,41 @@
+{
+ "page": "https://x.com/omarsar0",
+ "collected_at": "2026-12-29T13:34:24.403Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 4,
+ "posts": [
+  {
+   "id": "2137602933357256851",
+   "url": "https://x.com/omarsar0/status/2137602933357256851",
+   "author": "omarsar0",
+   "name": "elvis",
+   "time": "2026-12-28T17:33:48.000Z",
+   "text": "如果你还没弄清楚分配问题，或者正在尝试弄清楚，那么 2027 年你会经历一段非常艰难的时期。\n\n我每天都与创始人打交道，因此许多讨论和挑战都指向了分销方面的不足。\n\n美好的软件和产品已经不再足够的时代一去不复返了。",
+   "likes": 43,
+   "reposts": 4,
+   "replies": 26,
+   "views": 0,
+   "context": "",
+   "quoted": "分销就是护城河",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2137583110653169903",
+   "url": "https://x.com/omarsar0/status/2137583110653169903",
+   "author": "omarsar0",
+   "name": "elvis",
+   "time": "2026-12-28T16:15:02.000Z",
+   "text": "Brilliant practical paper from AWS on what verifiers should tell writing agents.\n\nWhen a verifier catches a wrong number in an agent's draft, what should it send back?\n\nA flag saying the number is wrong, or the correct number itself?\n\nThis work tested this on twelve emissions",
+   "likes": 100,
+   "reposts": 22,
+   "replies": 62,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

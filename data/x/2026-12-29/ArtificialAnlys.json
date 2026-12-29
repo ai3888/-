@@ -1,0 +1,41 @@
+{
+ "page": "https://x.com/ArtificialAnlys",
+ "collected_at": "2026-12-29T13:35:14.447Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2137710810671755584",
+   "url": "https://x.com/ArtificialAnlys/status/2137710810671755584",
+   "author": "ArtificialAnlys",
+   "name": "Artificial Analysis",
+   "time": "2026-12-29T00:42:28.000Z",
+   "text": "MOSS AI 的 MOSS-TTS-2.0-Pro-预览版在美国拥有公开 API 的模型中，在普通话方面位列第一，位于人工分析受控语音竞技场。\n\n➤ 普通话：与 Seed TTS 3.0（字节跳动）不相上下，其 API 尚未在美国可用\n\n➤ 英语：#2，就在后面",
+   "likes": 129,
+   "reposts": 27,
+   "replies": 22,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2137710813398118597",
+   "url": "https://x.com/ArtificialAnlys/status/2137710813398118597",
+   "author": "ArtificialAnlys",
+   "name": "Artificial Analysis",
+   "time": "2026-12-29T00:42:29.000Z",
+   "text": "Controlled Voice Arena 保持语音恒定，因此听众评判的是模型而非语音。在美国拥有公开 API 的模型中，MOSS-TTS-2.0-Pro-Preview 在中文方面位居第 1。它与 Seed TTS 3.0（字节跳动）不相上下，后者的 API 尚未在美国可用。",
+   "likes": 8,
+   "reposts": 2,
+   "replies": 1,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}
