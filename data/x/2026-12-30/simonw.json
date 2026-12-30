@@ -1,0 +1,41 @@
+{
+ "page": "https://x.com/simonw",
+ "collected_at": "2026-12-30T13:35:15.904Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 7,
+ "posts": [
+  {
+   "id": "2138085313545457866",
+   "url": "https://x.com/simonw/status/2138085313545457866",
+   "author": "simonw",
+   "name": "Simon Willison",
+   "time": "2026-12-30T01:30:37.000Z",
+   "text": "在我的 Mac 上使用 OpenAI 的 Skydive 进行语音控制 Bambu Studio，大声描述一个简单的 3D 物体，然后它对其进行建模并发送给打印机——这是我有过的最像托尼·斯塔克·贾维斯式的体验。",
+   "likes": 2399,
+   "reposts": 157,
+   "replies": 289,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2138008527033835598",
+   "url": "https://x.com/simonw/status/2138008527033835598",
+   "author": "simonw",
+   "name": "Simon Willison",
+   "time": "2026-12-29T20:25:29.000Z",
+   "text": "我发布了一篇关于我的 Datasette Advent 日历视频项目的回顾文章，其中还包含了一些关于使用 GPT-6.3 Astra 和 Claude Opus 5.6 来剪辑视频的笔记。",
+   "likes": 85,
+   "reposts": 17,
+   "replies": 99,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "simonwillison.net 视频 Advent 日历回顾数据集 12 月 1 日至 25 日，我发布了一段简短的日常视频，展示了我们在 2026 年期间为 Datasette 工具生态系统新增的其中一个功能。……",
+   "links": []
+  }
+ ]
+}

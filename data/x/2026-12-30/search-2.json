@@ -1,0 +1,133 @@
+{
+ "page": "https://x.com/search?q=url%3Ahuggingface.co%20min_faves%3A100%20-filter%3Areplies%20since%3A2026-12-29&src=typed_query",
+ "collected_at": "2026-12-30T13:36:58.701Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 7,
+ "posts": [
+  {
+   "id": "2137825316685197709",
+   "url": "https://x.com/27_bishal/status/2137825316685197709",
+   "author": "27_bishal",
+   "name": "BISHAL",
+   "time": "2026-12-29T08:17:29.000Z",
+   "text": "MiniMax H3 用户刚刚有值得一看的东西  \n\n一个用于 NSFW 场景的新 LoRA 集合已在 Hugging Face 上发布。",
+   "likes": 162,
+   "reposts": 9,
+   "replies": 10,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "euro63000/mes-loras-minimax-H3 · Hugging Face",
+   "links": []
+  },
+  {
+   "id": "2137977335886286869",
+   "url": "https://x.com/KirkDBorne/status/2137977335886286869",
+   "author": "KirkDBorne",
+   "name": "Kirk Borne",
+   "time": "2026-12-29T18:21:33.000Z",
+   "text": "Introducing The Hugging Face AI University [FREE] — 12 hands-on courses and the open-source AI cookbook …\n\nCatalog of courses → \nhttps://\nhuggingface.co/learn\n\nOpen-Source AI Cookbook →\n\nhttps://\nhuggingface.co/learn/cookbook\n/index\n… \n\nGraphic by \n@mentalium_",
+   "likes": 193,
+   "reposts": 38,
+   "replies": 1,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/learn",
+    "https:// huggingface.co/learn/cookbook /index …"
+   ]
+  },
+  {
+   "id": "2137965150452011417",
+   "url": "https://x.com/Gemalpha_88/status/2137965150452011417",
+   "author": "Gemalpha_88",
+   "name": "Gem Alpha",
+   "time": "2026-12-29T17:33:07.000Z",
+   "text": "",
+   "likes": 134,
+   "reposts": 35,
+   "replies": 25,
+   "views": 0,
+   "context": "",
+   "quoted": "一个能够一边思考、行动，一边聆听、观看和说话的模型。 MiniCPM-o 5.5 现已开源。 从全双通对话到全双通行动：一个 35B-A3B MoE 模型，在思考和行动的同时进行倾听、观看与说话。 亮点： -本地",
+   "card": "",
+   "links": [
+    "https://huggingface.co/openbmb/MiniCPM-o-5_5…"
+   ]
+  },
+  {
+   "id": "2137977443826774209",
+   "url": "https://x.com/Ash_Eriga/status/2137977443826774209",
+   "author": "Ash_Eriga",
+   "name": "Ash",
+   "time": "2026-12-29T18:21:58.000Z",
+   "text": "Introducing Muse Glimmer 1.5 30B Thinkingless \n\nOur training-free, weight space programming edit that thinks 35% less reasoning tokens while keeping 100.30% of the performance with xHigh effort. \n\nhttps://\nhuggingface.co/Ash-Eriga/Muse\n-Glimmer-1.5-30B-Thinkingless\n…\n\nGive it a try! GGUFs are next.",
+   "likes": 925,
+   "reposts": 75,
+   "replies": 44,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/Ash-Eriga/Muse -Glimmer-1.5-30B-Thinkingless …"
+   ]
+  },
+  {
+   "id": "2137966582978462108",
+   "url": "https://x.com/noorwithwifi/status/2137966582978462108",
+   "author": "noorwithwifi",
+   "name": "Noura",
+   "time": "2026-12-29T17:38:49.000Z",
+   "text": "A tool call shouldn't necessarily interrupt the main conversation loop. MiniCPM-o 5.5 integrates tool execution into the same interaction timeline as speech.\n\nExplore the model and try it out:  MiniCPM-o 5.5:\n\n\nhttps://\nhuggingface.co/openbmb/MiniCP\nM-o-5_5\n…",
+   "likes": 125,
+   "reposts": 5,
+   "replies": 37,
+   "views": 0,
+   "context": "",
+   "quoted": "A model that can listen, watch, and speak while thinking and acting. MiniCPM-o 5.5 is now open source. From full-duplex conversation to full-duplex action: a 35B-A3B MoE model that listens, watches, and speaks while thinking and acting. Highlights: -Native",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/openbmb/MiniCP M-o-5_5 …"
+   ]
+  },
+  {
+   "id": "2137825942093377978",
+   "url": "https://x.com/0xSWYAM/status/2137825942093377978",
+   "author": "0xSWYAM",
+   "name": "SWYAM",
+   "time": "2026-12-29T08:19:58.000Z",
+   "text": "MiniMax H3 just got a little more unhinged \n\nA new collection of NSFW LoRAs has dropped on Hugging Face.\n\nYou know what to do",
+   "likes": 111,
+   "reposts": 3,
+   "replies": 4,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "euro63000/mes-loras-minimax-H3 · Hugging Face",
+   "links": []
+  },
+  {
+   "id": "2137885536836866283",
+   "url": "https://x.com/arifcreationai/status/2137885536836866283",
+   "author": "arifcreationai",
+   "name": "Arif",
+   "time": "2026-12-29T12:16:46.000Z",
+   "text": "your PC decides which uncensored AI you can run. here's one free pick for each size \n\n1. 8GB RAM laptop\nQwen3.5 2B Uncensored (1.27 GB)\n\nhttps://\nhuggingface.co/HauhauCS/Qwen3\n.5-2B-Uncensored-HauhauCS-Aggressive\n…\n\n2. 8GB GPU\nQwen3.5 9B Uncensored (5.63 GB)\n\nhttps://\nhuggingface.co/HauhauCS/Qwen3\n.5-9B-Uncensored-HauhauCS-Aggressive\n…\n\n3. 12GB GPU\nQwen3.5 9B Defiant (6.83 GB)",
+   "likes": 254,
+   "reposts": 23,
+   "replies": 26,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "HauhauCS/Qwen3.5-2B-Uncensored-HauhauCS-Aggressive · Hugging Face",
+   "links": [
+    "https:// huggingface.co/HauhauCS/Qwen3 .5-2B-Uncensored-HauhauCS-Aggressive …",
+    "https:// huggingface.co/HauhauCS/Qwen3 .5-9B-Uncensored-HauhauCS-Aggressive …"
+   ]
+  }
+ ]
+}

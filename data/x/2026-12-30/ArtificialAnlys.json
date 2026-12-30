@@ -1,0 +1,73 @@
+{
+ "page": "https://x.com/ArtificialAnlys",
+ "collected_at": "2026-12-30T13:36:01.460Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 8,
+ "posts": [
+  {
+   "id": "2138200904146788804",
+   "url": "https://x.com/ArtificialAnlys/status/2138200904146788804",
+   "author": "ArtificialAnlys",
+   "name": "Artificial Analysis",
+   "time": "2026-12-30T09:09:56.000Z",
+   "text": "阿里巴巴的 Qwen-Image-3.5 在人工分析排行榜的图像编辑项中位列第 5 位，仅落后于微软 AI 和 OpenAI 的模型。\n\nQwen-Image-3.5 是阿里巴巴最新的图像生成与编辑模型。它可接收多达 10 张参考图像，并能生成",
+   "likes": 146,
+   "reposts": 25,
+   "replies": 29,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2138200906831438023",
+   "url": "https://x.com/ArtificialAnlys/status/2138200906831438023",
+   "author": "ArtificialAnlys",
+   "name": "Artificial Analysis",
+   "time": "2026-12-30T09:09:56.000Z",
+   "text": "Qwen-Image-3.5 以更低的价格优于 Qwen-Image-3.0-Pro：每 1 千张输出图像的成本降低 70%\n\n这使得它在图像编辑和文本转图像两个领域都处于质量与价格的交界点上。",
+   "likes": 6,
+   "reposts": 2,
+   "replies": 2,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2138152552936124831",
+   "url": "https://x.com/ArtificialAnlys/status/2138152552936124831",
+   "author": "ArtificialAnlys",
+   "name": "Artificial Analysis",
+   "time": "2026-12-30T05:57:48.000Z",
+   "text": "Alibaba's Qwen-Audio-4-TTS takes #1 in English on both Artificial Analysis Speech Arena leaderboards: Provider Voice and Controlled Voice\n\nFor now, its API is only available via Aliyun, and not yet globally via Alibaba Cloud\n\n➤ Provider Voice: #1, on par with",
+   "likes": 308,
+   "reposts": 71,
+   "replies": 57,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2138152556031586490",
+   "url": "https://x.com/ArtificialAnlys/status/2138152556031586490",
+   "author": "ArtificialAnlys",
+   "name": "Artificial Analysis",
+   "time": "2026-12-30T05:57:48.000Z",
+   "text": "On the Provider Voice Arena, each model speaks in its creator's own voices. With Alibaba's voices, Qwen-Audio-4-TTS ranks #1, on par with Alibaba's previous #1, Qwen-Audio-3.1-TTS-Plus. The top five models' confidence intervals overlap",
+   "likes": 10,
+   "reposts": 2,
+   "replies": 1,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "page": "https://x.com/search?q=url%3Agithub.com%20(LLM%20OR%20agent%20OR%20model%20OR%20inference%20OR%20training)%20min_faves%3A200%20-filter%3Areplies%20since%3A2026-12-29&src=typed_query",
+ "collected_at": "2026-12-30T13:37:10.114Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 2,
+ "posts": [
+  {
+   "id": "2138164834503913663",
+   "url": "https://x.com/Saboo_Shubham_/status/2138164834503913663",
+   "author": "Saboo_Shubham_",
+   "name": "Shubham Saboo",
+   "time": "2026-12-30T06:46:36.000Z",
+   "text": "开源就是途径。\n\n太疯狂了……我的 GitHub 仓库里包含智能体技能/插件、始终在线的人工智能模板以及多智能体团队，在 GitHub 上刚刚达到了 150,000 个星标。\n\n一切均为开源，且完全免费使用。\n\nGitHub 仓库： \nhttps://\ngithub.com/Shubhamsaboo/a\nwesome-llm-apps\n…",
+   "likes": 245,
+   "reposts": 33,
+   "replies": 64,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// github.com/Shubhamsaboo/a wesome-llm-apps …"
+   ]
+  },
+  {
+   "id": "2137899344707625022",
+   "url": "https://x.com/falconhere1/status/2137899344707625022",
+   "author": "falconhere1",
+   "name": "falcon",
+   "time": "2026-12-29T13:11:38.000Z",
+   "text": "",
+   "likes": 360,
+   "reposts": 14,
+   "replies": 28,
+   "views": 0,
+   "context": "",
+   "quoted": "office, design, code, security, agents. 100 skills straight from the companies that build the tools. pick one tonight. thank me tomorrow.",
+   "card": "",
+   "links": [
+    "https://github.com/openai/codex"
+   ]
+  }
+ ]
+}

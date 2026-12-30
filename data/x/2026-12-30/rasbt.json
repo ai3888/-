@@ -1,0 +1,41 @@
+{
+ "page": "https://x.com/rasbt",
+ "collected_at": "2026-12-30T13:34:05.813Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 5,
+ "posts": [
+  {
+   "id": "2137980827967660518",
+   "url": "https://x.com/rasbt/status/2137980827967660518",
+   "author": "rasbt",
+   "name": "Sebastian Raschka",
+   "time": "2026-12-29T18:35:25.000Z",
+   "text": "为我的年终回顾做一个小投票。2026 年的 AI 关键词或短语是什么？",
+   "likes": 74,
+   "reposts": 13,
+   "replies": 48,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "RSI Harness Agent swarm Rules for thee / declaude 1,852 votes · 5 hours left",
+   "links": []
+  },
+  {
+   "id": "2137965478236827950",
+   "url": "https://x.com/rasbt/status/2137965478236827950",
+   "author": "rasbt",
+   "name": "Sebastian Raschka",
+   "time": "2026-12-29T17:34:26.000Z",
+   "text": "原来，我抵御翁伯·芬奇的最佳办法从三月起就是不开 Claude 桌面应用啦 :)",
+   "likes": 558,
+   "reposts": 23,
+   "replies": 58,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "page": "https://x.com/Alibaba_Qwen",
+ "collected_at": "2026-12-30T13:32:40.838Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2138230079004327947",
+   "url": "https://x.com/Alibaba_Qwen/status/2138230079004327947",
+   "author": "Alibaba_Qwen",
+   "name": "Qwen",
+   "time": "2026-12-30T11:05:51.000Z",
+   "text": "Qwen-Image-3.5 在人工分析下的图像编辑任务中排名第 5。感谢 \n@ArtificialAnlys\n ！试试看，并向我们展示你的作品吧！",
+   "likes": 268,
+   "reposts": 17,
+   "replies": 34,
+   "views": 0,
+   "context": "",
+   "quoted": "阿里巴巴的 Qwen-Image-3.5 在人工分析排行榜的图像编辑项中位列第 5 位，仅落后于微软 AI 和 OpenAI 的模型。 Qwen-Image-3.5 是阿里巴巴最新的图像生成与编辑模型。它可接收多达 10 张参考图像，并能生成",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2138191457811054765",
+   "url": "https://x.com/Alibaba_Qwen/status/2138191457811054765",
+   "author": "Alibaba_Qwen",
+   "name": "Qwen",
+   "time": "2026-12-30T08:32:23.000Z",
+   "text": "Qwen-Image-3.5 得分为 1481 分，使阿里巴巴成为整体排名第二的实验室。  感谢 \n@arena\n 。试试看吧！",
+   "likes": 845,
+   "reposts": 61,
+   "replies": 65,
+   "views": 0,
+   "context": "",
+   "quoted": "Exciting news! Qwen-Image-3.5 just landed in the Image Edit Arena with 1481 pts. This release makes @Alibaba_Qwen the #2 lab overall. Qwen-Image-3.5 is tied for #3 (1481 pts) by model in the Image Edit Arena with a median cost of $0.01 per edit, and #4 in Multi Image Edit with",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2138184689110405281",
+   "url": "https://x.com/Alibaba_Qwen/status/2138184689110405281",
+   "author": "Alibaba_Qwen",
+   "name": "Qwen",
+   "time": "2026-12-30T08:05:30.000Z",
+   "text": "Today we are releasing Qwen-Image-3.5, a new image generation and editing model! \n\nIt supports text-to-image, image-to-image, and multi-turn editing, with a significant leap in visual intelligence, bringing deeper understanding, stronger reasoning, and more precise execution.",
+   "likes": 7116,
+   "reposts": 1048,
+   "replies": 318,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2138184692696559749",
+   "url": "https://x.com/Alibaba_Qwen/status/2138184692696559749",
+   "author": "Alibaba_Qwen",
+   "name": "Qwen",
+   "time": "2026-12-30T08:05:30.000Z",
+   "text": "Stable through 100+ edit rounds:",
+   "likes": 196,
+   "reposts": 6,
+   "replies": 6,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}
