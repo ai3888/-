@@ -1,0 +1,25 @@
+{
+ "page": "https://x.com/danielhanchen",
+ "collected_at": "2026-12-31T14:56:44.231Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 4,
+ "posts": [
+  {
+   "id": "2138285727754715374",
+   "url": "https://x.com/danielhanchen/status/2138285727754715374",
+   "author": "danielhanchen",
+   "name": "Daniel Han",
+   "time": "2026-12-30T14:46:59.000Z",
+   "text": "Unsloth Desktop 全新的一体化创意工作室！我们打造了集图像、视频、音频生成、编辑等功能于一体的统一体验！\n\n支持 MiniMax-H3、Qwen-Image-2.1、FLUX-3、Kokoro 等模型——LoRA 训练用于图像+视频模型也通过我们的定制版本得到加速",
+   "likes": 88,
+   "reposts": 13,
+   "replies": 16,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "page": "https://x.com/reach_vb",
+ "collected_at": "2026-12-31T14:56:59.728Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 9,
+ "posts": [
+  {
+   "id": "2138554559366664572",
+   "url": "https://x.com/reach_vb/status/2138554559366664572",
+   "author": "reach_vb",
+   "name": "Vaibhav (VB) Srivastav",
+   "time": "2026-12-31T08:35:14.000Z",
+   "text": "基于 Astra 6.3 构建",
+   "likes": 121,
+   "reposts": 3,
+   "replies": 4,
+   "views": 0,
+   "context": "",
+   "quoted": "我开发了一款游戏，其中时间只会在我照亮的地方移动。 基于 Astra 6.3 构建。它用 C++从零开始自行构建了游戏引擎和物理引擎，具备程序化生成的水粒子，基于 GPU 的流体模拟可支持多达 1000 万水粒子，",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2138380692320854125",
+   "url": "https://x.com/reach_vb/status/2138380692320854125",
+   "author": "reach_vb",
+   "name": "Vaibhav (VB) Srivastav",
+   "time": "2026-12-30T21:04:20.000Z",
+   "text": "this is probably what using personal agents in 2026 will look like to us in 2030\n\nso so early",
+   "likes": 147,
+   "reposts": 5,
+   "replies": 17,
+   "views": 0,
+   "context": "",
+   "quoted": "40 years ago, this is how people would send emails while traveling in 1986",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2138198992542478669",
+   "url": "https://x.com/reach_vb/status/2138198992542478669",
+   "author": "reach_vb",
+   "name": "Vaibhav (VB) Srivastav",
+   "time": "2026-12-30T09:02:20.000Z",
+   "text": "用于 3D 打印的 skydive\n\n我们现在真的是在把东西创造出来。",
+   "likes": 148,
+   "reposts": 13,
+   "replies": 21,
+   "views": 0,
+   "context": "",
+   "quoted": "在我的 Mac 上使用 OpenAI 的 Skydive 进行语音控制 Bambu Studio，大声描述一个简单的 3D 物体，然后它对其进行建模并发送给打印机——这是我有过的最像托尼·斯塔克·贾维斯式的体验。",
+   "card": "",
+   "links": []
+  }
+ ]
+}

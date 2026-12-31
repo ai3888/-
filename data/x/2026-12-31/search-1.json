@@ -1,0 +1,45 @@
+{
+ "page": "https://x.com/search?q=url%3Aarxiv.org%20min_faves%3A100%20-filter%3Areplies%20since%3A2026-12-30&src=typed_query",
+ "collected_at": "2026-12-31T14:58:47.505Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 2,
+ "posts": [
+  {
+   "id": "2138473632733049250",
+   "url": "https://x.com/callmejie6/status/2138473632733049250",
+   "author": "callmejie6",
+   "name": "Jie",
+   "time": "2026-12-31T03:13:39.000Z",
+   "text": "我大一微积分课的老师告诉我调和级数发散；腾讯的青云人才在 EMNLP 会议上告诉我，调和级数收敛。\n\n看来我仍只差一步就能进入顶尖会议：敢于质疑教科书。\n\n链接： \nhttps://\narxiv.org/abs/2507.20498",
+   "likes": 692,
+   "reposts": 53,
+   "replies": 41,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/abs/2507.20498"
+   ]
+  },
+  {
+   "id": "2138296619955023904",
+   "url": "https://x.com/WeiminWu1199089/status/2138296619955023904",
+   "author": "WeiminWu1199089",
+   "name": "Weimin Wu",
+   "time": "2026-12-30T15:30:16.000Z",
+   "text": "人工智能科学家的递归自我提升  \n\n介绍 SciMARS\n\nAI 智能体能否改善他们开展科学研究的方式？\n\n• 不断演变的角色\n• 自适应协调\n• 共享内存\n\n自主科学工作台（GPT-6 Astra）：\n44% → 67%成功率\n\n论文： \nhttps://\narxiv.org/abs/2611.12552 \n\n代码：",
+   "likes": 123,
+   "reposts": 16,
+   "replies": 10,
+   "views": 0,
+   "context": "",
+   "quoted": "Three years into AI for Science, I’m rethinking my research direction. Here are my thoughts for 2027. Over the next 6 days, I’ll revisit 6 of my previous papers, followed by a series of new releases from the past two months.",
+   "card": "",
+   "links": [
+    "https:// arxiv.org/abs/2611.12552"
+   ]
+  }
+ ]
+}

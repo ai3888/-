@@ -1,0 +1,167 @@
+{
+ "page": "https://x.com/search?q=url%3Ahuggingface.co%20min_faves%3A100%20-filter%3Areplies%20since%3A2026-12-30&src=typed_query",
+ "collected_at": "2026-12-31T14:58:56.228Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 10,
+ "posts": [
+  {
+   "id": "2138333360275509474",
+   "url": "https://x.com/diamai_/status/2138333360275509474",
+   "author": "diamai_",
+   "name": "Diam",
+   "time": "2026-12-30T17:56:16.000Z",
+   "text": "英伟达的新 AI 已经他妈没得管了，而整个东西只有 2.7GB。\n\n普通 AI 会屏蔽 90 个提示词，而这个却拒绝了 0 个。可在你自己的电脑上离线运行。\n\n \nhttps://\nhuggingface.co/Kujirachan/NVI\nDIA-Nemotron-Labs-Dory2.0-4B-CHiPS-Abliterated-GGUF\n… \n\n赶紧保存，免得它被删掉",
+   "likes": 432,
+   "reposts": 41,
+   "replies": 23,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "Kujirachan/NVIDIA-Nemotron-Labs-Dory2.0-4B-CHiPS-Abliterated-GGUF · Hugging Face",
+   "links": [
+    "https:// huggingface.co/Kujirachan/NVI DIA-Nemotron-Labs-Dory2.0-4B-CHiPS-Abliterated-GGUF …"
+   ]
+  },
+  {
+   "id": "2138394447046184984",
+   "url": "https://x.com/Huahuazo/status/2138394447046184984",
+   "author": "Huahuazo",
+   "name": "余小财",
+   "time": "2026-12-30T21:59:00.000Z",
+   "text": "",
+   "likes": 164,
+   "reposts": 18,
+   "replies": 11,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "HauhauCS/Qwen3.5-2B-Uncensored-HauhauCS-Aggressive · Hugging Face",
+   "links": [
+    "https://huggingface.co/HauhauCS/Qwen3.5-2B-Uncensored-HauhauCS-Aggressive…",
+    "https://huggingface.co/HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive…"
+   ]
+  },
+  {
+   "id": "2138244863032213959",
+   "url": "https://x.com/HuggingPapers/status/2138244863032213959",
+   "author": "HuggingPapers",
+   "name": "DailyPapers",
+   "time": "2026-12-30T12:04:36.000Z",
+   "text": "ByteDance just released DreamLite2 on Hugging Face\n\nA new model repository is now publicly available for the community to explore.",
+   "likes": 156,
+   "reposts": 9,
+   "replies": 3,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "ByteDance/DreamLite2 · Hugging Face",
+   "links": []
+  },
+  {
+   "id": "2138340363332927499",
+   "url": "https://x.com/oracomputing/status/2138340363332927499",
+   "author": "oracomputing",
+   "name": "Ora Computing",
+   "time": "2026-12-30T18:24:05.000Z",
+   "text": "We made a 30B model fit in 6.6 GB!\n\nMeta's Muse-Glimmer-1.5-30B takes 55.7 GB in BF16. Ours uses 1.9 bits per weight. It is 8.4x smaller and keeps 97.3% of the accuracy across ten benchmarks.\n\nTo run it in vLLM, you need our ora-vllm plugin.\n\n\nhttps://\nhuggingface.co/oracomputing/M\nuse-Glimmer-1.5-30B-Ora-1.9bpw-OR\n… \n\n(1/6)",
+   "likes": 1342,
+   "reposts": 95,
+   "replies": 44,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/oracomputing/M use-Glimmer-1.5-30B-Ora-1.9bpw-OR …"
+   ]
+  },
+  {
+   "id": "2138275911686373495",
+   "url": "https://x.com/midudev/status/2138275911686373495",
+   "author": "midudev",
+   "name": "Miguel Ángel Durán",
+   "time": "2026-12-30T14:07:59.000Z",
+   "text": "Telegram has released something awesome!\n\nIt's called TinyASR, and it's an open-source AI for transcribing audio WITHOUT the Internet. It can work in real time.\n\nIt supports 75 languages (including Spanish) and takes up only ~30 MB!\n\n→ \nhttps://\nhuggingface.co/TelegramMessen\nger/TinyASR\n…",
+   "likes": 4651,
+   "reposts": 511,
+   "replies": 98,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/TelegramMessen ger/TinyASR …"
+   ]
+  },
+  {
+   "id": "2138309753105424440",
+   "url": "https://x.com/mahimaica/status/2138309753105424440",
+   "author": "mahimaica",
+   "name": "Mahimai Raja J",
+   "time": "2026-12-30T16:22:27.000Z",
+   "text": "I rebuilt TinyASR in Blood \n\nThat's about 190x faster than real time\n\nThank me later!\n\n\nhttps://\ngithub.com/mahimairaja/ti\nnyasr.blood\n…\n\nhttps://\nhuggingface.co/mahimairaja/ti\nnyasr.blood\n…",
+   "likes": 1086,
+   "reposts": 75,
+   "replies": 32,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// github.com/mahimairaja/ti nyasr.blood …",
+    "https:// huggingface.co/mahimairaja/ti nyasr.blood …"
+   ]
+  },
+  {
+   "id": "2138435828808593872",
+   "url": "https://x.com/villanicode/status/2138435828808593872",
+   "author": "villanicode",
+   "name": "Simon Villani, PhD",
+   "time": "2026-12-31T00:43:26.000Z",
+   "text": "I cut Qwen4-35B’s coding time by 42.1% without changing a single weight.\n\nI built LPTune, a 63 MB open-source adapter that edits Qwen’s memory after the first token.\n\n100 runs on 28 GitHub issues\n37% fewer output tokens\n64 passes vs 63 for stock Qwen\n\n\nhttps://\nhuggingface.co/latentport/LPT\nune-Qwen4-35b-Efficient\n…",
+   "likes": 148,
+   "reposts": 13,
+   "replies": 20,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/latentport/LPT une-Qwen4-35b-Efficient …"
+   ]
+  },
+  {
+   "id": "2138592501871329396",
+   "url": "https://x.com/sa38_aojiru100/status/2138592501871329396",
+   "author": "sa38_aojiru100",
+   "name": "えんぴつ",
+   "time": "2026-12-31T11:06:00.000Z",
+   "text": "【Basalt Uncensored・Japanese-Enhanced】Qwen3.8-Flash-Next-Enpitsu-JA v1.0 Released\n\n・Improved accuracy and speed over the same-size UD3.1 (53/64 vs. 49/64)\n・No Simplified Chinese/Hangul mixed into Japanese in source tests (0/25)\n・Basalt: 1.65 sec/correct answer・0 empty",
+   "likes": 109,
+   "reposts": 16,
+   "replies": 2,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "yasono-enpitsu/Qwen3.8-Flash-Next-Enpitsu-JA · Hugging Face",
+   "links": []
+  },
+  {
+   "id": "2138515953575186737",
+   "url": "https://x.com/liumengxinfly/status/2138515953575186737",
+   "author": "liumengxinfly",
+   "name": "Mengxin Liu",
+   "time": "2026-12-31T06:01:49.000Z",
+   "text": "Hugging Face identified some common error patterns in harnesses based on 2.4T harness trajectories it maintains, then used 400 lines of code to improve pi's benchmark performance by 3 percentage points.",
+   "likes": 102,
+   "reposts": 5,
+   "replies": 1,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "Introducing Oppi: A Pi plugin optimized for the harness leaderboard",
+   "links": []
+  }
+ ]
+}

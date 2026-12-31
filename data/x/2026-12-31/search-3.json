@@ -1,0 +1,152 @@
+{
+ "page": "https://x.com/search?q=url%3Agithub.com%20(LLM%20OR%20agent%20OR%20model%20OR%20inference%20OR%20training)%20min_faves%3A200%20-filter%3Areplies%20since%3A2026-12-30&src=typed_query",
+ "collected_at": "2026-12-31T14:59:04.340Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 8,
+ "posts": [
+  {
+   "id": "2138201292862603269",
+   "url": "https://x.com/jackluos3lpo/status/2138201292862603269",
+   "author": "jackluos3lpo",
+   "name": "jackluos",
+   "time": "2026-12-30T09:11:28.000Z",
+   "text": "2026 年 GitHub 上最热门的 10 个开源项目——今年，AI 智能体绝对大获成功\n每一个都是核级猛兽。保存这篇帖子\n\n1、一款强大的 AI 逆向工程工具，能够从应用行为一路深入到底层原生二进制文件，并",
+   "likes": 454,
+   "reposts": 81,
+   "replies": 26,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "GitHub - morluto/rea: Reverse engineer anything, Reimagine everything. RE anything from app...",
+   "links": []
+  },
+  {
+   "id": "2138283930663149622",
+   "url": "https://x.com/UnslothAI/status/2138283930663149622",
+   "author": "UnslothAI",
+   "name": "Unsloth AI",
+   "time": "2026-12-30T14:39:51.000Z",
+   "text": "",
+   "likes": 1808,
+   "reposts": 279,
+   "replies": 138,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https://github.com/unslothai/unsloth/…"
+   ]
+  },
+  {
+   "id": "2138267954253070503",
+   "url": "https://x.com/piotr_minkowski/status/2138267954253070503",
+   "author": "piotr_minkowski",
+   "name": "Piotr Mińkowski",
+   "time": "2026-12-30T13:36:22.000Z",
+   "text": "",
+   "likes": 203,
+   "reposts": 24,
+   "replies": 10,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https://github.com/piomin/ai-software-factory…"
+   ]
+  },
+  {
+   "id": "2138316383763230814",
+   "url": "https://x.com/AiAdventurerx/status/2138316383763230814",
+   "author": "AiAdventurerx",
+   "name": "AI Adventurer",
+   "time": "2026-12-30T16:48:48.000Z",
+   "text": "2D animation is done. No Video model\n\n>>>Pure code<<<\n\nUse my skill: \nhttps://\ngithub.com/sanskarprajapa\nti/claude-2D-animation\n…",
+   "likes": 331,
+   "reposts": 24,
+   "replies": 10,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// github.com/sanskarprajapa ti/claude-2D-animation …"
+   ]
+  },
+  {
+   "id": "2138268210810290681",
+   "url": "https://x.com/Economist9527/status/2138268210810290681",
+   "author": "Economist9527",
+   "name": "Economist ꤶ⃝",
+   "time": "2026-12-30T13:37:23.000Z",
+   "text": "I built an entire Space City with one prompt and my agent skill, realistic.\n\nThank you \n@thsottiaux\n for all the resets that made this possible!\n\n\n@ChatGPT\n \n@OpenAI\n \n@OpenAIDevs\n\n\nPlay: \nhttps://\nspacecity.world-execute.chatgpt.site\nSkill: \nhttps://\ngithub.com/Haoming9527/re\nalistic\n…\nWatch original video: \nhttps://\nyoutu.be/tmN8K03-OTw",
+   "likes": 414,
+   "reposts": 19,
+   "replies": 24,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// spacecity.world-execute.chatgpt.site",
+    "https:// github.com/Haoming9527/re alistic …",
+    "https:// youtu.be/tmN8K03-OTw"
+   ]
+  },
+  {
+   "id": "2138293022580195734",
+   "url": "https://x.com/oneandonlyhusam/status/2138293022580195734",
+   "author": "oneandonlyhusam",
+   "name": "BytecodeAssassin",
+   "time": "2026-12-30T15:15:58.000Z",
+   "text": "BINNY, the \n@OpenBinAI\n open source agent harness for reverse engineering, got a huge upgrade:\n\n- crew of 8 specialist agents\n- dynamic analysis: QEMU, Renode, Android emulator + Frida\n- plugins for new tools + subagents (Flipper Zero, Tigard)",
+   "likes": 259,
+   "reposts": 41,
+   "replies": 6,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "GitHub - openbin-ai/binny: BINNY: an open source agent harness for reverse engineering. Plug in any...",
+   "links": []
+  },
+  {
+   "id": "2138439698590867551",
+   "url": "https://x.com/eschatolocation/status/2138439698590867551",
+   "author": "eschatolocation",
+   "name": "eschatolocation",
+   "time": "2026-12-31T00:58:49.000Z",
+   "text": "hi me and astra built Drumform, an open source neural drum synthesizer + ui!\n\nit's a 132M parameter model that makes really good, deeply controllable one-shots you can edit in real time\n\ntry it now!\ndesktop (reccd.): \nhttps://\ngithub.com/sebastienlariv\nee/drumform\n…\nweb (gradio): \nhttps://\nhuggingface.co/spaces/sebasti\nenlarivee/drumform\n…",
+   "likes": 243,
+   "reposts": 12,
+   "replies": 11,
+   "views": 0,
+   "context": "",
+   "quoted": "i think me n astra legit built the best drum one-shot model ever. it's only 132M parameters so you can edit gens in real time and it can do crazy sounds. i gotta sleep but should be up on huggingface tomorrow (alongside a better interface)",
+   "card": "",
+   "links": [
+    "https:// github.com/sebastienlariv ee/drumform …",
+    "https:// huggingface.co/spaces/sebasti enlarivee/drumform …"
+   ]
+  },
+  {
+   "id": "2138240455284228173",
+   "url": "https://x.com/DiegoGomezDeck/status/2138240455284228173",
+   "author": "DiegoGomezDeck",
+   "name": "Diego Gomez Deck",
+   "time": "2026-12-30T11:47:05.000Z",
+   "text": "Walk around a Xerox Alto II, the computer of 1970s Xerox PARC.  Then open it.\n\nA free 3D model, to scale, outside and inside: display, keyboard, mouse, keyset, Diablo disk drive, power supplies, boards and backplane.\n\nOn its screen, Smalltalk-76.\n\n\nhttps://\ngithub.com/DiegoGomezDeck\n/Interim/tree/main/models\n…",
+   "likes": 225,
+   "reposts": 51,
+   "replies": 11,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// github.com/DiegoGomezDeck /Interim/tree/main/models …"
+   ]
+  }
+ ]
+}

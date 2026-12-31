@@ -1,0 +1,73 @@
+{
+ "page": "https://x.com/omarsar0",
+ "collected_at": "2026-12-31T14:56:24.517Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2138300837776826514",
+   "url": "https://x.com/omarsar0/status/2138300837776826514",
+   "author": "omarsar0",
+   "name": "elvis",
+   "time": "2026-12-30T15:47:02.000Z",
+   "text": "如果你在 Claude Code 或 Codex 中使用子代理，这篇论文值得你花时间阅读。\n\nSolo or Spawn 用于衡量编码代理在何时真正节省时间或金钱时进行委派。它使用十五项 CI 修复任务。\n\n八个系统运行于 Claude Code、Codex CLI 和 Qoder CLI。\n\n每个系统的",
+   "likes": 99,
+   "reposts": 35,
+   "replies": 92,
+   "views": 0,
+   "context": "固定",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2138625736777105560",
+   "url": "https://x.com/omarsar0/status/2138625736777105560",
+   "author": "omarsar0",
+   "name": "elvis",
+   "time": "2026-12-31T13:18:04.000Z",
+   "text": "Absolutely unacceptable if this is true. \n\nDid they vibe code too hard on this Claude app?\n\nOn a serious note, how is all of this even possible from a frontier lab? I am in complete shock. I don't use the Claude app and moved on from Claude, but damn, this is so bad.",
+   "likes": 56,
+   "reposts": 7,
+   "replies": 22,
+   "views": 0,
+   "context": "",
+   "quoted": "I had already stopped using Claude, but I just found a third-party fraud tracker that Claude installed unknown to me - Sift Science - disguised under an anthropic domain ( https:// s-cdn.anthropic.com). My Mac’s local cache proves that across hundreds of background requests, Sift was",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2138371493511803074",
+   "url": "https://x.com/omarsar0/status/2138371493511803074",
+   "author": "omarsar0",
+   "name": "elvis",
+   "time": "2026-12-30T20:27:47.000Z",
+   "text": "Looks like we just got the first non-contact EEG chip.\n\nThat's a big deal. They essentially built a chip that reads EEG right through your hair. \n\nBullish on non-invasive BCIs.",
+   "likes": 62,
+   "reposts": 8,
+   "replies": 10,
+   "views": 0,
+   "context": "",
+   "quoted": "Today we’re releasing our research blog describing Nimbus-1, world’s first non contact EEG chip, built by Sabi. https:// sabi.com/blog/nimbus-1",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2138305784266064262",
+   "url": "https://x.com/omarsar0/status/2138305784266064262",
+   "author": "omarsar0",
+   "name": "elvis",
+   "time": "2026-12-30T16:06:41.000Z",
+   "text": "Not sure about the timeline, but I can see this happening soon. \n\nAs AI gets better at writing, more people will use it, embrace it more, and stop caring about these pangram scores. \n\nTo be clear, this will only increase the value of human writing, which will probably stand out",
+   "likes": 43,
+   "reposts": 1,
+   "replies": 30,
+   "views": 0,
+   "context": "",
+   "quoted": "i think by the end of year, AI-writing will be widely accepted. people will stop caring about pangram scores.",
+   "card": "",
+   "links": []
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "page": "https://x.com/rasbt",
+ "collected_at": "2026-12-31T14:55:24.844Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2138643560694157364",
+   "url": "https://x.com/rasbt/status/2138643560694157364",
+   "author": "rasbt",
+   "name": "Sebastian Raschka",
+   "time": "2026-12-31T14:28:53.000Z",
+   "text": "Just finished writing “The State of LLMs 2026” (including my 5 predictions for 2027).\n\nWhat a year! There was a lot of ground to cover.\n\nHappy reading and Happy New Year!",
+   "likes": 133,
+   "reposts": 24,
+   "replies": 17,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2138643564825575636",
+   "url": "https://x.com/rasbt/status/2138643564825575636",
+   "author": "rasbt",
+   "name": "Sebastian Raschka",
+   "time": "2026-12-31T14:28:54.000Z",
+   "text": "And here's the full article:",
+   "likes": 10,
+   "reposts": 1,
+   "replies": 0,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+   "links": []
+  }
+ ]
+}
