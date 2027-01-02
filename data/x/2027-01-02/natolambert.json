@@ -1,0 +1,41 @@
+{
+ "page": "https://x.com/natolambert",
+ "collected_at": "2027-01-02T13:38:03.289Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 6,
+ "posts": [
+  {
+   "id": "2139102471804899523",
+   "url": "https://x.com/natolambert/status/2139102471804899523",
+   "author": "natolambert",
+   "name": "Nathan Lambert",
+   "time": "2027-01-01T20:52:26.000Z",
+   "text": "my literal worst nightmare",
+   "likes": 900,
+   "reposts": 43,
+   "replies": 31,
+   "views": 0,
+   "context": "",
+   "quoted": "Holy shit, random seed 42 just cracked open these Chinese large models this time!!! Kimi and MiniMax’s technical reports have both been questioned over the use of artificially generated training curves. I downloaded both companies’ original reports and ran them myself in Python.",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2139059116894990647",
+   "url": "https://x.com/natolambert/status/2139059116894990647",
+   "author": "natolambert",
+   "name": "Nathan Lambert",
+   "time": "2027-01-01T18:00:09.000Z",
+   "text": "We’re in a new era of open base models and I’m so happy. 2027 looking like a great year for research. True open licenses too!",
+   "likes": 409,
+   "reposts": 27,
+   "replies": 4,
+   "views": 0,
+   "context": "",
+   "quoted": "Today we’re releasing Neo-Flash-Base and Neo-Lite-Base, the first two members of Arcee’s second generation of pretrained models. Flash is a looped transformer trained on 18 trillion tokens in just 19 days. It has 426B total parameters, 7.0B active parameters per token, and 13.2B x.com/arcee_ai/statu…",
+   "card": "",
+   "links": []
+  }
+ ]
+}

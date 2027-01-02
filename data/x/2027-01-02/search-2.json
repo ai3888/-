@@ -1,0 +1,199 @@
+{
+ "page": "https://x.com/search?q=url%3Ahuggingface.co%20min_faves%3A100%20-filter%3Areplies%20since%3A2027-01-01&src=typed_query",
+ "collected_at": "2027-01-02T13:45:45.247Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 11,
+ "posts": [
+  {
+   "id": "2139017115256648182",
+   "url": "https://x.com/adithya_s_k/status/2139017115256648182",
+   "author": "adithya_s_k",
+   "name": "Adithya S K",
+   "time": "2027-01-01T15:13:15.000Z",
+   "text": "面向希望了解如何构建强化学习环境并在 2027 年进入后训练阶段的人士\n\n \nhttps://\nhuggingface.co/FineEnvs \n\n稍后感谢我",
+   "likes": 686,
+   "reposts": 59,
+   "replies": 13,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/FineEnvs"
+   ]
+  },
+  {
+   "id": "2139140291412041778",
+   "url": "https://x.com/itsPaulAi/status/2139140291412041778",
+   "author": "itsPaulAi",
+   "name": "Paul Couvert",
+   "time": "2027-01-01T23:22:43.000Z",
+   "text": "英伟达拥有免费且开源的模型，能够将任何语音录音提升至录音棚级品质！\n\n仅 38 兆和 960 万参数……所以它可以在你的笔记本电脑上本地运行。\n\n可在 Hugging Face 上获取，它已经取代了 Adobe 的工具。",
+   "likes": 1128,
+   "reposts": 109,
+   "replies": 25,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "nvidia/NVIDIA-NemotronLabs-RE-USE · Hugging Face",
+   "links": []
+  },
+  {
+   "id": "2138919599760605574",
+   "url": "https://x.com/nahid_pro09/status/2138919599760605574",
+   "author": "nahid_pro09",
+   "name": "Nahid",
+   "time": "2027-01-01T08:45:46.000Z",
+   "text": "MiniMax 的 AI 视频生成器，就在你的浏览器里  \n\n-2 至 15 秒片段\n在 MiniMax H3 上运行\n无需下载或本地 GPU",
+   "likes": 140,
+   "reposts": 14,
+   "replies": 15,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "MiniMax-H3 FL2VA PDD 8-step 48G - a Hugging Face Space by wangteng002",
+   "links": []
+  },
+  {
+   "id": "2138990368012251187",
+   "url": "https://x.com/Shohank9n1/status/2138990368012251187",
+   "author": "Shohank9n1",
+   "name": "Shohan",
+   "time": "2027-01-01T13:26:58.000Z",
+   "text": "TOP few UPDATED UNCENSORED AI MODELS FOR 2027\n\n1. Qwen3.5-2B Uncensored\nOnly 1.3 GB. Light enough for a phone.\n\nhttps://\nhuggingface.co/HauhauCS/Qwen3\n.5-2B-Uncensored-HauhauCS-Aggressive\n…\n\n2. Qwen3.5-4B Uncensored\n2.7 GB. The best small model to start with.\n\nhttps://\nhuggingface.co/HauhauCS/Qwen3\n.5-4B-Uncensored-HauhauCS-Aggressive\n…\n\n3. Gemma 4 E4B Uncensored\n5.3 GB. Runs on most",
+   "likes": 213,
+   "reposts": 18,
+   "replies": 4,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "HauhauCS/Qwen3.5-2B-Uncensored-HauhauCS-Aggressive · Hugging Face",
+   "links": [
+    "https:// huggingface.co/HauhauCS/Qwen3 .5-2B-Uncensored-HauhauCS-Aggressive …",
+    "https:// huggingface.co/HauhauCS/Qwen3 .5-4B-Uncensored-HauhauCS-Aggressive …"
+   ]
+  },
+  {
+   "id": "2139022267371880541",
+   "url": "https://x.com/parves075/status/2139022267371880541",
+   "author": "parves075",
+   "name": "Parves",
+   "time": "2027-01-01T15:33:44.000Z",
+   "text": "MiniMax H3 users, don't miss this one. \n\nNSFW AI experiments just got interesting.\n\n\nhttps://\nhuggingface.co/euro63000/mes-\nloras-minimax-H3\n…\n\nSave it rn!",
+   "likes": 130,
+   "reposts": 7,
+   "replies": 11,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "euro63000/mes-loras-minimax-H3 · Hugging Face",
+   "links": [
+    "https:// huggingface.co/euro63000/mes- loras-minimax-H3 …"
+   ]
+  },
+  {
+   "id": "2139049709205705189",
+   "url": "https://x.com/tg_bomze/status/2139049709205705189",
+   "author": "tg_bomze",
+   "name": "Denis",
+   "time": "2027-01-01T17:22:46.000Z",
+   "text": "Meet Vocula: a tiny text-to-speech model you can train on any language.\n\n 3M parameters, 12 MB\n 10 s of speech in 128 ms on one CPU core (80× real time)\n 1 hour of recordings trains a new voice from scratch\n\nCode: \nhttps://\ngithub.com/tg-bomze/vocul\na-tts\n…\nDemo: \nhttps://\nhuggingface.co/spaces/bomze/v\nocula-masha-demo\n…",
+   "likes": 756,
+   "reposts": 60,
+   "replies": 23,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// github.com/tg-bomze/vocul a-tts …",
+    "https:// huggingface.co/spaces/bomze/v ocula-masha-demo …"
+   ]
+  },
+  {
+   "id": "2138920736450638266",
+   "url": "https://x.com/Sudhan064/status/2138920736450638266",
+   "author": "Sudhan064",
+   "name": "ram",
+   "time": "2027-01-01T08:50:17.000Z",
+   "text": "using MiniMax H3 for NSFW \n\nThere's a new LoRA collection on Hugging Face worth checking out.\n\nExplore it here \n\nhttps://\nhuggingface.co/euro63000/mes-\nloras-minimax-H3\n…\n\nthank me later",
+   "likes": 277,
+   "reposts": 6,
+   "replies": 4,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "euro63000/mes-loras-minimax-H3 · Hugging Face",
+   "links": [
+    "https:// huggingface.co/euro63000/mes- loras-minimax-H3 …"
+   ]
+  },
+  {
+   "id": "2139139628502319124",
+   "url": "https://x.com/atomic_chat_hq/status/2139139628502319124",
+   "author": "atomic_chat_hq",
+   "name": "atomic.chat",
+   "time": "2027-01-01T23:20:05.000Z",
+   "text": "Run River-1-Base 2.66T on a 24 GB GPU \n\nWe quantized it from 5.32 TB to just 674 GB and ran it on an A10 with 222 GiB of RAM.\n\nOur GGUF got 93.5% top-1 agreement with BF16!\n\nGet the GGUF",
+   "likes": 269,
+   "reposts": 19,
+   "replies": 24,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "AtomicChat/River-1-Base-GGUF · Hugging Face",
+   "links": []
+  },
+  {
+   "id": "2138909338765074674",
+   "url": "https://x.com/Blackfrost_AI/status/2138909338765074674",
+   "author": "Blackfrost_AI",
+   "name": "Blackfrost_SI",
+   "time": "2027-01-01T08:05:00.000Z",
+   "text": "新年快乐",
+   "likes": 107,
+   "reposts": 6,
+   "replies": 2,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "Blackfrost-Research/Agnes-3.1-Pro-DERISKED · Hugging Face",
+   "links": []
+  },
+  {
+   "id": "2138946011263652113",
+   "url": "https://x.com/RisingSayak/status/2138946011263652113",
+   "author": "RisingSayak",
+   "name": "Sayak Paul",
+   "time": "2027-01-01T10:30:43.000Z",
+   "text": "Woke up in the new year and chose ~violence~ a new release \n\nReleasing Inkling-2-Mini-shader-adapter \n\nIt's an adapter trained with RL to generate shader code for rendering simple videos \n\nData mixture + reward shenanigans are what mattered \n\n\nhttps://\nhuggingface.co/blog/harness-h\nub/inkling-2-mini-shaders\n…",
+   "likes": 206,
+   "reposts": 29,
+   "replies": 22,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// huggingface.co/blog/harness-h ub/inkling-2-mini-shaders …"
+   ]
+  },
+  {
+   "id": "2139043857186865322",
+   "url": "https://x.com/captgouda24/status/2139043857186865322",
+   "author": "captgouda24",
+   "name": "Nicholas Decker",
+   "time": "2027-01-01T16:59:31.000Z",
+   "text": "Btw, here's a list of every firm in America from 1864 to 1924. Have fun with it.",
+   "likes": 417,
+   "reposts": 27,
+   "replies": 11,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "captgouda24/r-g-dun · Datasets at Hugging Face",
+   "links": []
+  }
+ ]
+}

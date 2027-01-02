@@ -1,0 +1,73 @@
+{
+ "page": "https://x.com/dotey",
+ "collected_at": "2027-01-02T13:45:13.456Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 9,
+ "posts": [
+  {
+   "id": "2139238218117587304",
+   "url": "https://x.com/dotey/status/2139238218117587304",
+   "author": "dotey",
+   "name": "宝玉",
+   "time": "2027-01-02T05:51:50.000Z",
+   "text": "If you want to create a Xiaohongshu-style reading card like this, you don’t necessarily need an image generation model like nano banana. You can actually create it with large language models like Claude, Gemini, or GPT, and the illustrations can be replaced entirely with SVG.",
+   "likes": 148,
+   "reposts": 32,
+   "replies": 103,
+   "views": 0,
+   "context": "",
+   "quoted": "If you prefer reading text summaries of podcast videos, try Open Artifacts’ podcast digest template. After installing the Open Artifacts plugin, enter the prompt below, replacing the placeholder with a YouTube URL. It works best with Antigravity + Gemini Neon. By default, it",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2139220957084762411",
+   "url": "https://x.com/dotey/status/2139220957084762411",
+   "author": "dotey",
+   "name": "宝玉",
+   "time": "2027-01-02T04:43:15.000Z",
+   "text": "Looks like Grok 5 really has something going for it",
+   "likes": 70,
+   "reposts": 2,
+   "replies": 32,
+   "views": 0,
+   "context": "",
+   "quoted": "Hi everyone, I used up my Grok5 quota over 20 hours to create a fully open-world Wizarding World of Hogwarts. Built with a native WebGPU rendering engine. It runs smoothly on Windows PCs with dedicated graphics cards. As a Harry Potter fan, this is absolutely mind-blowing. I hope",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2139217978306466214",
+   "url": "https://x.com/dotey/status/2139217978306466214",
+   "author": "dotey",
+   "name": "宝玉",
+   "time": "2027-01-02T04:31:25.000Z",
+   "text": "A few days ago, I was still wondering whether code-generated video could replace video generation models. Programming offers certainty and accuracy, but the results lack realism, while video generation models produce realistic results that aren’t accurate enough. But maybe now we",
+   "likes": 169,
+   "reposts": 43,
+   "replies": 106,
+   "views": 0,
+   "context": "",
+   "quoted": "We asked an LLM to edit the latents of a generative model while it generates. Introducing Latent Space Programming. Change the physics of a filmed scene, convert photos into interactive worlds, edit audio and even steer protein folding. No training required. On Physics-IQ",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2139141975789977705",
+   "url": "https://x.com/dotey/status/2139141975789977705",
+   "author": "dotey",
+   "name": "宝玉",
+   "time": "2027-01-01T23:29:25.000Z",
+   "text": "Antigravity just reset, and even though it happened almost at the same time as my reset, thanks anyway\nNext up, Tibo",
+   "likes": 127,
+   "reposts": 10,
+   "replies": 102,
+   "views": 0,
+   "context": "",
+   "quoted": "Hi, I am Varun and I'm starting the year with a reset for all Gemini quota on Antigravity. 2026 had so many updates to the product but 2027 will make it seem like a slow year",
+   "card": "",
+   "links": []
+  }
+ ]
+}

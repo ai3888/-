@@ -1,0 +1,157 @@
+{
+ "page": "https://x.com/search?q=url%3Agithub.com%20(LLM%20OR%20agent%20OR%20model%20OR%20inference%20OR%20training)%20min_faves%3A200%20-filter%3Areplies%20since%3A2027-01-01&src=typed_query",
+ "collected_at": "2027-01-02T13:45:56.574Z",
+ "logged_in": true,
+ "hours": 30,
+ "found_on_page": 8,
+ "posts": [
+  {
+   "id": "2139016770849489099",
+   "url": "https://x.com/virgilxbt/status/2139016770849489099",
+   "author": "virgilxbt",
+   "name": "virgilxbt",
+   "time": "2027-01-01T15:11:53.000Z",
+   "text": "该死，Grok 5 刚发布出来，负责 Grok 机器人项目的 SpaceXAI 工程师（劳伦·坦）在 GitHub 上开源了一个用于 AI 代理的自改进大脑……\n\n \nhttps://\ngithub.com/poteto/brainma\nxxing\n… \n\n将此交给你的 AI 代理，让它构建一个记忆机制，记录下每一次修正，从中汲取经验教训。",
+   "likes": 1026,
+   "reposts": 69,
+   "replies": 70,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "GitHub - poteto/brainmaxxing: stupid simple persistent memory and skill improvement",
+   "links": [
+    "https:// github.com/poteto/brainma xxing …"
+   ]
+  },
+  {
+   "id": "2139108697242533908",
+   "url": "https://x.com/slash1sol/status/2139108697242533908",
+   "author": "slash1sol",
+   "name": "slash1s",
+   "time": "2027-01-01T21:17:10.000Z",
+   "text": "",
+   "likes": 273,
+   "reposts": 11,
+   "replies": 39,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "GitHub - poteto/noodle: Orchestrate agents using skills",
+   "links": [
+    "https://github.com/poteto/noodle"
+   ]
+  },
+  {
+   "id": "2138911479399064050",
+   "url": "https://x.com/mayorxbt/status/2138911479399064050",
+   "author": "mayorxbt",
+   "name": "Mayor",
+   "time": "2027-01-01T08:13:30.000Z",
+   "text": "",
+   "likes": 486,
+   "reposts": 33,
+   "replies": 41,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "GitHub - cloudflare/computer: Give your agent a computer",
+   "links": [
+    "https://github.com/cloudflare/computer…"
+   ]
+  },
+  {
+   "id": "2138915631286325320",
+   "url": "https://x.com/zhouluobo/status/2138915631286325320",
+   "author": "zhouluobo",
+   "name": "zhouluobo",
+   "time": "2027-01-01T08:30:00.000Z",
+   "text": "These days, hardly anyone manually tweaks PPT layouts anymore. Here are 9 of the more useful open-source PPT Skills currently on GitHub—more than enough to get the job done.\n\n01 zhouwei713/luobo-ppt (568★)\nA Chinese-community Agent Skill I maintain myself, focused on generating",
+   "likes": 271,
+   "reposts": 59,
+   "replies": 19,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": []
+  },
+  {
+   "id": "2138971174184858101",
+   "url": "https://x.com/ivy0xbt/status/2138971174184858101",
+   "author": "ivy0xbt",
+   "name": "Ivy",
+   "time": "2027-01-01T12:10:42.000Z",
+   "text": "These 20 free GitHub repos turn Opus 5.6 into a YouTube studio\n\nthis is pure f*cking gold if you make content with Opus 5.6\n\nIdeas. Animation. Voice. Music. Shorts.\n\nRea Video → drop in any viral video and see how each shot was made\n\nhttps://\ngithub.com/JuneYaooo/rea-\nvideo\n…\n\nPopost → paste a",
+   "likes": 497,
+   "reposts": 62,
+   "replies": 13,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// github.com/JuneYaooo/rea- video …"
+   ]
+  },
+  {
+   "id": "2139008282660651312",
+   "url": "https://x.com/prathoshap/status/2139008282660651312",
+   "author": "prathoshap",
+   "name": "prathosh A P",
+   "time": "2027-01-01T14:38:10.000Z",
+   "text": "Found a nice GitHub repo today - \nhttps://\ngithub.com/antirez/ds4 for local inference of large models. \n\nCalled Dwarfstar - \"It keeps the always-needed parts of the model in memory, streams the experts off the SSD as they're called for, and holds on to as many as it can\"",
+   "likes": 297,
+   "reposts": 39,
+   "replies": 20,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "GitHub - antirez/ds4: DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+   "links": [
+    "https:// github.com/antirez/ds4"
+   ]
+  },
+  {
+   "id": "2138957316334489958",
+   "url": "https://x.com/advany/status/2138957316334489958",
+   "author": "advany",
+   "name": "Advany",
+   "time": "2027-01-01T11:15:38.000Z",
+   "text": "I built OpenSEO in blood. Thank me later\n\nOpenSEO on your own server is 259 MB. Mine is 3 MB. 400x faster!\n\nSame 106 tools for your agent. No subscription.\n\nMeet Blood SEO  \nhttps://\ngithub.com/ogentoai/blood\nseo\n…",
+   "likes": 771,
+   "reposts": 60,
+   "replies": 28,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// github.com/ogentoai/blood seo …"
+   ]
+  },
+  {
+   "id": "2138939038526546423",
+   "url": "https://x.com/mikenevermiss/status/2138939038526546423",
+   "author": "mikenevermiss",
+   "name": "MIKE",
+   "time": "2027-01-01T10:03:01.000Z",
+   "text": "14 repos that make your AI agent way better at animation & cartoons !!\n\n1. \nhttps://\ngithub.com/doorlessai/sti\nckman-video-director\n…\n2. \nhttps://\ngithub.com/atharv01h/Stic\nkman-Studio\n…\n3. \nhttps://\ngithub.com/JohnHeibel/Cla\nudeAnimationBase\n…\n4. \nhttps://\ngithub.com/Doubiiu/ToonCr\nafter\n…\n5. \nhttps://\ngithub.com/KlingAIResearc\nh/LivePortrait\n…\n6. \nhttps://\ngithub.com/greensock/gsap\n-skills\n…\n7. \nhttps://\ngithub.com/motion-canvas/\nmotion-canvas\n…\n8.",
+   "likes": 287,
+   "reposts": 51,
+   "replies": 9,
+   "views": 0,
+   "context": "",
+   "quoted": "",
+   "card": "",
+   "links": [
+    "https:// github.com/doorlessai/sti ckman-video-director …",
+    "https:// github.com/atharv01h/Stic kman-Studio …",
+    "https:// github.com/JohnHeibel/Cla udeAnimationBase …",
+    "https:// github.com/Doubiiu/ToonCr after …",
+    "https:// github.com/KlingAIResearc h/LivePortrait …",
+    "https:// github.com/greensock/gsap -skills …",
+    "https:// github.com/motion-canvas/ motion-canvas …"
+   ]
+  }
+ ]
+}
